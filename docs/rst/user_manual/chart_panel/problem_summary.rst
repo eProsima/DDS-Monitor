@@ -14,6 +14,7 @@ depending on the severity of the problem. The entity in the domain graph may als
 
 .. thumbnail:: /rst/figures/screenshots/problem.png
     :align: center
+    :width: 700px
 
 Error Messages
 ==============

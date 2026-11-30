@@ -21,6 +21,7 @@ of the topic.
 
 .. thumbnail:: /rst/figures/screenshots/domain_graph_pro.png
     :align: center
+    :width: 700px
 
 .. _pro_domain_view_opening:
 

@@ -18,6 +18,7 @@ as a remote participant has propagated the topic type, you do not need a local I
 
 .. thumbnail:: /rst/figures/screenshots/publish_pro.png
     :align: center
+    :width: 700px
 
 .. _publisher_pane_creating:
 

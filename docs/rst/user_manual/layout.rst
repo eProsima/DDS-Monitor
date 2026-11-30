@@ -11,6 +11,7 @@ The screenshot below shows *DDS Monitor* running.
 
 .. thumbnail:: /rst/figures/screenshots/App_run.png
     :align: center
+    :width: 700px
 
 .. _application_menu_layout:
 
@@ -78,6 +79,7 @@ so some DDS entities discovered by the monitor may not appear in it at a given m
 
 .. figure:: /rst/figures/screenshots/dds_panel.png
     :align: center
+    :width: 520px
 
 These entities and how to interact with them are explained in the section :ref:`dds_panel`.
 
@@ -125,6 +127,7 @@ the *QoS*, while for a *Process* it shows its *process id*.
 
 .. figure:: /rst/figures/screenshots/Info_panel.png
     :align: center
+    :width: 520px
 
 This information is explained in the section :ref:`info_panel`.
 
@@ -136,6 +139,7 @@ This panel shows a summary of the main statistical data of the last entity click
 
 .. figure:: /rst/figures/screenshots/statistics_panel.png
     :align: center
+    :width: 520px
 
 This information is explained in the section :ref:`statistics_panel`.
 
@@ -254,6 +258,7 @@ which shows how endpoints connect through the topics and the physical hierarchy 
 
 .. figure:: /rst/figures/screenshots/main_panel.png
     :align: center
+    :width: 700px
 
 How to create a chart is explained in the section :ref:`chart_panel`.
 
@@ -275,6 +280,7 @@ The other *Chartboxes* rearrange automatically.
 
 .. thumbnail:: /rst/figures/screenshots/chartbox.png
     :align: center
+    :width: 700px
 
 How to create a chart is explained in the section :ref:`chart_panel`.
 
@@ -287,11 +293,13 @@ This dialog appears every time you create a new Chartbox, or add a new series fr
 
 .. figure:: /rst/figures/screenshots/Create_series_historical.png
     :align: center
+    :width: 520px
 
     Create historical series dialog
 
 .. figure:: /rst/figures/screenshots/Create_series_dynamic.png
     :align: center
+    :width: 520px
 
     Create real-time series dialog
 
@@ -309,6 +317,7 @@ to the topic it publishes on or subscribes to.
 
 .. thumbnail:: /rst/figures/screenshots/domain_graph.png
     :align: center
+    :width: 700px
 
 Click any entity to see its detailed information in the :ref:`info_panel`.
 Right-click an entity to change its alias or to filter the problems to show only that entity's problems.
@@ -335,3 +344,4 @@ The entity representation in the domain graph may also display that icon.
 
 .. thumbnail:: /rst/figures/screenshots/problem.png
     :align: center
+    :width: 700px

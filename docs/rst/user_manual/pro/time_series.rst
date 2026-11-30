@@ -16,6 +16,7 @@ Struct and array fields cannot be plotted directly but can be expanded to reach 
 
 .. thumbnail:: /rst/figures/screenshots/topic_time_series_pro.png
     :align: center
+    :width: 700px
 
 .. _time_series_creating:
 

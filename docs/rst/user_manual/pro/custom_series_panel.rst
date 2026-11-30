@@ -15,6 +15,7 @@ The result behaves like any other topic-chart series: it can be dragged onto a :
 
 .. thumbnail:: /rst/figures/screenshots/custom_series_chart_pro.png
     :align: center
+    :width: 700px
 
 You manage custom series from the *Custom Series* panel in the left sidebar and edit them in a
 central-tab editor.
@@ -82,6 +83,7 @@ Creating or editing a series opens a central-tab editor with these sections:
 
 .. thumbnail:: /rst/figures/screenshots/custom_series_editor_pro.png
     :align: center
+    :width: 700px
 
 .. _custom_series_formula:
 

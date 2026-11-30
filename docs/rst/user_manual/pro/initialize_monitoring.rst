@@ -16,6 +16,7 @@ Start Screen
 
 .. thumbnail:: /rst/figures/screenshots/main_pro.png
     :align: center
+    :width: 700px
 
 The start screen offers these ways to begin:
 
@@ -101,6 +102,7 @@ monitor runs. This is the default.
 
 .. thumbnail:: /rst/figures/screenshots/main_dark_pro.png
     :align: center
+    :width: 700px
 
 The selected theme is saved in the :ref:`workspace file <workspace>` and restored when the workspace is loaded.
 If no workspace has been saved yet, the application follows the operating system color scheme:
@@ -205,6 +207,7 @@ The central panel hosts multiple tabs with different views.
 
 .. figure:: /rst/figures/screenshots/main_panel_pro.png
     :align: center
+    :width: 700px
 
 Use the :ref:`Add menu <pro_add_menu>` to open any of the following views in the workspace.
 

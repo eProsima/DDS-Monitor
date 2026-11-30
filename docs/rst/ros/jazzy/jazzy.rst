@@ -25,6 +25,7 @@ Once DDS Monitor is running, start a monitor in domain :code:`0` (default domain
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Init_domain.png
     :align: center
+    :width: 700px
 
 Execute ROS 2 demo nodes with statistics
 ----------------------------------------
@@ -70,6 +71,7 @@ Two new Participants appear in the :ref:`dds_panel_layout`.
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/Participants.png
     :align: center
+    :width: 700px
 
 Domain View
 ^^^^^^^^^^^
@@ -83,6 +85,7 @@ used to exchange information.
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/Domain_Graph.png
     :align: center
+    :width: 700px
 
 *Right-click* a Topic name in the *Domain View* to see several options, such as filtering the graph by that Topic
 (*Filter topic graph*). Clicking the
@@ -90,6 +93,7 @@ used to exchange information.
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/Topic_filter.png
     :align: center
+    :width: 700px
 
 To see the IDL representation of a Topic, right-click
 the Topic name and choose *Data type IDL view*. This opens a new Tab with the IDL, which you can
@@ -98,6 +102,7 @@ copy and paste. For ROS 2 topics, the IDL representation is demangled by default
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/IDL_img_jazzy2.png
     :align: center
+    :width: 700px
 
 Alias
 ^^^^^
@@ -111,6 +116,7 @@ The :code:`talker` is the one with a :code:`chatter` writer, and the :code:`list
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/Alias_new.png
     :align: center
+    :width: 700px
 
 Statistical data
 ^^^^^^^^^^^^^^^^
@@ -121,6 +127,7 @@ in a real time chart.
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/Statistics.png
     :align: center
+    :width: 700px
 
 Introspect metatraffic topics
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -137,6 +144,7 @@ Participants.
 
 .. thumbnail:: /rst/figures/screenshots/jazzy_tutorial/Metatraffic.png
     :align: center
+    :width: 700px
 
 Video Tutorial
 ==============

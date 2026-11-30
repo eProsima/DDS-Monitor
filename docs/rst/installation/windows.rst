@@ -17,6 +17,7 @@ Locate the downloaded file and run the installer. The *DDS Monitor* installer wi
 
 .. figure:: /rst/figures/windows_installer.png
     :align: center
+    :width: 520px
 
 
 Follow the installation steps until the installation is complete.
@@ -24,3 +25,4 @@ After installation, the window below appears, and you can run the *DDS Monitor* 
 
 .. figure:: /rst/figures/windows_installer_run.png
     :align: center
+    :width: 520px

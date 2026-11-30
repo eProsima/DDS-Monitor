@@ -135,6 +135,7 @@ fewer data points to calculate the statistic.
 
 .. thumbnail:: /rst/figures/screenshots/Cumulative_chart.png
     :align: center
+    :width: 700px
 
 Quick explanation of the data displayed
 ---------------------------------------

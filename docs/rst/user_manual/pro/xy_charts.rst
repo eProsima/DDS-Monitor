@@ -21,6 +21,7 @@ directly but can be expanded to reach their numeric leaf fields.
 
 .. thumbnail:: /rst/figures/screenshots/xy_pro.png
     :align: center
+    :width: 700px
 
 .. _xy_charts_creating:
 

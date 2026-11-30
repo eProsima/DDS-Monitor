@@ -14,6 +14,7 @@ as they arrive.
 
 .. thumbnail:: /rst/figures/screenshots/spy_pro.png
     :align: center
+    :width: 520px
 
 .. _pro_spy_opening:
 

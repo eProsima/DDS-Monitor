@@ -15,6 +15,7 @@ Click the "Start monitoring!" button to start monitoring a Fast DDS application.
 
 .. thumbnail:: /rst/figures/screenshots/main.png
     :align: center
+    :width: 700px
 
 
 Next, select the type of monitoring, as explained in Section
@@ -24,3 +25,4 @@ monitoring a DDS Domain or a Discovery Server network.
 
 .. thumbnail:: /rst/figures/screenshots/init-monitor.png
     :align: center
+    :width: 700px

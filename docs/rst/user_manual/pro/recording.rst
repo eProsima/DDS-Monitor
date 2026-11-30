@@ -55,6 +55,7 @@ in :ref:`offline mode <offline_mode>`. Its tooltip says which applies.
 
 .. figure:: /rst/figures/screenshots/start_recording_dialog_pro.png
     :align: center
+    :width: 520px
 
 The **Start Recording** dialog has these fields:
 
@@ -123,6 +124,7 @@ dot.
 
 .. thumbnail:: /rst/figures/screenshots/recording_window_pro.png
     :align: center
+    :width: 700px
 
 A monitor started during a recording joins it, for what the recording covers: it gets its own files,
 or joins the single file of a configuration that records all domains in one file.

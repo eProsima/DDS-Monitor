@@ -805,27 +805,24 @@ Plot an Event Chart
 Time Series and XY charts draw numeric values.
 An :ref:`Event Chart <event_charts>` instead shows when a discrete field changes and how long each value lasted,
 which suits strings, booleans, enums and the coordinates of a shape.
-This example adds an Event Chart below the XY chart to follow the coordinates of the Triangle publisher.
+This example uses an Event Chart to follow the ``x`` coordinate of the Triangle publisher.
 
-#. Click |pro_three_dots_menu| **Split** in the XY chart header, hover over **Split down**
-   and select **Topic Chart**.
+#. Open a new Topic Chart: click |pro_plus| **New tab** and choose the **Topic Charts** card, or use
+   |pro_three_dots_menu| **Split** in an existing chart header and select **Topic Chart**.
 #. In the **NEW TOPIC CHART** form, choose **Event Chart** in **PLOT MODE**. The form becomes
    **NEW EVENT CHART**.
 #. Keep **MONITOR** at ``Domain 0``, leave **TIME WINDOW** at two minutes and click **Create Event Chart**.
-
-Click **Add Series** in the **SERIES** section, select the ``Triangle`` topic, pick the ``x`` field and
-click **Add Series**.
-Repeat for the ``y`` field to add a second lane.
-You can also drag a field from the **Topics** panel and drop it onto the chart.
+#. Click **Add Series** in the **SERIES** section, select the ``Triangle`` topic, pick the ``x`` field and
+   click **Add Series**.
 
 .. figure:: /rst/figures/screenshots/event_chart_tutorial_pro.png
     :align: center
     :width: 700px
 
-The chart draws one lane per series.
+The chart draws one lane per series, here ``Triangle / x``.
 A new colored interval starts every time the value changes, so the chart shows when each change happened
 and how long each value lasted.
-Add the ``Circle distance`` custom series to the same chart to compare it with the other lanes.
+Add more fields, such as ``y``, or a custom series such as ``Circle distance`` to compare them in separate lanes.
 The same chart type also works with an :ref:`offline recording <offline_mode>`.
 
 Create a Custom Series

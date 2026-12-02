@@ -21,7 +21,6 @@ order, with which values, and which samples match a condition.
 
 .. thumbnail:: /rst/figures/screenshots/data_table_pro.png
     :align: center
-    :width: 700px
 
 The common tasks are:
 
@@ -354,7 +353,6 @@ Build them in the **FILTERS** section of the Panel Configuration:
 
 .. thumbnail:: /rst/figures/screenshots/data_table_filter_pro.png
     :align: center
-    :width: 700px
 
 Each filter is listed under **Add filter** as a short line with its column, operator and value, such as
 ``RobotStatus.battery_level le 50``.
@@ -427,7 +425,6 @@ The details need room: in a pane that is too short, only the rows are shown.
 
 .. thumbnail:: /rst/figures/screenshots/data_table_details_pro.png
     :align: center
-    :width: 700px
 
 The details show:
 

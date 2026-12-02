@@ -14,7 +14,6 @@ play, pause, loop, and change speed through the captured data.
 
 .. thumbnail:: /rst/figures/screenshots/offline_pro.png
     :align: center
-    :width: 700px
 
 .. _offline_mode_opening:
 

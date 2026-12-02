@@ -16,7 +16,6 @@ monitors, layouts, charts, and alerts.
 
 .. thumbnail:: /rst/figures/screenshots/workspace_pro.png
     :align: center
-    :width: 700px
 
 Saving a Workspace
 ==================

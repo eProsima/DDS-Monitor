@@ -14,7 +14,6 @@ fit the pane while preserving the original aspect ratio.
 
 .. thumbnail:: /rst/figures/screenshots/image_pro.png
     :align: center
-    :width: 520px
 
 .. _image_pane_schemas:
 

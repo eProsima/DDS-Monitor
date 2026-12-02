@@ -25,7 +25,6 @@ and follow its instructions to install the program in a directory on the system.
 
 .. figure:: /rst/figures/installer_linux.png
     :align: center
-    :width: 520px
 
 *DDS Monitor* portable format
 ==================================

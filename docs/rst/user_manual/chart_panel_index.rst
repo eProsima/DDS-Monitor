@@ -28,14 +28,12 @@ the DataReader.
 
 .. thumbnail:: /rst/figures/screenshots/shapes_domain.png
     :align: center
-    :width: 700px
 
 Filtering the graph by Topic shows only the entities whose endpoints publish in, or subscribe to, the selected
 Topic. The filtered graph opens in a new Tab.
 
 .. thumbnail:: /rst/figures/screenshots/shapes_topic.png
     :align: center
-    :width: 700px
 
 From the *Domain view* you can also open the data type IDL of each Topic,
 and inspect its live data with a :ref:`Spy Topic View <spy_view>` via the **Spy topic data**
@@ -43,7 +41,6 @@ right-click option.
 
 .. thumbnail:: /rst/figures/screenshots/IDL_img.png
     :align: center
-    :width: 700px
 
 Right-clicking the IDL view opens a context menu with options to copy the selected text from the
 IDL to the clipboard (or the full IDL if nothing is selected), select the full text, or copy the title to the
@@ -53,14 +50,12 @@ IDL of the type as received by the monitor. View->Perform ROS 2 Demangling appli
 
 .. thumbnail:: /rst/figures/screenshots/IDL_demangled_context_menu.png
     :align: center
-    :width: 700px
 
 Problems reported by DDS entities are grouped by entity in the Problem Summary section at the bottom of the
 layout. Each problem counter describes the problem and, in some cases, links to the relevant documentation.
 
 .. thumbnail:: /rst/figures/screenshots/problem_detail.png
     :align: center
-    :width: 700px
 
 *DDS Monitor Pro* adds further pane types for visualizing live topic data:
 

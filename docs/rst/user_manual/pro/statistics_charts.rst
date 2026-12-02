@@ -37,7 +37,6 @@ To create a new Statistics Chartbox:
 
 .. thumbnail:: /rst/figures/screenshots/statistics_charts_pro.png
     :align: center
-    :width: 700px
 
 .. _pro_create_new_series_layout:
 

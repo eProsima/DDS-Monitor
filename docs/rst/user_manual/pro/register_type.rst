@@ -18,7 +18,6 @@ already-discovered topic, the Type Registration pane *supplies* a type definitio
 
 .. thumbnail:: /rst/figures/screenshots/register_type_pro.png
     :align: center
-    :width: 700px
 
 .. _register_type_opening:
 

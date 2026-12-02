@@ -74,7 +74,6 @@ Example Requests
 
 .. thumbnail:: /rst/figures/screenshots/ai_arranged_tab_pro.png
     :align: center
-    :width: 700px
 
 .. _pro_ai_assistants_knowledge:
 

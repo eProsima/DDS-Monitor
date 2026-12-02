@@ -102,7 +102,6 @@ Press :code:`Start monitoring!` to enter the application and start monitoring.
 
 .. thumbnail:: /rst/figures/screenshots/main.png
     :align: center
-    :width: 700px
 
 Initiate monitoring
 ===================
@@ -119,7 +118,6 @@ Initialize monitoring in **domain 0** and press :code:`OK`.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Init_domain.png
     :align: center
-    :width: 700px
 
 Add physical and logical panels
 ===============================
@@ -131,7 +129,6 @@ To open the logical and physical panels, click the :code:`···` button in the 
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Add_panels.png
     :align: center
-    :width: 700px
 
 The whole application window is now visible.
 The left sidebar shows a single entity: the domain you have just initiated.
@@ -149,7 +146,6 @@ Once the subscriber is running, the window updates and new information appears i
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Execute_subscriber.png
     :align: center
-    :width: 700px
 
 The number of discovered entities has increased.
 There is now a *DomainParticipant* called :code:`RTPSParticipant`, holding a *DataReader* called
@@ -168,7 +164,6 @@ Double-clicking an entity expands or collapses its child entities.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Information_subscriber.png
     :align: center
-    :width: 700px
 
 Execute publisher
 =================
@@ -183,7 +178,6 @@ this new :code:`RTPSParticipant` is running.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Information_publisher.png
     :align: center
-    :width: 700px
 
 Domain View
 ===========
@@ -197,7 +191,6 @@ that feeds into the Topic, and the subscriber contains the DataReader, shown as 
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Domain_view.png
     :align: center
-    :width: 700px
 
 In this view you can filter by Topic: right-click the Topic name and choose *Filter topic graph* to open the
 filtered graph in a new Tab. You can also see the IDL representation of any Topic: right-click the Topic name and
@@ -206,7 +199,6 @@ This opens a new Tab with the IDL, which can be copied and pasted.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/IDL_img_tutorial.png
     :align: center
-    :width: 700px
 
 These Tabs are not used again, so click the *X* to close all Tabs and return to the
 :code:`New Tab` view.
@@ -221,7 +213,6 @@ remain without data.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Summary.png
     :align: center
-    :width: 700px
 
 .. _change_alias:
 
@@ -234,7 +225,6 @@ and *DataWriter*, to make them easier to identify. To do so, right-click the ent
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Alias_dialog.png
     :align: center
-    :width: 700px
 
 Set the new alias for these entities.
 From now on, the monitor uses this name everywhere.
@@ -257,7 +247,6 @@ to see. This tutorial uses :code:`DATA_COUNT`.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/New_series_data_count.png
     :align: center
-    :width: 700px
 
 A new Dialog then asks you to configure the series to display.
 For :code:`DATA_COUNT`, the data belongs to the *DataWriter*, so choose this entity in the
@@ -271,7 +260,6 @@ For :code:`Statistic kind`, use :code:`SUM` to get the amount of data sent in ea
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Data_count_configuration.png
     :align: center
-    :width: 700px
 
 Clicking :code:`Add` creates the series in the main window without closing the dialog.
 This makes it easy to create a new series similar to the one already created.
@@ -283,7 +271,6 @@ window.
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Data_count_chart.png
     :align: center
-    :width: 700px
 
 In the new chart, the blue series shows the total amount of data packages sent in each time
 interval.
@@ -310,7 +297,6 @@ Use the same bins, start time, and end time configuration parameters as in the p
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Latency_configuration.png
     :align: center
-    :width: 700px
 
 For :code:`Statistic kind`, use several values to get more than one series of statistical data.
 Change the :code:`Statistic kind` and click :code:`Add` for each one to create a series per kind.
@@ -323,7 +309,6 @@ This example uses these statistic kinds:
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Latency_chart.png
     :align: center
-    :width: 700px
 
 The series name, color, axes, and other chart properties can be changed as mentioned in :ref:`chartbox`.
 
@@ -347,7 +332,6 @@ The chart then queries for new data every 5 seconds and retrieves and displays i
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/New_dynamic_series_latency.png
     :align: center
-    :width: 700px
 
 A new Dialog then asks you to configure the series to display.
 For :code:`FASTDDS_LATENCY`, the data relates to two entities.
@@ -366,7 +350,6 @@ This example uses these statistic kinds:
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Dynamic_latency_configuration.png
     :align: center
-    :width: 700px
 
 This chart updates every 5 seconds, displaying the data collected by the monitor within the last 5 seconds.
 The axes update periodically, so zooming and moving the chart are not available in this kind of chart while
@@ -376,7 +359,6 @@ Pausing the chart does not stop new points from appearing, because the data upda
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Dynamic_latency_chart.png
     :align: center
-    :width: 700px
 
 Latency DataPoints
 ------------------
@@ -393,7 +375,6 @@ the :code:`MEAN`, :code:`MAX` and :code:`MIN` in each interval are calculated fr
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/Dynamic_all_latency_chart.png
     :align: center
-    :width: 700px
 
 Dynamic series are configurable, like historic series.
 The label and color of each series can be changed, and the chart can zoom in and out and move along the axis
@@ -413,7 +394,6 @@ Click the *+* button to create a new alert. A dialog opens where you can configu
 
 .. thumbnail:: /rst/figures/screenshots/usage_example/alert_dialog.png
     :align: center
-    :width: 700px
 
 In this dialog, you set the name of the alert, its type, the domain to monitor and the conditions for triggering the alert.
 
@@ -438,7 +418,6 @@ Once set up, the alert appears in the list of alerts, and its metadata is shown 
 
 .. figure:: /rst/figures/screenshots/usage_example/alert_panel_post.png
     :align: center
-    :width: 520px
 
 To remove an alert, right-click it and choose the **Remove Alert** option.
 
@@ -558,7 +537,6 @@ Keep both Shapes Demo windows open throughout the tutorial.
 
 .. thumbnail:: /rst/figures/screenshots/shapes_demo_pro.png
     :align: center
-    :width: 700px
 
 .. _pro_monitor_launch:
 
@@ -570,7 +548,6 @@ The start screen appears; press **Start Monitoring** to enter the main interface
 
 .. figure:: /rst/figures/screenshots/main_pro.png
     :align: center
-    :width: 700px
 
 Initiate Monitoring
 ===================
@@ -610,7 +587,6 @@ Its DataWriters and DataReaders light up, and a bar at the bottom of the view sh
 
 .. figure:: /rst/figures/screenshots/domain_pro.png
     :align: center
-    :width: 700px
 
 Click **Focus topic**: only ``Square`` and the entities on it stay in the view, and **Topic focus: Square**
 appears above it.
@@ -618,7 +594,6 @@ Click **Show all topics** to see the whole domain again.
 
 .. figure:: /rst/figures/screenshots/filter_topic_pro.png
     :align: center
-    :width: 700px
 
 Right-click the ``Square`` topic and choose **Data type IDL view** to open a Topic Type (IDL) pane
 showing the ``ShapeType`` definition with its ``color``, ``x``, ``y``, and ``shapesize``
@@ -670,7 +645,6 @@ Toggle the same menu item again to hide metatraffic.
 
 .. figure:: /rst/figures/screenshots/statistics_filter_pro.png
     :align: center
-    :width: 700px
 
 To restore all manually hidden entities at once, click **Show All Entities** under **ACTIONS** in the
 configuration panel.
@@ -753,7 +727,6 @@ Repeat and add ``y`` as a second series.
 
 .. figure:: /rst/figures/screenshots/topic_time_series_tutorial_pro.png
     :align: center
-    :width: 700px
 
 The chart now shows both the horizontal and vertical position of the circle updating live as the
 shape bounces around the canvas.
@@ -791,7 +764,6 @@ Click **Add XY Series** in the **SERIES** section:
 
 .. figure:: /rst/figures/screenshots/xy_tutorial_pro.png
     :align: center
-    :width: 700px
 
 The scatter plot shows every position where the shape has been during the last :code:`150` samples.
 As the Shapes Demo keeps running, new points appear and old ones drop off once the buffer is full.
@@ -817,7 +789,6 @@ This example uses an Event Chart to follow the ``x`` coordinate of the Triangle 
 
 .. figure:: /rst/figures/screenshots/event_chart_tutorial_pro.png
     :align: center
-    :width: 700px
 
 The chart draws one lane per series, here ``Triangle / x``.
 A new colored interval starts every time the value changes, so the chart shows when each change happened
@@ -854,7 +825,6 @@ The new series appears in the **Custom Series** panel.
 
 .. figure:: /rst/figures/screenshots/custom_series_editor_tutorial_pro.png
     :align: center
-    :width: 700px
 
 Open a Topic Chart (or reuse the ``Circle Position`` chart) and drag the ``Circle distance`` row from
 the **Custom Series** panel onto the chart, or right-click the row and choose **Plot on Time Series**
@@ -864,7 +834,6 @@ arrive.
 
 .. figure:: /rst/figures/screenshots/custom_series_chart_tutorial_pro.png
     :align: center
-    :width: 700px
 
 A custom series can also return text or true/false values, which you plot with **Plot on Event Chart**.
 Custom series definitions can be exported to a ``.json`` file with the |pro_file_up| button in the panel
@@ -888,7 +857,6 @@ The samples of the blue and the red square arrive mixed.
 
 .. figure:: /rst/figures/screenshots/data_table_tutorial_pro.png
     :align: center
-    :width: 700px
 
 See :ref:`pro_data_table` for columns, filters and CSV export.
 
@@ -918,7 +886,6 @@ Select :code:`MEAN` for **Statistic** and click **Add Series**.
 
 .. figure:: /rst/figures/screenshots/statistics_charts_tutorial_pro.png
     :align: center
-    :width: 700px
 
 The series appears in the chart and updates every five seconds, showing the mean publication
 throughput of the Square publishers over time.
@@ -991,7 +958,6 @@ has the Square subscriber for the duration of one message lifetime.
 
 .. figure:: /rst/figures/screenshots/publish_tutorial_pro.png
     :align: center
-    :width: 700px
 
 To publish a continuous stream, enable **Publish continuously** in the **CONTINUOUS** section of
 the configuration panel and set **Interval** to :code:`100` milliseconds.
@@ -1017,7 +983,6 @@ A Type Registration pane opens.
 
 .. figure:: /rst/figures/screenshots/register_type_tutorial_pro.png
     :align: center
-    :width: 700px
 
 The registered type is now available on every monitored domain and can be paired with any topic
 name.
@@ -1059,7 +1024,6 @@ Choose domain :code:`1` and click **OK**: the ``Domain 1 View`` tab shows the im
 
 .. figure:: /rst/figures/screenshots/2_monitors_pro.png
     :align: center
-    :width: 700px
 
 The Explorer Panel lists the entities of both domains, and the **Topics Panel** lists the topics of both,
 each with its domain number.
@@ -1088,7 +1052,6 @@ To switch an open Image Display to another topic later, use its **CHANGE TOPIC**
 
 .. figure:: /rst/figures/screenshots/image_tutorial_pro.png
     :align: center
-    :width: 700px
 
 The pane starts displaying frames as soon as the first one arrives.
 A metadata strip at the bottom of the pane shows the frame resolution, encoding, and a running
@@ -1193,7 +1156,6 @@ tab bar, next to the |pro_save| button, and choose **Dark**.
 
 .. figure:: /rst/figures/screenshots/dark_image_pro.png
     :align: center
-    :width: 700px
 
 The entire application switches to the dark palette immediately.
 Charts use the same series palette in both themes, so existing series stay
@@ -1269,7 +1231,6 @@ as you scrub, the legend reads out the value of every series at the current play
 
 .. figure:: /rst/figures/screenshots/offline_tutorial_pro.png
     :align: center
-    :width: 700px
 
 **File → Save Workspace as...** also works in this window: the workspace remembers the recording, and loading
 it later opens the recording again (see :ref:`pro_workspace_offline`).

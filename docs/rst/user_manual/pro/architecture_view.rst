@@ -19,7 +19,6 @@ traffic figures from their statistics (see :ref:`statistics_readers_panel`).
 
 .. thumbnail:: /rst/figures/screenshots/architecture_view_pro.png
     :align: center
-    :width: 700px
 
 .. _pro_architecture_view_opening:
 

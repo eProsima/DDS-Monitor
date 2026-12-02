@@ -18,7 +18,6 @@ Struct and array fields cannot be plotted directly but can be expanded to reach 
 
 .. thumbnail:: /rst/figures/screenshots/event_chart.png
     :align: center
-    :width: 700px
 
 .. _event_charts_creating:
 

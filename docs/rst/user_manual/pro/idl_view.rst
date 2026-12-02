@@ -14,6 +14,7 @@ becomes available.
 
 .. thumbnail:: /rst/figures/screenshots/idl_pro.png
     :align: center
+    :width: 520px
 
 .. _pro_idl_opening:
 

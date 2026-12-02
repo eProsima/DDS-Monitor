@@ -158,6 +158,7 @@ You connect each client once. The **Connect** page has a card for **Claude Code*
 
 .. figure:: /rst/figures/screenshots/ai_assistants_connect_pro.png
     :align: center
+    :width: 520px
 
 The **Claude Code** and **Codex** cards show whether the client has the monitor:
 
@@ -248,6 +249,7 @@ entries there are, as in **Activity · 12**.
 
 .. figure:: /rst/figures/screenshots/ai_assistants_activity_pro.png
     :align: center
+    :width: 520px
 
 Each entry shows the time, a colored dot, the client's name, what it did and, for a call, how long it took.
 

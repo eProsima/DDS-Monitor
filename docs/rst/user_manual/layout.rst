@@ -125,6 +125,7 @@ the *QoS*, while for a *Process* it shows its *process id*.
 
 .. figure:: /rst/figures/screenshots/Info_panel.png
     :align: center
+    :width: 520px
 
 This information is explained in the section :ref:`info_panel`.
 

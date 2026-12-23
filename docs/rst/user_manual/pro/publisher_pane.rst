@@ -27,18 +27,18 @@ Opening a Topic Publisher
 Open a new Topic Publisher in any of these ways:
 
 * Right-click a topic in the :ref:`topics_panel`, the :ref:`pro_logical_panel`, or the :ref:`Domain View <pro_domain_view>` and choose
-  **Publish topic data**. The option is disabled for built-in and statistics Fast DDS topics, which
+  **Open Topic Publisher**. The option is disabled for built-in and statistics Fast DDS topics, which
   cannot be published.
 
 * Use **Add → Topic Publisher** in the application menu bar.
 
-* Click the **Topic Publisher** tile in the view selector shown in a tab that has no panes open.
+* Click the **Topic Publisher** card of a new tab.
 
 * Click the three-dots button in the header of any existing pane to open the split menu, then choose
   **Split right** or **Split down** and select **Topic Publisher** to open a new Topic Publisher alongside
   the current one, or choose **Replace panel** to replace the current pane with a Topic Publisher.
 
-The **Add** menu and the view selector open the **NEW TOPIC PUBLISHER** form in the right-side
+The **Add** menu and the card open the **NEW TOPIC PUBLISHER** form in the right-side
 configuration panel (see :ref:`pro_publisher_new`).
 
 .. _pro_publisher_new:
@@ -54,7 +54,7 @@ publish on a topic that nobody uses yet:
    (each shown with ``topic: <name>``) and the types you registered (``registered type``). Type in
    **Filter data types...** to narrow it.
 #. Under **TOPIC NAME**, keep the topic name the type was found on, or type any other name.
-#. Click **Create Topic Publisher**.
+#. Click **Open publisher**.
 
 .. _publisher_pane_form:
 
@@ -202,8 +202,7 @@ Pane Header Controls
 * |expand_square| **Expand** / |collapse_square| **Collapse** - maximizes or minimizes the pane; click again to restore the
   previous layout.
 * |gear| **Panel Settings** - opens the :ref:`right_pane_config` sidebar for this pane.
-* |three_dots_menu| **Split** - opens the split menu, which opens a new pane to the right of or below the
-  current one.
+* |three_dots_menu| **Panel Actions** - moves the pane to another tab, replaces it or opens another view next to it.
 * |cross| **Close** - stops the publisher and removes the pane.
 
 .. _publisher_pane_config:
@@ -213,18 +212,21 @@ Right-Side Configuration Panel
 
 Opening the :ref:`right_pane_config` sidebar for a Topic Publisher shows the following sections:
 
-**CURRENT TOPIC**
+**SCOPE**
 
-Read-only summary of the active publisher: topic name, monitor, resolved type name, publisher
-status (active or waiting), and a counter of samples sent on the current topic.
+The topic the publisher writes to, its monitor and its data type.
 
-**CHANGE TOPIC**
+**MONITOR**, **DATA TYPE** and **TOPIC NAME**
 
-* Choose another **Monitor**, a data type and the topic name to publish on (choosing a data type fills
+* Choose another monitor, a data type and the topic name to publish on (choosing a data type fills
   in the name of its topic).
-* **Apply & Reset** stops the current publisher, switches to the new topic, and rebuilds the form from
+* **Apply topic** stops the current publisher, switches to the new topic, and rebuilds the form from
   the new type. It discards the form values entered for the previous topic, stops continuous publishing
   and keeps the interval.
+
+**STATUS**
+
+The status of the publisher (active or waiting) and the number of samples sent on the topic.
 
 **CONTINUOUS**
 
@@ -241,8 +243,8 @@ status (active or waiting), and a counter of samples sent on the current topic.
 
 **PANEL ACTIONS**
 
-* **Replace panel**, **Split right**, and **Split down** each expand a submenu to replace the current
-  pane or open any other pane type alongside it.
+* **Move to tab**, **Replace panel**, **Split right**, and **Split down** move the pane, replace it, or open
+  another view next to it.
 
 .. _publisher_pane_persistence:
 

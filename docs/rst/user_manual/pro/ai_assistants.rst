@@ -35,8 +35,10 @@ A connected assistant can:
 
 * Inspect the monitored system: hosts, users, processes, participants, topics, DataWriters and DataReaders,
   their QoS, each topic's data type (its fields and its IDL), the connections and locators each endpoint reports,
-  the statistics collected, and what the :ref:`Problems <pro_problem_panel>` panel, the
-  :ref:`Issues <pro_issues_panel>` panel and the alerts report.
+  the statistics collected, and what the
+  :ref:`alerts <pro_alerts_dashboard>` and the :ref:`Issues <pro_issues_panel>` panel report.
+  It can list the :ref:`instances <pro_instance_view>` of a topic and the
+  :ref:`data types <pro_data_types_panel>` of a domain, with their conflicts.
   It can also take a screenshot of the monitor window, and read what an open Topic Spy, Image Display,
   Event Chart or Data Table pane shows.
 * Explain problems, such as endpoints that do not match or samples that are lost, from a DDS reference built
@@ -282,8 +284,7 @@ Undo has limits:
 
 * It only closes the tabs and panes that change opened. Settings, renamed or moved tabs, monitors, alerts,
   custom series, registered types and published samples stay as they are, and tabs or panes the change closed
-  are not reopened. A tab that showed the view selector before the change put a pane in it shows the view selector
-  again.
+  are not reopened. A tab that was empty before the change is empty again.
 * It goes back one change only.
 * It only works while no tab or pane has been opened, closed, moved, docked, arranged or renamed since, by you or
   by an assistant. Otherwise **Undo last change** and the menu entry are disabled.
@@ -413,7 +414,7 @@ Known Limitations
 * Leave the monitor window visible when an assistant checks its work on screen: a screenshot of a minimized or
   covered window can show old charts.
 * While a recording is open, what the monitor disables for a recording is also refused to assistants, such as
-  publishing, alerts and starting monitors. A recording holds no statistics.
+  publishing, alerts on statistics and starting monitors. A recording holds no statistics.
 * Undo only closes tabs and panes, one change back (see :ref:`pro_ai_assistants_undo`).
 * The **Activity** page keeps only the last 50 entries of the current session (see
   :ref:`pro_ai_assistants_activity`).

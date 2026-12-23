@@ -29,11 +29,10 @@ Opening an XY Chart
 
 There are several ways to open a new XY Chart pane:
 
-* Use **Add → Topic Chart** in the application menu bar.
+* Use **Add → Topic Chart** in the application menu bar and select **XY Chart** from the **PLOT MODE** dropdown.
 
-* Click **+** at the end of the tab strip and choose the |topic_chart| **Topic Charts** tile in the view
-  picker; when the chart opens, select **XY Chart** from the **PLOT MODE** dropdown in the configuration
-  panel.
+* Click **+** at the end of the tab strip and choose the |topic_chart| **Topic Chart** card. When the chart opens,
+  select **XY Chart** from the **PLOT MODE** dropdown in the configuration panel.
 
 * Click the three-dots button in the header of any existing pane to open the split menu, then choose
   **Split right** or **Split down** and select **Topic Chart** to open a new chart alongside the current
@@ -53,6 +52,8 @@ For each new series, select:
   **X Field**) or a **Custom Series**.
 * Under **Y AXIS**, the source of the Y values in the same way (**Y Field** or **Custom Series**).
   **Same as X topic** reuses the X topic.
+* Under **X INSTANCE** and **Y INSTANCE**, for a topic with a key, the :ref:`instance <pro_instance_view>` whose
+  samples the axis takes, or **All samples**. Each axis has its own, so you can plot one instance against another.
 * Under **PLOT POINT**, which axis update actually plots a point:
 
   * **Every Update** (default) plots a point whenever either axis updates, pairing it with
@@ -155,9 +156,9 @@ Opening the :ref:`right_pane_config` sidebar for an XY Chart (via the |gear| but
 following sections:
 
 * **PLOT MODE** - a dropdown with **Time Series**, **Event Chart**, and **XY Chart**. Selecting
-  another mode opens a replacement form; confirm **Replace pane with ...** to replace the chart
-  and its series, or **Cancel** to return to the existing chart.
-* **PANE SETTINGS** - monitor selection, applied with **Apply & Reset Chart**.
+  another mode asks for confirmation when the chart has series: **Switch** changes the chart and removes them, and
+  **Keep** leaves it as it was.
+* **SCOPE** and **MONITOR** - the monitor of the chart. Choose another and click **Apply monitor** to change it.
 * **CHART NAME** - rename the chart title shown in the pane header.
 * **DISPLAY** - toggles for legend, connecting lines, and running (pause/resume ingestion), and the
   **Max points** setting.
@@ -165,6 +166,6 @@ following sections:
   inline series creation form (**PLOT POINT**, **X AXIS**, **Y AXIS**).
 * **AXES** - lock Y axis or X axis to a fixed range; **Reset Zoom**.
 * **ACTIONS** - show/hide all series, clear chart, save and copy screenshot.
-* **PANEL ACTIONS** - split and replace submenus.
+* **PANEL ACTIONS** - move, replace or split the pane.
 
 See :ref:`right_pane_config` for the full configuration panel reference.

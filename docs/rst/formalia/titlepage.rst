@@ -53,10 +53,15 @@ It extends the open-source version with premium features such as:
   plotting the result on a topic chart.
 * :ref:`On-Demand Statistics Readers <statistics_readers_panel>` |Pro| for controlling which statistics
   DataReaders are active, so only the statistics you ask for are collected.
-* :ref:`Alerts Panel <pro_alerts_panel>` |Pro| as an integrated form in
-  the left sidebar for creating and editing alert rules inline.
-* :ref:`Entity Summary Bar <entity_summary_bar>` |Pro| showing live entity counters at the bottom of the
-  window for a quick overview of the monitored DDS network.
+* :ref:`Alerts <pro_alerts_panel>` |Pro| on statistics, topic fields, custom series, discovery and data types, with
+  a severity and built-in alerts, and an :ref:`Alerts Dashboard <pro_alerts_dashboard>` with what they raised.
+* :ref:`Instance View <pro_instance_view>` |Pro|: list the instances of a topic with a key, such as each robot of a
+  fleet, and spy, chart, table or watch one of them on its own.
+* :ref:`Data Types Panel <pro_data_types_panel>` |Pro|: the data types of each domain, with the ones that applications
+  define in different ways.
+* :ref:`View Groups <pro_view_groups>` |Pro| to gather related tabs, and to export them to other sessions.
+* :ref:`Status Bar <pro_status_bar>` |Pro| with the active alerts and the number of entities of the monitored
+  network.
 * :ref:`Image Display <image_pane>` |Pro| for rendering live image data from DDS topics directly
   inside the monitor workspace.
 * :ref:`Topic Time Series Charts <topic_charts>` |Pro| for plotting live numeric values from any DDS topic as a
@@ -164,7 +169,7 @@ The following table summarizes the differences between *DDS Monitor* and *DDS Mo
       </tr>
       <tr>
         <th>Alert configuration</th>
-        <td>✅ Alerts panel in the left sidebar</td>
+        <td>✅ Alerts panel and dashboard, on statistics, topic data and custom series</td>
         <td>✅ Configuration dialog</td>
       </tr>
       <tr>
@@ -248,6 +253,16 @@ The following table summarizes the differences between *DDS Monitor* and *DDS Mo
         <td>❌</td>
       </tr>
       <tr>
+        <th>Instance View (topics with a key)</th>
+        <td>✅</td>
+        <td>❌</td>
+      </tr>
+      <tr>
+        <th>Data Types panel and type conflicts</th>
+        <td>✅</td>
+        <td>❌</td>
+      </tr>
+      <tr>
         <th>Architecture View</th>
         <td>✅</td>
         <td>❌</td>
@@ -284,7 +299,7 @@ The following table summarizes the differences between *DDS Monitor* and *DDS Mo
       </tr>
       <tr>
         <th>Richer user experience</th>
-        <td>✅ Entity summary bar, tab reordering, inline pane configuration, unified menu bar, domain removal...</td>
+        <td>✅ Status bar, view groups, tab reordering, inline pane configuration, unified menu bar, domain removal...</td>
         <td>❌</td>
       </tr>
     </tbody>

@@ -30,10 +30,10 @@ Opening a Domain View
 Open a Domain View in any of these ways:
 
 * Use **Add → Domain View** in the menu bar. The view opens in a new tab.
-* Click **+** at the end of the tab strip and choose the **Domain View** tile in the view selector.
+* Click **+** at the end of the tab strip and choose the **Domain View** card.
 
-With one monitor running, the view opens on its domain. With several, the **Select DDS Domain** dialog
-asks which one to show. With none, the **Initialize Monitor** dialog opens first (see
+With one monitor running, the view opens on its domain. With several, choose the one to show under **MONITOR** in the
+configuration panel and click **Open**. With none, the **Initialize Monitor** dialog opens first (see
 :ref:`pro_initialize_dialogs`).
 
 .. _pro_domain_view_toolbar:
@@ -94,6 +94,19 @@ namespace goes on a line of its own above the name) and the number of writers (*
 
 When you collapse a row, the lines of the endpoints it contains become one dashed stem per topic,
 labeled with the number of writers and readers it stands for (for example ``2W 1R``).
+
+.. _pro_domain_view_instances:
+
+Instances of a Topic |Pro|
+--------------------------
+
+A topic with a key can show its :ref:`instances <pro_instance_view>` as small boxes in its card, each with a dot
+for its state and a line to the DataWriter that wrote it last.
+Use it to see which writer feeds each robot, sensor or color.
+
+Open the configuration panel with |gear| and click **Choose instances** under the topic. Then select the
+instances, or **All instances**.
+Click an instance in the graph to highlight its line.
 
 .. _pro_domain_view_selection:
 
@@ -159,23 +172,10 @@ Right-clicking an entity opens a context menu with the following actions:
   the Explorer and that section if they are hidden.
 - **Change alias** - opens a dialog to assign a custom display name to the entity.
   The alias is used throughout the application.
-- **View Problems** - filters the Problem Summary panel to show only issues related to this entity.
+- **View Problems** - opens the :ref:`Alerts Dashboard <pro_alerts_dashboard>` with the alerts of this entity.
 
-Right-clicking a topic opens a context menu with **Change alias** and **View problems** plus the
-following actions:
-
-- **Show architecture view** - opens the :ref:`Architecture View <pro_architecture_view>` of this topic.
-- **Data type IDL view** - opens a :ref:`dockable_idl_pane` showing the full IDL type definition
-  for the topic. For ROS 2 topics the IDL is shown demangled by default; see
-  :ref:`ros2_demangling` for details.
-- **Set alert** - opens the :ref:`pro_alerts_panel` with the alert creation form pre-filled for this
-  topic.
-- **Open Data Table** - opens a :ref:`Data Table <pro_data_table>` pane reading this topic.
-- **Spy topic data** - opens a :ref:`dockable_spy_pane` for this topic.
-- **Publish topic data** - opens a :ref:`publisher_pane` for this topic.
-- **Chart topic data** - opens a :ref:`time_series` chart for this topic.
-- **Open image view** - opens an :ref:`image_pane` for this topic (only shown for topics with a
-  recognized image schema or a custom image mapping).
+Right-clicking a topic opens the same menu as in the Topics Panel, described in
+:ref:`topics_panel_context_actions`.
 
 .. _pro_domain_view_metatraffic:
 

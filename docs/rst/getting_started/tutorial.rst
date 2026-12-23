@@ -463,6 +463,10 @@ A separate scenario later in this section demonstrates the :ref:`image_pane`.
     :width: 20
     :alt: gear
 
+.. |pro_key| image:: /rst/figures/icons/pro/key.svg
+    :width: 20
+    :alt: key
+
 .. |pro_pause| image:: /rst/figures/icons/pro/pause.svg
     :width: 20
     :alt: pause
@@ -490,6 +494,10 @@ A separate scenario later in this section demonstrates the :ref:`image_pane`.
 .. |pro_three_dots_menu| image:: /rst/figures/icons/pro/three_dots_menu.svg
     :width: 20
     :alt: three dots menu
+
+.. |pro_types| image:: /rst/figures/icons/pro/types.svg
+    :width: 20
+    :alt: types
 
 .. |pro_topic| image:: /rst/figures/icons/pro/topic.svg
     :width: 20
@@ -595,7 +603,7 @@ Click **Show all topics** to see the whole domain again.
 .. figure:: /rst/figures/screenshots/filter_topic_pro.png
     :align: center
 
-Right-click the ``Square`` topic and choose **Data type IDL view** to open a Topic Type (IDL) pane
+Right-click the ``Square`` topic and choose **Open Topic Type (IDL)** to open a Topic Type (IDL) pane
 showing the ``ShapeType`` definition with its ``color``, ``x``, ``y``, and ``shapesize``
 fields.
 Close the IDL pane once you have inspected it.
@@ -608,8 +616,8 @@ new tab: it shows which DataReaders receive from which DataWriter.
 
 Next, try the visibility controls.
 Click the |pro_gear| button in the Domain View pane header.
-The configuration panel opens on the right and shows **DOMAIN GRAPH** at the top.
-The panel lists all entities grouped into seven collapsible sections: **TOPICS**, **HOSTS**,
+The configuration panel opens on the right and shows **DOMAIN VIEW** at the top.
+Under the monitor, the panel lists all entities grouped into seven collapsible sections: **TOPICS**, **HOSTS**,
 **USERS**, **PROCESSES**, **PARTICIPANTS**, **DATAWRITERS**, and **DATAREADERS**.
 Each section header shows a visible/total count.
 
@@ -638,10 +646,10 @@ an entity by name.
 **Showing metatraffic**
 
 By default metatraffic is hidden.
-Go to **View → Hide/Show Metatraffic** to make it visible.
+Go to **View → Show Metatraffic** to make it visible.
 Many new topic lines and endpoints appear in the graph: the internal statistics topics produced
 by the statistics module.
-Toggle the same menu item again to hide metatraffic.
+Choose **View → Hide Metatraffic** to hide it again.
 
 .. figure:: /rst/figures/screenshots/statistics_filter_pro.png
     :align: center
@@ -657,7 +665,7 @@ Click the |pro_topic| icon in the vertical icon bar on the far left of the windo
 It lists all discovered topics: ``Square``, ``Circle`` and ``Triangle``.
 
 Click the small arrow next to ``Square`` to expand it.
-The fields of ``ShapeType`` are listed: ``color``, ``x``, ``y``, and ``shapesize``.
+The fields of ``ShapeType`` are listed: ``color``, marked **@key**, ``x``, ``y``, and ``shapesize``.
 The numeric fields ``x``, ``y``, and ``shapesize`` are interactive leaf nodes: drag one onto an
 open chart to add a new series, or right-click it and choose **Plot on Time Series** or
 **Plot on Event Chart** to open a new chart with it.
@@ -670,7 +678,7 @@ A text field such as ``color`` goes on an Event Chart (see :ref:`event_charts`).
 Spy a Topic
 ===========
 
-Right-click ``Square`` in the **Topics Panel** and select **Spy topic data**.
+Right-click ``Square`` in the **Topics Panel** and select **Open Topic Spy**.
 A Topic Spy pane opens and immediately starts receiving live samples from the Square
 publishers.
 
@@ -682,6 +690,25 @@ Use the |pro_play| / |pro_pause| button in the pane header to pause or resume th
 closing the pane.
 While paused, the last received sample stays visible for inspection.
 
+Tell the Instances Apart
+========================
+
+The spy shows the blue and the red square mixed, because both are samples of the same topic.
+The ``color`` field is the key of ``ShapeType``, so each color is an :ref:`instance <pro_instance_view>` of the
+topic, and the monitor can show each one on its own.
+
+Click ``Square`` in the **Topics Panel**.
+The **INSTANCES** section under the list shows ``BLUE`` and ``RED``.
+Click |pro_key| in the title of that section to open them in an Instance View, and select ``BLUE`` to see its details.
+
+.. figure:: /rst/figures/screenshots/instances_tutorial_pro.png
+    :align: center
+
+Click **Spy this instance**: the new Topic Spy shows the samples of the blue square only.
+**Chart this instance** and **Open Data Table** do the same with a chart and with a table.
+
+Close the Instance View and the new spy, and go back to the first Topic Spy for the next step.
+
 Split Panes
 ===========
 
@@ -689,14 +716,14 @@ Split Panes
 With the Topic Spy pane open, split it to place a chart next to it.
 
 Click the **...** (three-dots) button in the Topic Spy pane header and hover over **Split right**.
-A submenu lists all available pane types. Select **Topic Chart** to open a new
+A submenu lists all the views. Select **Topic Chart** to open a new
 chart pane to the right of the Topic Spy pane.
 
 .. figure:: /rst/figures/screenshots/resize_pro.png
     :align: center
 
 Drag the vertical divider between the panes to resize them as needed.
-The configuration panel opens automatically with the creation form for the new chart.
+The configuration panel of the new chart opens automatically.
 
 Up to six panes can be open in a single tab at the same time.
 
@@ -705,18 +732,11 @@ Plot a Topic Chart
 
 With the new chart pane open next to the Topic Spy pane, configure it to track the Circle's
 position.
-The configuration panel shows the **NEW TOPIC CHART** creation form at the top.
+The chart opens empty, and its configuration panel shows **TIME SERIES CHART** at the top.
 
-Make sure **Time Series** is selected in **PLOT MODE**, then fill in the form:
-
-* **MONITOR**: :code:`Domain 0`.
-* **TIME WINDOW**: :code:`60` seconds (``00`` d ``00`` h ``01`` m ``00`` s), so the last minute of
-  data is visible.
-* **ADVANCED**: leave **Max points** at :code:`500`.
-* Click **Create Topic Chart**.
-
-The chart is created and the configuration panel switches to **TIME SERIES CHART**.
-Under **CHART NAME**, type ``Circle Position`` to label this chart.
+* Make sure **Time Series** is selected in **PLOT MODE**, and that **SCOPE** shows :code:`Domain 0`.
+* Under **CHART NAME**, type ``Circle Position`` to label this chart.
+* Under **AXES**, set **Time window** to :code:`60` seconds, so the last minute of data is visible.
 
 Click **Add Series** in the **SERIES** section.
 The inline form expands: type ``Circle`` in the **Filter topics** box.
@@ -736,6 +756,8 @@ You can also add series without using the configuration panel:
 
 * **From the Topics Panel** - expand ``Circle`` in the **Topics Panel** and drag the ``shapesize``
   leaf directly onto the chart; a third series appears immediately.
+* **From the instances** - drag ``BLUE`` from the **INSTANCES** section of ``Square`` onto the chart and choose ``x``.
+  The new series, ``Square / x [color=BLUE]``, plots the blue square only.
 * **From the Topic Spy pane** - right-click the ``x`` field in the Topic Spy pane and select **Plot on Time Series**
   to open a new chart for that field, or drag any numeric leaf from the sample tree onto an
   already-open chart to add it as a new series.
@@ -749,12 +771,10 @@ Plot an XY Chart
 A Time Series chart shows each value changing over time.
 To see the shape's trajectory, with ``x`` plotted against ``y``, add an XY Chart below the first chart.
 
-#. Click |pro_three_dots_menu| **Split** in the ``Circle Position`` chart header, hover over **Split down**
+#. Click |pro_three_dots_menu| in the ``Circle Position`` chart header, hover over **Split down**
    and select **Topic Chart**.
-#. In the **NEW TOPIC CHART** form, choose **XY Chart** in **PLOT MODE**. The form becomes
-   **NEW XY CHART**.
-#. Keep **MONITOR** at ``Domain 0``, set **Max points** to :code:`150` under **ADVANCED** to keep the
-   scatter plot readable, and click **Create XY Chart**.
+#. In the configuration panel, choose **XY Chart** in **PLOT MODE**. The panel becomes **XY CHART**.
+#. Under **DISPLAY**, set **Max points** to :code:`150` to keep the scatter plot readable.
 
 Click **Add XY Series** in the **SERIES** section:
 
@@ -779,11 +799,9 @@ An :ref:`Event Chart <event_charts>` instead shows when a discrete field changes
 which suits strings, booleans, enums and the coordinates of a shape.
 This example uses an Event Chart to follow the ``x`` coordinate of the Triangle publisher.
 
-#. Open a new Topic Chart: click |pro_plus| **New tab** and choose the **Topic Charts** card, or use
-   |pro_three_dots_menu| **Split** in an existing chart header and select **Topic Chart**.
-#. In the **NEW TOPIC CHART** form, choose **Event Chart** in **PLOT MODE**. The form becomes
-   **NEW EVENT CHART**.
-#. Keep **MONITOR** at ``Domain 0``, leave **TIME WINDOW** at two minutes and click **Create Event Chart**.
+#. Open a new Topic Chart: click |pro_plus| **New tab** and choose the **Topic Chart** card, or use
+   |pro_three_dots_menu| in an existing chart header and select **Topic Chart**.
+#. In the configuration panel, choose **Event Chart** in **PLOT MODE**. The panel becomes **EVENT CHART**.
 #. Click **Add Series** in the **SERIES** section, select the ``Triangle`` topic, pick the ``x`` field and
    click **Add Series**.
 
@@ -793,6 +811,8 @@ This example uses an Event Chart to follow the ``x`` coordinate of the Triangle 
 The chart draws one lane per series, here ``Triangle / x``.
 A new colored interval starts every time the value changes, so the chart shows when each change happened
 and how long each value lasted.
+In the image, the publisher stopped for a few seconds: the triangle kept its last ``x``, which shows as one long
+interval.
 Add more fields, such as ``y``, or a custom series such as ``Circle distance`` to compare them in separate lanes.
 The same chart type also works with an :ref:`offline recording <offline_mode>`.
 
@@ -867,18 +887,16 @@ Besides raw topic values, *DDS Monitor Pro* can visualize pre-computed DDS stati
 This section adds a live publication throughput chart for the Square publishers.
 
 Click |pro_plus| **New tab** at the end of the tab strip.
-In the new tab, click the **Statistics Charts** card.
-The configuration panel opens the creation form for the new chart: **NEW STATISTICS CHART**.
-Fill in the form:
+In the new tab, click the **Statistics Chart** card.
+The configuration panel shows **NEW STATISTICS CHART**. Choose:
 
-* **CHART TYPE**: choose *Live (real-time)*.
-* **DATA KIND**: choose :code:`PUBLICATION_THROUGHPUT`.
-* **TIME WINDOW**: :code:`120` seconds (``00`` d ``00`` h ``02`` m ``00`` s, the default).
-* **UPDATE PERIOD**: :code:`5` seconds (the default).
-* Click **Create Real-Time Chart**.
+* **Chart type**: *Live (real-time)*.
+* **Data kind**: :code:`PUBLICATION_THROUGHPUT`.
 
-The chart pane opens and the configuration panel switches to **STATISTICS CHART LIVE**.
-A real-time chart is created without series, so add one now.
+Click **Open chart**. The configuration panel switches to **STATISTICS CHART LIVE**.
+Set **Update period** to :code:`5` seconds under **DISPLAY**, and **Time window** to :code:`120` seconds under
+**AXES**.
+A real-time chart opens without series, so add one now.
 Click **Add Series** in the **SERIES** section.
 The inline form expands with a **Source** selector.
 Choose **Topic** and then ``Square`` as the source entity.
@@ -891,7 +909,7 @@ The series appears in the chart and updates every five seconds, showing the mean
 throughput of the Square publishers over time.
 Under **CHART NAME**, rename this chart to ``Throughput`` to make it easy to identify later.
 
-Under **AXES**, enable **Lock Y axis** to keep the vertical scale stable.
+Under **AXES**, enable **Lock Y axis** and set **Y min** to :code:`0` to keep the vertical scale stable.
 Under **ACTIONS**, click **Export to CSV** at any time to save the chart data to a file for
 offline analysis.
 
@@ -899,7 +917,7 @@ Enable and Disable Statistics
 =============================
 
 To save resources, *DDS Monitor Pro* only collects a statistic while something is using it.
-Creating the throughput chart in the previous section automatically enabled the
+Opening the throughput chart in the previous section automatically enabled the
 ``PUBLICATION_THROUGHPUT`` reader.
 The **Enable / Disable Statistics** panel shows which statistics readers are active and lets you
 control them.
@@ -910,26 +928,33 @@ Each statistic is listed with a toggle.
 The ``PUBLICATION_THROUGHPUT`` reader shows an information marker indicating it is active only because
 the throughput chart needs it. If you delete that chart, the reader is removed again automatically.
 
-Alerts create statistics readers the same way. Create one and watch its reader appear:
-
-#. Click the |pro_alert| icon in the shortcuts toolbar, or the **+** button in the
-   :ref:`Alerts Panel <pro_alerts_panel>`, to open the alert creation form.
-#. Set an **Alert kind** of **New Data** (fires when new data is published on a topic), set the
-   **Topic** filter to ``Square``, and give the alert a name.
-#. Click **Add Alert**.
-
-The **New Data** alert monitors the ``DATA_COUNT`` statistic reported by the DataWriters of the
-topic, so creating it automatically enables the ``DATA_COUNT`` reader.
-Return to the **Enable / Disable Statistics** panel and note that ``DATA_COUNT`` now appears active
-with an information marker, like ``PUBLICATION_THROUGHPUT`` did for the chart. It stays only
-as long as the alert exists.
-See :ref:`pro_alerts_panel` for the full alert configuration reference.
-
 Toggle a statistic on to keep its reader active permanently, even when no chart or alert uses it, so
 its data is always available.
 Toggle it off to stop collecting that statistic entirely.
 **Enable All** and **Disable All** switch every statistic at once.
-See :ref:`statistics_readers_panel` for the full behavior, including which readers alerts create.
+See :ref:`statistics_readers_panel` for the full behavior.
+
+Create an Alert
+===============
+
+An :ref:`alert <pro_alerts_panel>` watches the system for you.
+This one warns when the red or the blue square gets close to the right edge of the canvas.
+
+#. Click the |pro_alert| icon in the icon bar to open the **Alerts** panel, and click |pro_plus| **New alert** in its
+   title. The editor opens in the lower part of the panel.
+#. Under **SOURCE**, set **Source** to **Topic data member**.
+#. Under **SCOPE**, choose the ``Square`` topic and its ``x`` field. In **One alert per**, choose **Instance key**,
+   so that each color has its own alert.
+#. Under **CONDITION**, set **Raise when** to **Value**, and **Is** to *above* :code:`200`.
+#. Under **NAME**, type ``Square on the right``, and click **Add alert**.
+
+As the squares move, the alert fires for each color, and it is resolved a few seconds after the square moves away.
+Click the warnings counter in the status bar to open the :ref:`Alerts Dashboard <pro_alerts_dashboard>`, which lists
+what the alerts raised. Click a row to see its details.
+
+The panel also lists the :ref:`built-in alerts <pro_alerts_builtin>`, which raise the problems that the applications
+report, such as incompatible QoS, with nothing to set up.
+See :ref:`pro_alerts_examples` for other alerts to try.
 
 Publish Topic Data
 ==================
@@ -938,11 +963,11 @@ The *Topic Publisher* lets you inject custom DDS samples directly from the monit
 writing any code.
 This section publishes a new ``Square`` shape that appears in the Shapes Demo subscriber window.
 
-Right-click ``Square`` in the **Topics Panel** and select **Publish topic data**.
+Right-click ``Square`` in the **Topics Panel** and select **Open Topic Publisher**.
 A Topic Publisher pane opens and the configuration panel shows **PUBLISHER** at the top.
 
-The **CURRENT TOPIC** section shows the topic name (``Square``), the domain (:code:`Domain 0`),
-the resolved type name (``ShapeType``), the publisher status, and a samples-sent counter.
+The **SCOPE** section shows the topic name (``Square``), the domain (:code:`Domain 0`) and
+the data type (``ShapeType``). **STATUS** shows whether the publisher is active and the number of samples sent.
 
 The pane body fills with an auto-generated form with one row per field in ``ShapeType``.
 Fill in the form: ``PURPLE`` for **color**, :code:`100` for **x** and **y**, and :code:`40` for
@@ -952,7 +977,7 @@ all fields with random valid values automatically.
 
 Click **Publish** (the blue button at the bottom of the pane body), or **Publish once** in the
 **ACTIONS** section of the configuration panel, to send a single sample.
-The samples-sent counter in **CURRENT TOPIC** increments to :code:`1`.
+The counter in **STATUS** shows **Sent: 1**.
 A purple square appears in the Shapes Demo instance that
 has the Square subscriber for the duration of one message lifetime.
 
@@ -979,18 +1004,19 @@ A Type Registration pane opens.
 #. In the **REGISTER AS** field, change the name to a new one, for example ``MyShapeType``.
    Because this name is not a struct in the loaded IDL, the type is registered under it as an
    alias of ``ShapeType``.
-#. Click **Save**. The pane reports that the type was registered successfully.
+#. Under **REGISTER FOR**, keep **All domains, and the ones monitored later**.
+#. Click **Save**. The pane reports that the type was registered.
 
 .. figure:: /rst/figures/screenshots/register_type_tutorial_pro.png
     :align: center
 
 The registered type is now available on every monitored domain and can be paired with any topic
-name.
+name. The |pro_types| **Data Types** panel, in the icon bar, lists it with the types discovered on the network.
 Although there is no topic using ``MyShapeType`` in this tutorial, you could now publish it on any
 topic from the :ref:`Topic Publisher <publisher_pane>` shown in the previous section, and the publisher
 form would be built automatically from the registered type.
 See :ref:`register_type` for the full workflow, including uploading IDL files with ``#include``
-directives.
+directives, and :ref:`pro_data_types` for when a type needs to be registered.
 
 Add a Second Monitor
 ====================
@@ -1019,8 +1045,8 @@ The next section displays a live image topic, so this step runs an image publish
    Enter :code:`1`, and click **OK**.
 
 To see the new domain, click |pro_plus| **New tab** and then the **Domain View** card.
-Because two monitors are running, the **Select DDS Domain** dialog asks which domain to show.
-Choose domain :code:`1` and click **OK**: the ``Domain 1 View`` tab shows the image publisher.
+Because two monitors are running, the configuration panel asks which one to show.
+Choose ``Domain 1`` under **MONITOR** and click **Open**: the ``Domain 1 View`` tab shows the image publisher.
 
 .. figure:: /rst/figures/screenshots/2_monitors_pro.png
     :align: center
@@ -1040,15 +1066,15 @@ The *Image Display* renders live image frames from a DDS topic directly inside t
 The image publisher started in the previous section is already running on domain :code:`1`
 and sending frames on the topic.
 
-In the **Topics Panel**, right-click on the image topic and select **Open image view**.
+In the **Topics Panel**, right-click on the image topic and select **Open Image Display**.
 A new Image Display pane opens subscribed to that topic and the configuration panel shows **IMAGE DISPLAY** at
 the top.
 
 Alternatively, go to **Add → Image Display**. In the **NEW IMAGE DISPLAY** form, select
-**Domain 1** under **MONITOR**, pick your image topic under **IMAGE TOPIC** (the list shows only the
-image topics), and click **Create Image Display**.
-To switch an open Image Display to another topic later, use its **CHANGE TOPIC** section and click
-**Apply & Reset**.
+**Domain 1** under **MONITOR**, pick your image topic under **TOPIC** (the list shows only the
+image topics), and click **Open topic**.
+To switch an open Image Display to another topic later, choose it under **TOPIC** and click
+**Apply topic**.
 
 .. figure:: /rst/figures/screenshots/image_tutorial_pro.png
     :align: center
@@ -1081,9 +1107,9 @@ with no width/height/encoding fields), you can still render it by mapping its fi
     which is the case this mapping is for.
 
 Open a new Image Display (**Add → Image Display**).
-In the **NEW IMAGE DISPLAY** form, select **Domain 1** under **MONITOR**. If the image topic does not appear under **IMAGE TOPIC**, select it
-under **CONFIGURE A CUSTOM TOPIC** instead and click **Configure as image topic**.
-The **CONFIGURE IMAGE TOPIC** panel opens.
+In the **NEW IMAGE DISPLAY** form, select **Domain 1** under **MONITOR**. If the image topic does not appear under
+**TOPIC**, select it under **CUSTOM IMAGE TOPICS** instead and click **Configure as image topic**. The
+**CONFIGURE IMAGE TOPIC** panel opens.
 
 .. figure:: /rst/figures/screenshots/custom_image_mapping_pro.png
     :align: center
@@ -1098,7 +1124,7 @@ Each slot's dropdown lists only fields of a compatible data type, and when the t
 field you can enable the **Fixed value** switch to supply a constant instead.
 
 Click **Save mapping**.
-The topic becomes selectable under **IMAGE TOPIC**; select it and click **Create Image Display** to
+The topic becomes selectable under **TOPIC**; select it and click **Open topic** to
 render it just like a standard image topic.
 See :ref:`image_pane_custom_topic` for the full mapping reference.
 
@@ -1120,7 +1146,7 @@ Save and Restore a Workspace
 ==============================
 
 *DDS Monitor Pro* saves the complete session state, including monitors, pane layouts, charts, and
-alert rules, to a workspace file and restores it exactly on the next launch.
+alerts, to a workspace file and restores it exactly on the next launch.
 
 Click the |pro_save| button at the right end of the tab bar, or go to
 **File → Save Workspace as...**.
@@ -1131,7 +1157,7 @@ The file is written with the ``.fdmw`` extension.
 
 To verify that the restore works, go to **File → Load Workspace...** and select the
 ``shapes_tutorial.fdmw`` file.
-All tabs, pane layouts, chart series, chart settings, alert rules, sidebar state, theme,
+All tabs, pane layouts, chart series, chart settings, alerts, sidebar state, theme,
 and toolbar visibility are restored exactly as they were.
 Each monitor reopens in a waiting state and populates as the Shapes Demo processes are rediscovered.
 

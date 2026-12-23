@@ -148,7 +148,7 @@ Opening an Image Display
 Open a new Image Display in any of these ways:
 
 * Right-click a topic in the :ref:`topics_panel`, the :ref:`pro_logical_panel`, or the :ref:`Domain View <pro_domain_view>` and choose
-  **Open image view**. The option is visible and enabled only for topics with a recognized image schema or a
+  **Open Image Display**. The option is available only for topics with a recognized image schema or a
   custom mapping.
 
 * In a :ref:`Topic Spy <dockable_spy_pane>` of an image topic, click |image_view| **View this topic as
@@ -162,10 +162,9 @@ Open a new Image Display in any of these ways:
   Spy of an image topic, **Split right** and **Split down** open the Image Display on the spied topic
   directly.
 
-When you create an Image Display from the configuration sidebar, the **NEW IMAGE DISPLAY** form lists only
-image-compatible topics under **IMAGE TOPIC**. When a domain has no compatible topic, it shows
-*No compatible topics. Map a custom one below.* and offers the :ref:`Custom Image Topic
-<image_pane_custom_topic>` flow described next.
+An Image Display opened without a topic shows **NEW IMAGE DISPLAY** in its configuration panel. Choose the monitor
+and the topic, and click **Open topic**. The list holds only the topics that carry images; for any other topic, use
+the :ref:`Custom Image Topic <image_pane_custom_topic>` flow described next.
 
 .. _image_pane_custom_topic:
 
@@ -177,9 +176,9 @@ has a byte-array field but no ``width``, ``height``, or ``encoding`` fields. Wit
 mapping you can turn such a topic into an Image Display by telling the monitor how to read the image out
 of its fields.
 
-To start, in the **NEW IMAGE DISPLAY** form select the topic under **CONFIGURE A CUSTOM TOPIC** and click
+To start, select the topic under **CUSTOM IMAGE TOPICS** in the configuration panel of an Image Display and click
 **Configure as image topic**. The **CONFIGURE IMAGE TOPIC** panel then opens. Only topics that can carry
-image data (topics whose type has a byte-array field) are listed. When there are none, the form shows
+image data (topics whose type has a byte-array field) are listed. When there are none, the panel shows
 *No topics here can carry image data (need a byte-array field).*
 
 **VISUALIZATION MODE**
@@ -217,7 +216,7 @@ For example, take a raw-image topic whose type uses ``cols``, ``rows``, ``color_
 **ACTIONS**
 
 * **Save mapping** - validates the mapping against the topic type and stores it. On success the topic
-  becomes selectable in the **IMAGE TOPIC** list so you can immediately **Create Image Display**.
+  becomes selectable in the **TOPIC** list, so you can show it with **Open topic** or **Apply topic**.
 * **Remove mapping** - shown only when the topic already has a mapping; deletes it.
 * **Cancel** - discards the mapping without saving.
 
@@ -262,7 +261,7 @@ Pane Header Controls
 * |expand_square| **Expand** / |collapse_square| **Collapse** - maximizes or minimizes the pane; click again to restore the
   previous layout.
 * |gear| **Panel Settings** - opens the :ref:`right_pane_config` sidebar for this pane.
-* |three_dots_menu| **Split** - opens the split menu, which opens a new pane to the right or below.
+* |three_dots_menu| **Panel Actions** - moves the pane to another tab, replaces it or opens another view next to it.
 * |cross| **Close** - stops the subscription and removes the pane.
 
 .. _image_pane_config:
@@ -273,9 +272,8 @@ Right-Side Configuration Panel
 Opening the :ref:`right_pane_config` sidebar for an Image Display (via the |gear| button) shows the
 following sections:
 
-* **TOPIC** - read-only labels showing the current topic name and monitor.
-* **CHANGE TOPIC** - monitor and topic selection; click **Apply & Reset** to switch to the new topic
-  and restart the subscription.
+* **SCOPE** - the topic shown and its monitor.
+* **MONITOR** and **TOPIC** - choose another image topic and click **Apply topic** to show it.
 * **CUSTOM IMAGE TOPICS** - select a topic that can carry image data and click **Configure as image
   topic** to open the :ref:`custom mapping <image_pane_custom_topic>` panel.
 * **PLAYBACK** - toggle *Active (receiving frames)* to start or stop the frame stream (equivalent to
@@ -285,6 +283,6 @@ following sections:
 * **FRAME INFO** - visible once frames arrive; shows resolution, encoding, and frame count.
 * **ACTIONS** - **Save Screenshot** saves the current frame as a PNG; **Copy Screenshot** copies it
   to the clipboard.
-* **PANEL ACTIONS** - split and replace submenus.
+* **PANEL ACTIONS** - move, replace or split the pane.
 
 See :ref:`right_pane_config` for the full configuration panel reference.

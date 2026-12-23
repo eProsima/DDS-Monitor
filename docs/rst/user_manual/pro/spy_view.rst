@@ -23,8 +23,9 @@ Opening a Topic Spy
 To open a new Topic Spy, do one of the following:
 
 * Right-click a topic in the :ref:`topics_panel`, the :ref:`pro_logical_panel`, or the :ref:`Domain View <pro_domain_view>` and
-  choose **Spy topic data**.
-* Use **Add → Topic Spy** in the application menu bar.
+  choose **Open Topic Spy**.
+* Use **Add → Topic Spy** in the application menu bar, choose the topic and click **Open topic**.
+* Right-click an :ref:`instance <pro_instance_view>` of a topic and choose **Spy this instance**.
 * Click the three-dots button in the header of any existing pane, choose **Split right** or
   **Split down**, and select **Topic Spy** to open a new Topic Spy alongside the current one,
   or choose **Replace panel** to replace the current pane with a Topic Spy.
@@ -34,7 +35,7 @@ To open a new Topic Spy, do one of the following:
 Pane Header Controls
 ====================
 
-* The header shows the name of the topic being spied.
+* The header shows the name of the topic and its domain, or the instances chosen.
 * |play| **Play** / |pause| **Pause** - starts and stops the live subscription without closing the pane.
 * |copy| **Copy JSON** - copies the last received sample as JSON to the clipboard.
 * |image_view| **View this topic as an image** - opens an :ref:`Image Display <image_pane>` of the
@@ -43,7 +44,7 @@ Pane Header Controls
 * |expand_square| **Expand** / |collapse_square| **Collapse** - maximizes or minimizes the pane; click again to restore the previous
   layout.
 * |gear| **Panel Settings** - opens the :ref:`right_pane_config` sidebar for this pane.
-* |three_dots_menu| **Split** - opens the split menu, for opening a new pane to the right or below.
+* |three_dots_menu| **Panel Actions** - moves the pane to another tab, replaces it or opens another view next to it.
 * |cross| **Close** - stops the subscription and removes the pane.
 
 .. _pro_spy_config:
@@ -51,15 +52,18 @@ Pane Header Controls
 Right-Side Configuration Panel |Pro|
 ====================================
 
-When the :ref:`right_pane_config` sidebar is open for a Topic Spy it shows four sections:
+When the :ref:`right_pane_config` sidebar is open for a Topic Spy it shows these sections:
 
-* **PANE SETTINGS** - select a different monitor and topic, then apply with **Apply & Reset**,
-  which restarts the subscription on the new topic immediately.
+* **SCOPE**, **MONITOR** and **TOPIC** - the topic shown. Choose another one and click **Apply topic** to change it,
+  which clears the samples shown.
+* **INSTANCES** - for a topic with a key, the instances to show, up to 12. With none chosen, the spy shows the samples
+  of all of them.
+* **TRAFFIC** - the number of samples received, their rate and the time since the last one. **Show traffic** hides
+  these numbers.
 * **PLAYBACK** - toggle to start or stop the live subscription without leaving the sidebar.
 * **ACTIONS** - **Expand All** and **Collapse All** to unfold or fold the entire sample tree at once,
   **Clear** to discard all received samples, and **Copy JSON to Clipboard** to copy the last sample.
-* **PANEL ACTIONS** - **Replace panel**, **Split right**, and **Split down** submenus, to replace the
-  current pane or open a new pane alongside it.
+* **PANEL ACTIONS** - move, replace or split the pane.
 
 You can have several Topic Spy panes open at once, each subscribing to a different or the same topic.
 

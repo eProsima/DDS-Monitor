@@ -97,6 +97,13 @@ restoring workspaces, and closing the application.
     Loads :ref:`Custom Series <custom_series_panel>` definitions from a ``.json`` file previously
     written with *Export Custom Series...*.
 
+**Export Alerts...** and **Import Alerts...** |Pro|
+    Save the :ref:`alerts <pro_alerts_panel>` to a file, and load them in another session or on another machine.
+
+**Export Views...** and **Import Views...** |Pro|
+    Save tabs and :ref:`view groups <pro_view_groups>`, with their panes and settings, to a file, and open them next
+    to the ones of another session. A :ref:`workspace <workspace>` replaces the whole session instead.
+
 .. _pro_export_data:
 
 **Export Charts to CSV**
@@ -148,8 +155,7 @@ Edit
 ====
 
 The **Edit** menu contains actions for managing the data in the current session: cleaning up
-entities, clearing statistics, configuring alerts, scheduling maintenance tasks, and resetting the
-display.
+entities, clearing statistics, scheduling maintenance tasks, and resetting the display.
 
 .. figure:: /rst/figures/screenshots/menu_edit_pro.png
     :align: center
@@ -174,19 +180,11 @@ display.
     removal, and/or inactive-entity cleanup.
     Use it in long-running monitoring sessions that need periodic housekeeping.
 
-.. _pro_alerts_configuration:
-
-**Alerts Configuration**
-    Opens the *Alerts Configuration* dialog to set the **Polling time (ms)**, which is how often
-    alert timeouts are checked.
-    Alert rules are created and edited in the :ref:`pro_alert_configuration_panel` of the
-    left sidebar.
-
 .. _pro_refresh_button:
 
 **Refresh**
     Resets the currently selected entity and rebuilds the entity lists from the data the monitor
-    holds. Also available with the **Ctrl+R** keyboard shortcut.
+    holds. Also available with the **Ctrl+R** and **F5** keyboard shortcuts.
     Use it if entities seem to be missing from the Explorer Panel or the display looks out of sync.
 
 .. _pro_clear_log:
@@ -219,6 +217,12 @@ Each pane can be docked or split anywhere in the layout.
 **Architecture View** |Pro|
     Which DataReaders receive from which DataWriter on one topic, and what the endpoints report about each
     connection. See :ref:`pro_architecture_view`.
+
+**Instance View** |Pro|
+    The instances of a topic with a key, and their state. See :ref:`pro_instance_view`.
+
+**Alerts Dashboard** |Pro|
+    What the alerts raised, active and resolved. See :ref:`pro_alerts_dashboard`.
 
 .. _pro_display_historic_data_button:
 .. _pro_display_dynamic_data_button:
@@ -274,10 +278,8 @@ Each pane can be docked or split anywhere in the layout.
     See :ref:`register_type` for details.
 
 **Alert**
-    Opens the alert creation form in the :ref:`pro_alerts_panel` of the left sidebar, to define a
-    new alert rule based on a DDS statistic threshold.
-    The new alert appears in the :ref:`pro_alerts_panel` and triggers notifications when the
-    configured condition is met.
+    Opens the alert editor in the :ref:`pro_alerts_panel` of the left sidebar, to create an alert on a statistic,
+    a field of a topic, a custom series or another source.
 
 .. _pro_view_menu:
 
@@ -378,6 +380,9 @@ application information.
 **Documentation**
     Opens this documentation in the default browser.
 
+**Keyboard Shortcuts**
+    Opens the list of keyboard shortcuts.
+
 **Release Notes**
     Opens the release notes of the latest *DDS Monitor Pro* version in the default browser.
 
@@ -413,6 +418,7 @@ The tab strip runs under the menu bar, above the panes:
 
 * The tabs. Drag a tab to move it, right-click it to rename or close it (see :ref:`pro_workspace_tabs`).
 * |plus| **New tab** opens a new tab.
+* |new_view_group| **New view group** gathers tabs in a group (see :ref:`pro_view_groups`).
 * |save| **Save Workspace** saves the workspace to its current file (see :ref:`workspace_saving`).
 * The theme button, at the right end, chooses **System**, **Light** or **Dark** (see :ref:`theming`).
 
@@ -428,15 +434,34 @@ Keyboard Shortcuts
         - Action
     *   - **Ctrl+S**
         - Save the workspace to its current file (see :ref:`workspace_saving`).
-    *   - **Ctrl+R**
+    *   - **Ctrl+Shift+S** / **Ctrl+O**
+        - Save the workspace to another file, or load one.
+    *   - **Ctrl+R** / **F5**
         - Refresh (see :ref:`pro_refresh_button`).
+    *   - **Ctrl+B**
+        - Show or hide the Explorer panel.
+    *   - **Ctrl+T**
+        - Open a new tab.
     *   - **Ctrl+W**
         - Close the current tab.
+    *   - **Ctrl+Shift+T**
+        - Open the last closed tab or group again.
+    *   - **F2**
+        - Rename the current tab.
     *   - **Ctrl+Tab** / **Ctrl+Shift+Tab**
         - Go to the next or previous tab.
+    *   - **Ctrl+Alt+PgDn** / **Ctrl+Alt+PgUp**
+        - Go to the next or previous :ref:`view group <pro_view_groups>`.
+    *   - **Ctrl+Shift+E** / **Ctrl+Shift+O**
+        - Split the selected pane to the right or down.
+    *   - **F11**
+        - Maximize or restore the selected pane.
+    *   - **Ctrl+D**
+        - Close the selected pane.
     *   - **Enter**
         - On the start screen, start monitoring a domain.
 
+**Help → Keyboard Shortcuts** lists them all.
 The :ref:`Domain View <pro_domain_view_keys>` has keys of its own.
 
 .. _Issues: https://github.com/eProsima/DDS-Monitor/issues

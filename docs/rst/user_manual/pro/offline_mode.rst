@@ -71,6 +71,8 @@ The playback bar is only visible in offline mode. It has the following controls.
     * **Jump to start** - moves the cursor to the beginning.
     * **Back 5 seconds** (*-5s*) and **Forward 5 seconds** (*+5s*).
     * A round **play / pause** button.
+    * **Previous alert** and **Next alert** - move the cursor to the previous or next moment when an alert was raised.
+      They appear when the recording has any. The same moments are marked under the timeline.
     * A **loop** toggle - repeats playback continuously; the tooltip reads *Looping on* when active.
 
 **Speed (right)**
@@ -96,18 +98,21 @@ Event Charts plot up to 500 change events per lane; larger lanes ask for an even
 :ref:`pro_data_table_offline`.
 Spy and image panes show the last sample at or before the
 playback cursor (and appear empty before the first sample arrives). The following panes and panels are
-available offline: :ref:`Topic Charts <topic_charts>`, :ref:`Topic Spies <dockable_spy_pane>`,
+available offline: :ref:`Domain Views <pro_domain_view>`, :ref:`Architecture Views <pro_architecture_view>`,
+:ref:`Instance Views <pro_instance_view>`, the :ref:`Alerts Dashboard <pro_alerts_dashboard>`, :ref:`Topic Charts <topic_charts>`, :ref:`Topic Spies <dockable_spy_pane>`,
 :ref:`Topic Type Views (IDL) <dockable_idl_pane>`, :ref:`Image Displays <image_pane>`, :ref:`Data Tables <pro_data_table>`, :ref:`Type Registration <register_type>`, :ref:`Custom Series <custom_series_panel>` and :ref:`Workspace <workspace>` save and load.
 
+:ref:`Alerts <pro_alerts_panel>` on topic data, topic samples and custom series work on a recording too: they check
+all of the range loaded, so you see at once when each one would have been raised.
+The Alerts panel shows the alerts that need a live system dimmed.
+
 The following are **not** available while inspecting a recording. Their controls are either hidden or
-disabled with the tooltip *Unavailable in offline mode (inspecting a recording)* (*Unavailable when
-inspecting a recording* in the view selector of an empty tab):
+disabled with the tooltip *Unavailable in offline mode (inspecting a recording)*:
 
 * :ref:`Statistics Charts <pro_chart_view>`.
 * :ref:`Topic Publishers <publisher_pane>`.
 * The :ref:`Enable / disable statistics <statistics_readers_panel>`,
-  :ref:`Recording Configurations <pro_recording_configurations>` and :ref:`Alerts
-  <pro_alerts_panel>` sidebar panels (their icons are hidden).
+  and :ref:`Recording Configurations <pro_recording_configurations>` sidebar panels (their icons are hidden).
 * Recording (**File → Start Recording...**).
 * Live monitoring actions in the application menu.
 
@@ -124,7 +129,7 @@ The workspace keeps the tabs, panes and settings, and also the recording:
 * The range loaded.
 * The playback position, the speed and the loop setting.
 
-It has no monitors, alerts or statistics readers, because a recording's window has none.
+It has no monitors or statistics readers, because a recording's window has none.
 Wait until the recording has loaded: until then, saving is refused with *The recording is still loading. Save
 the workspace once it has loaded.*
 

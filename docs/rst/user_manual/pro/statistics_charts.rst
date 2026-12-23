@@ -30,7 +30,7 @@ To create a new Statistics Chartbox:
 * Use **Add → Statistics Chart** in the application menu.
 * Click the |historical_chart| button for a historical chart or |dynamic_chart| for a real-time
   chart in the shortcuts bar.
-* Click the **Statistics Charts** tile in the view selector shown in a tab that has no panes open.
+* Click the **Statistics Chart** card of a new tab.
 * Click the three-dots button in any pane header, choose **Split right** or **Split down**, and
   select **Statistics Chart** from the pane-type menu, or choose **Replace panel** to replace the
   current pane with a Statistics Chart.
@@ -45,9 +45,9 @@ Series Management
 
 **Adding a series:**
 
-A historical chart is created together with its first series, chosen in the creation form (see
-:ref:`below <pro_statistics_chart_creation>`); a real-time chart is created empty.
-To add further series, click **Add Series** in the **SERIES** section of the
+A real-time chart opens empty. A historical chart opens with the series chosen in its settings (see
+:ref:`below <pro_statistics_chart_creation>`).
+To add series, click **Add Series** in the **SERIES** section of the
 :ref:`statistics_chart_config` sidebar to expand the inline series creation form.
 Each series tracks one data kind for one or more entities over the configured time window.
 
@@ -81,6 +81,9 @@ The Chartbox toolbar has these actions, from left to right:
 
 * |legend_fill| **Show Legend** / |legend| **Hide Legend** shows or hides the legend listing all active series and their colors.
 
+* |alert| **Add alert** (real-time charts only) - creates an :ref:`alert <pro_alerts_panel>` on the statistic of one
+  of the series.
+
 * |play| / |pause| **Lock / Resume chart scroll** (real-time charts only) - freezes or resumes the
   time-axis scroll.
   While paused, data keeps arriving but the view stays fixed, so you can zoom and pan over
@@ -94,8 +97,7 @@ The Chartbox toolbar has these actions, from left to right:
 
 * |gear| **Panel Settings** - opens the :ref:`statistics_chart_config` sidebar for this chart.
 
-* The three-dots button opens the split menu to open a new pane to the right or below, or to
-  replace the current pane.
+* |three_dots_menu| **Panel Actions** moves the pane to another tab, replaces it or opens another view next to it.
 
 * |cross| **Close** - removes the chart from the workspace.
 
@@ -119,22 +121,21 @@ Right-Side Configuration Panel |Pro|
 .. _pro_statistics_chart_creation:
 .. _statistics_charts_data_kinds:
 
-When a new Statistics Chart is created, the sidebar shows a creation form headed
-**NEW STATISTICS CHART** (from the Add menu, with a **CHART TYPE** selector for *Live (real-time)* or
-*Historical*):
+A new Statistics Chart opens with its sidebar, headed **NEW STATISTICS CHART**. Choose the settings and click
+**Open chart**:
 
-* A real-time chart is configured with **DATA KIND**, **TIME WINDOW**, **UPDATE PERIOD**, and
-  **ADVANCED** (max points), and is created with **Create Real-Time Chart**. Series are added
-  afterwards.
-* A historical chart is configured with **DATA KIND**, **SOURCE ENTITY**, **TARGET ENTITY**,
-  **STATISTIC KIND**, the time range, and the **SERIES LABEL** of its first series, and is created with
-  **Create Historical Chart**.
+* **Chart type** - *Live (real-time)* or *Historical*.
+* **Data kind** - the statistic to plot.
+* For a historical chart, also the **Source**, the **Target** when the statistic needs one, the **Statistic**, and
+  the time range.
+
+The time window, the update period and the maximum number of points of a real-time chart are set once it is open.
 
 Once the chart exists, the :ref:`statistics_chart_config` sidebar (opened via the |gear| button),
 headed **STATISTICS CHART LIVE** or **STATISTICS CHART HISTORICAL**, shows the following sections:
 
 * **PANE SETTINGS** - change the chart type, data kind, and related settings, then click
-  **Apply & Reset Chart** to rebuild the chart with them.
+  **Apply settings** to rebuild the chart with them. This removes its series.
 * **CHART NAME** - rename the chart title shown in the pane header.
 * **DISPLAY** - toggles for legend, data points, and running (pause/resume ingestion); for real-time
   charts also the update period and max points.
@@ -142,6 +143,6 @@ headed **STATISTICS CHART LIVE** or **STATISTICS CHART HISTORICAL**, shows the f
   the inline form for selecting the source, target, and statistic.
 * **AXES** - time window, lock Y axis or X axis to a fixed range; **Reset Zoom**.
 * **ACTIONS** - show/hide all series, export to CSV, save and copy screenshot.
-* **PANEL ACTIONS** - split and replace submenus.
+* **PANEL ACTIONS** - move, replace or split the pane.
 
 See :ref:`right_pane_config` for the full configuration panel reference.

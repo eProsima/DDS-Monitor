@@ -8,12 +8,18 @@
 Alerts Panel
 ############
 
-The alerts panel is on the left side of the application window. It lets the user define conditions to
-monitor and receive notifications about specific events in the DDS network.
-It has two sections:
+An alert says what to watch, when it fires and how serious that is.
+The Alerts Panel, in the left sidebar, lists the alerts and is where you create, edit and turn them on or
+off.
+Each alert fires once for each entity it watches, and everything the alerts raise is listed in the
+:ref:`Alerts Dashboard <pro_alerts_dashboard>` and counted in the :ref:`status bar <pro_status_bar>`.
 
 .. figure:: /rst/figures/screenshots/alert_panel_pro.png
     :align: center
+
+The buttons in the title of the panel are |file_up| **Export Alerts**, |file_down| **Import Alerts**,
+|question| **Help** and |plus| **New alert**.
+Alerts are saved in the :ref:`workspace <workspace>`. Export them to a file to use them in another one.
 
 .. _pro_alerts_list_panel:
 .. _pro_alert_list_layout:
@@ -21,11 +27,67 @@ It has two sections:
 Alerts List
 ===========
 
-Lists the alerts defined by the user.
-Alerts are created using the |create_alert| button in the Shortcuts Bar or the **+** button in the
-upper-right corner of the panel.
-Selecting an alert highlights it and shows its details in the :ref:`pro_alert_info_panel`.
-Right-click an alert to remove it.
+The list has the alerts you create under **MY ALERTS**, and the ones that come with the monitor under
+**BUILT-IN**.
+Each row shows the severity of the alert, its name, the number of entities it is firing for, and a switch
+that turns it on or off. Turning an alert off resolves what it has firing.
+
+Select an alert to see how it is set up. The selected alert, and the one under the mouse, also show
+|gear| **Configure** and |delete| **Delete**.
+
+Right-click an alert for these actions:
+
+* **Configure** opens it in the :ref:`editor <pro_alert_configuration_panel>`.
+* **Show in Alerts Dashboard** lists what it raised.
+* **Duplicate** makes a copy to edit.
+* **Turn off** / **Turn on**.
+* **Mute** stops its notifications for 15 minutes, for 1 hour or until the monitor restarts. The alert keeps
+  counting. **Unmute** starts them again.
+* **Reset to defaults** (built-in alerts) or **Delete** (your alerts).
+
+.. _pro_alerts_builtin:
+
+Built-in Alerts
+---------------
+
+The built-in alerts raise the problems that the applications report through the *Fast DDS* Monitor Service,
+the participants that leave and the data type conflicts, with nothing to set up:
+
+.. list-table::
+    :header-rows: 1
+    :widths: 25 20 55
+
+    *   - Alert
+        - Default severity
+        - Fires when
+    *   - **Incompatible QoS**
+        - Error
+        - A DataWriter and a DataReader of a topic do not match because of their QoS.
+    *   - **Inconsistent topic**
+        - Error
+        - A topic with the same name has an inconsistent data type.
+    *   - **Deadline missed**
+        - Warning
+        - An endpoint misses its deadline.
+    *   - **Samples lost**
+        - Warning
+        - A DataReader loses samples.
+    *   - **Liveliness lost**
+        - Warning
+        - A DataWriter does not assert its liveliness in time.
+    *   - **Writer not alive**
+        - Warning
+        - A DataReader has matched DataWriters that are not alive.
+    *   - **Participant left**
+        - Information
+        - A participant leaves the network.
+    *   - **Data type conflict**
+        - Warning
+        - A domain sees a data type with a definition other than the one it uses. See
+          :ref:`pro_type_conflicts`.
+
+You can turn them off, change them and reset them to their defaults, but not delete them or change what they
+watch.
 
 .. _pro_alert_info_panel:
 .. _pro_alert_data_layout:
@@ -33,96 +95,127 @@ Right-click an alert to remove it.
 Alert Info
 ==========
 
-Shows the configuration of the alert currently selected in the Alerts List, including its
-domain, host, id, kind, name, time between triggers, topic, and user.
+The **Info** tab, in the lower part of the panel, describes the alert selected in the list:
 
-For alert event notifications, see :ref:`pro_alert_messages_panel`.
+* Whether it is firing, how many times its condition happened and how many times it was raised in the
+  session.
+* **WHAT IT IS LOOKING AT**: the last value of each thing it watches, such as one row for each instance of a
+  topic. The values show before the alert fires for the first time.
+* **HOW IT IS SET UP**: its source, scope, condition, severity and notifications.
+
+**Show in Alerts Dashboard** lists what the alert raised, and **Configure** opens the editor.
 
 .. _pro_alert_configuration_panel:
 
 Alert Configuration
 ===================
 
-The **Configuration** tab in the lower section of the Alerts Panel is a form for creating and editing
-alert rules without opening a separate dialog.
+The **Configuration** tab is the alert editor. To open it for a new alert, do one of the following:
+
+* Click |plus| **New alert** in the title of the panel.
+* Use **Add → Alert** in the application menu bar.
+* Right-click a field of a topic, a series in the legend of a chart, or a
+  :ref:`custom series <custom_series_panel>`, and choose **Add alert…**. The editor opens with the source
+  already filled in. The |alert| button in the title bar of a chart does the same for one of its series.
 
 .. figure:: /rst/figures/screenshots/alert_configuration_pro.png
     :align: center
 
-The |question| button at the right side of the Configuration tab header opens a contextual popover with a
-short description of the pane and tips.
+The editor has these sections. It only shows the fields that apply to the source and condition you choose.
+Click **Add alert** at the end of the form to create the alert, or **Save** to keep the changes of an existing one.
 
-The form contains the following fields:
+.. _pro_alert_sources:
 
-- **Alert kind** - selects the DDS metric to monitor. The currently supported kinds are
-  **No Data** (fires when a topic stops receiving data) and **New Data** (fires when new data is
-  published on a topic).
-- **Alert name** - a human-readable label for the alert rule. It is generated automatically from the
-  selected kind and entity, and you can override it manually.
-- **Domain** - the DDS domain to monitor. Only domains currently being monitored are listed.
-- **Host / User / Topic** - optional entity filters that narrow the scope of the alert to a specific
-  host, user process, or topic. Each filter can be set from the discovered entities or entered
-  manually using the override toggle.
-- **Threshold** - the numeric value that triggers the alert when the metric crosses it. The units
-  shown next to the field depend on the selected alert kind.
-- **Time between alerts (ms)** - the minimum interval between two consecutive firings of the same
-  alert rule, in milliseconds.
-- **Alert timeout (ms)** - how long the alert can go without receiving any sample of its metric
-  before it reports a timeout message (*Alert <name> timed out*), in milliseconds.
-- **Script** - an optional path to a script executed when the alert fires.
+SOURCE
+------
 
-Click **Add Alert** to add a new alert rule, or **Save Changes** to update an existing one after
-selecting it in the Alerts List.
+What the alert watches:
 
-.. _pro_alert_kind_no_data:
+.. list-table::
+    :header-rows: 1
+    :widths: 28 72
 
-No Data
--------
+    *   - Source
+        - What it watches
+    *   - Statistic
+        - A statistic of the endpoints, such as the latency (in microseconds) or the throughput. Counters, such
+          as the data count, are measured as a rate per second. The alert turns on the
+          :ref:`statistics reader <statistics_readers_panel>` it needs.
+    *   - Monitor Service status
+        - A status that the applications report, such as deadlines missed or incompatible QoS.
+    *   - Topic data member
+        - The value of one field of a topic: past a threshold, equal to a value or one of several values, or
+          any change.
+    *   - Topic (samples)
+        - The samples of a topic. It fires when no sample arrives for the number of seconds you set. Use it to
+          know that a DataWriter stopped publishing.
+    *   - Custom series
+        - The value that a :ref:`custom series <custom_series_panel>` computes.
+    *   - Entity discovery
+        - A participant that is discovered or that leaves.
+    *   - Data type conflicts
+        - A data type that a domain sees with a definition other than the one it uses.
 
-The **No Data** alert kind monitors the **subscription throughput** of a topic endpoint and fires
-when the data flow drops below a defined rate.
+SCOPE
+-----
 
-- **Underlying statistic**: ``SUBSCRIPTION_THROUGHPUT`` - the bytes per second received by a
-  subscription endpoint on the monitored topic.
-- **Trigger condition**: fires as soon as a reported throughput sample is **less than** the
-  configured threshold (subject to the time between alerts). Independently, if no throughput sample
-  is received for the alert timeout, a timeout message is reported.
-- **Typical use**: detect that a publisher has stopped publishing or that a topic has gone silent
-  unexpectedly.
+* **Domains**, **Topic**, **Hosts** and **Users** narrow what the alert watches. Each one takes every entity by
+  default, new ones included. Turn off its **All** switch to choose some.
+  A topic that is not discovered yet can be added by its name.
+* **Field**: for a topic data member, the field to watch.
+* **One alert per**: how the alert is split into rows of the dashboard. On a topic with a key, choose
+  **Instance key** to be warned about each :ref:`instance <pro_instance_view>` separately, such as each robot whose
+  battery is low.
 
-The following fields are active for **No Data**:
+CONDITION
+---------
 
-- **Threshold** - the minimum acceptable throughput in **bytes/sec**. The alert fires when the
-  measured rate falls below this value. The default is ``500.0`` bytes/sec.
-- **Alert timeout (ms)** - how long (in milliseconds) the alert can go without receiving any
-  throughput sample before it reports a timeout message. Use this to detect a subscription that
-  stops reporting statistics entirely.
-- **Time between alerts (ms)** - minimum interval between two consecutive firings of the same rule.
-- **Host / User / Topic** - narrow the monitored subscription to a specific entity.
-- **Script** - optional script path executed when the alert fires.
+* **Raise when** and **Is**: what is compared (the value, its absolute value or its change per second) and
+  the threshold it must be above or below.
+* **Clear when**: a second threshold that the value must go back past before the alert stops firing. It
+  avoids an alert that starts and stops when the value moves around the threshold.
+* **Hold for (s)**: how long the condition must last before the alert is raised.
+* **Unit label**: the unit shown next to the values.
 
-.. _pro_alert_kind_new_data:
+SEVERITY & LIFECYCLE
+--------------------
 
-New Data
---------
+* **Severity**: information, warning, error or critical.
+* **Escalate after (s)**: raises the severity of an alert that keeps firing for that long.
+* **Resolve after (s)**: how long the condition must be gone before the alert is resolved.
+* **Reopen (s)**: a resolved alert that fires again within this time opens the same row again, instead of
+  adding a new one.
 
-The **New Data** alert kind monitors the **data sample count** sent by a topic endpoint and
-fires as soon as new data is published.
+NOTIFICATIONS
+-------------
 
-- **Underlying statistic**: ``DATA_COUNT`` - the cumulative number of DATA/DATAFRAG sub-messages
-  sent by a DataWriter on the monitored topic.
-- **Trigger condition**: fires whenever a matching DataWriter reports a ``DATA_COUNT`` sample
-  greater than zero (subject to the time between alerts).
-- **Typical use**: detect the first publication of data on a topic that is expected to be idle, or
-  confirm that a specific publisher has resumed sending.
+* **Script**: a program that runs on this computer when the alert is raised, when its severity rises and, at
+  most every number of seconds you set, while it fires.
+  Its only argument is the message of the alert, which is also in the variable ``DDS_MONITOR_MESSAGE``.
+  On Windows it must be an ``.exe``, ``.com``, ``.bat`` or ``.cmd`` file, and the ``.bat`` and ``.cmd`` files
+  get the message only in the variable.
 
-The following fields are active for **New Data**:
+  .. warning::
 
-- **Time between alerts (ms)** - minimum interval between two consecutive firings of the same rule.
-  Use a larger value to avoid repeated notifications on a high-frequency topic.
-- **Host / User / Topic** - narrow the monitored publisher to a specific entity.
-- **Script** - optional script path executed when the alert fires.
+      The message holds names and values that come from the network. The script must treat it as text and never
+      run it.
 
-The **Threshold** and **Alert timeout** fields are not configurable for **New Data**: the alert uses
-a fixed greater-than-zero comparison on the reported count, so it triggers on every new ``DATA_COUNT``
-report regardless of the data value.
+* **Desktop**: shows a notification of the operating system.
+* **At most every (s)**: the shortest time between two notifications of the alert. Every occurrence is still
+  counted.
+
+NAME
+----
+
+The name of the alert in the list, in the dashboard and in the notifications.
+
+.. _pro_alerts_offline:
+
+Alerts in a Recording
+=====================
+
+While a :ref:`recording is open <offline_mode>`, the alerts on topic data, topics, custom series and data
+type conflicts are evaluated over the range loaded. What they raise is listed in the Alerts Dashboard and
+marked on the playback bar.
+A recording has no statistics, no Monitor Service statuses and no discovery events, so the alerts on those are
+listed dimmed and cannot be selected.

@@ -20,14 +20,16 @@ Hide the sidebar with the last button of the icon bar, |panel_left_close| **Hide
   Info/Statistics sub-panels.
 - |topic| :ref:`Topics Panel <topics_panel>` |Pro| (*Topics Explorer*) - topic-centered view with text
   filtering, expandable field trees, and direct actions (Spy, Chart, Data Table, Publish, IDL) for any topic.
+- |types| :ref:`Data Types Panel <pro_data_types_panel>` |Pro| (*Data Types*) - every data type the monitor knows,
+  with its definition, the topics that use it and the conflicts between definitions.
 - |custom_series| :ref:`Custom Series Panel <custom_series_panel>` |Pro| (*Custom Series*) - define, edit, and manage
   user-defined data series computed from a JavaScript formula.
 - |enable_statistics| :ref:`Enable / Disable Statistics Panel <statistics_readers_panel>` |Pro| - control which
   statistics DataReaders are active, so only the statistics you need are collected.
 - |record| :ref:`Recording Configurations Panel <pro_left_sidebar_recordings>` |Pro|
   (*Recording Configurations*) - saved recording configurations, each one ready to start a recording.
-- |alert| :ref:`Alerts Panel <pro_alerts_panel>` - define threshold-based alert rules and view their status
-  and configuration details.
+- |alert| :ref:`Alerts Panel <pro_alerts_panel>` (*Alerts*) - create alerts, turn them on or off, and see
+  which ones are firing.
 - |status| :ref:`Monitor Status Panel <pro_status_panel>` (*Monitor Status*) - live entity counts, active
   domains, and a scrollable log of DDS network events.
 - |issues| :ref:`Issues Panel <pro_issues_panel>` (*Issues*) - operational error events reported by the
@@ -35,14 +37,13 @@ Hide the sidebar with the last button of the icon bar, |panel_left_close| **Hide
 
 .. note::
 
-    The *Alerts*, *Recording Configurations* and *Enable / Disable Statistics* panels are hidden in
+    The *Recording Configurations* and *Enable / Disable Statistics* panels are hidden in
     :ref:`offline mode <offline_mode>` while inspecting a recording.
 
 Two icons can show a dot:
 
-- The |alert| bell, when alerts have fired that you have not looked at yet in the **Alerts** tab of the
-  :ref:`bottom panel <bottom_panels>`.
-  Its tooltip then says how many, for example *Alerts (3 new)*.
+- The |alert| bell, while an alert is firing. See what it raised in the
+  :ref:`Alerts Dashboard <pro_alerts_dashboard>`.
 - The |record| icon, while a :ref:`recording <pro_recording>` is running.
 
 .. _pro_left_sidebar_headers:
@@ -71,6 +72,7 @@ See :ref:`pro_recording_configurations` for the panel and :ref:`pro_recording` f
 
     /rst/user_manual/pro/explorer_panel
     /rst/user_manual/pro/topics_panel
+    /rst/user_manual/pro/data_types_panel
     /rst/user_manual/pro/custom_series_panel
     /rst/user_manual/pro/statistics_readers_panel
     /rst/user_manual/pro/alerts_panel

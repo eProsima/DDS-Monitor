@@ -38,7 +38,7 @@ In addition to the features of *DDS Monitor Basic*, it includes the following Pr
 * :ref:`Domain Removal <pro_stop_monitor>` |Pro| to stop monitoring a specific domain at any time, keeping all existing panes and charts open in an inactive state.
 
 * :ref:`Workspace Save and Restore <workspace>` |Pro| to save the full workspace state to a file and
-  reload it in a future session, preserving tab layouts, pane configurations, chart settings, alert rules,
+  reload it in a future session, preserving tab layouts, pane configurations, chart settings, alerts,
   and tab order. The start screen lists the :ref:`recent workspaces <pro_recent_workspaces>`.
 
 * :ref:`Architecture View <pro_architecture_view>` |Pro|: which DataWriters and DataReaders of a topic are
@@ -54,11 +54,19 @@ In addition to the features of *DDS Monitor Basic*, it includes the following Pr
 * :ref:`On-Demand Statistics Readers <statistics_readers_panel>` |Pro| for controlling which
   statistics DataReaders are active, so only the statistics you ask for are collected.
 
-* :ref:`Alert Configuration Pane <pro_alert_configuration_panel>` |Pro|, a form in the left
-  sidebar for creating and editing alert rules inline instead of in a separate dialog.
+* :ref:`Alerts <pro_alerts_panel>` |Pro| on statistics, topic fields, custom series, discovery and data types, with
+  a severity and built-in alerts, and an :ref:`Alerts Dashboard <pro_alerts_dashboard>` with what they raised.
 
-* :ref:`Entity Summary Bar <entity_summary_bar>` |Pro| showing live counters for every type of monitored
-  DDS entity at the bottom of the window, where they are always visible.
+* :ref:`Instance View <pro_instance_view>` |Pro|: list the instances of a topic with a key, such as each robot of a
+  fleet, and spy, chart, table or watch one of them on its own.
+
+* :ref:`Data Types Panel <pro_data_types_panel>` |Pro|: the data types of each domain, with the ones that applications
+  define in different ways.
+
+* :ref:`View Groups <pro_view_groups>` |Pro| to gather related tabs, and to export them to other sessions.
+
+* :ref:`Status Bar <pro_status_bar>` |Pro| with the active alerts and the number of entities, always visible at the
+  bottom of the window.
 
 * :ref:`Data Tables <pro_data_table>` |Pro|: list the samples of one or more topics as rows, with
   sorting, search, filters, sample details and CSV export.

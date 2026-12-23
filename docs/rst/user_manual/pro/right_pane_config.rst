@@ -9,11 +9,8 @@ Right-Side Pane Configuration |Pro|
 
 The *Right-Side Pane Configuration* panel is a sidebar that slides in from the right edge of the
 workspace.
-For chart, spy, IDL, image, and publisher panes, you use it to create new panes and edit the settings
-of existing ones without opening a separate dialog.
-When a Domain Graph tab is active, clicking the |gear| button opens the same sidebar with a dedicated
-visibility control panel for managing which entities are displayed in the graph
-(see :ref:`domain-graph`).
+Every pane has one. Use it to choose what a new pane shows, and to change the settings of the panes that are
+open.
 
 .. _right_pane_config_opening:
 
@@ -23,9 +20,8 @@ Opening the Panel
 Open the configuration panel in any of these ways:
 
 * Click the |gear| button in the header of any existing pane to open the panel configured for that pane.
-* Click a pane placeholder (a pane still being created) to return to its creation form.
-* Use a context menu action that targets the panel, such as opening a new pane from the split menu on
-  any pane header. The panel then opens programmatically.
+* Open a view from **Add**, from the cards of a new tab, or from the |three_dots_menu| menu of a pane. The new
+  pane opens with its configuration panel, ready to choose what it shows.
 
 To close the panel, click the **✕** button in its header.
 
@@ -49,16 +45,32 @@ current mode.
 Creation vs. Configuration Mode
 ================================
 
-The panel works in one of two modes, depending on how it was opened.
+A pane that does not show anything yet has a panel headed **NEW**, such as **NEW TOPIC SPY**. Choose the
+monitor, the topic and the rest of what it needs, and click the button at the end, such as **Open topic** or
+**Open chart**. **Cancel** closes the pane. When only one domain is monitored, it is already chosen.
+A :ref:`Topic Chart <topic_charts>` and a :ref:`Data Table <pro_data_table>` open empty, without this step: add
+their series and columns in the panel.
 
-In **creation mode**, the panel shows a wizard-style form for a pane type that does not yet exist. You
-select the monitor, topic, and other required parameters, then confirm to create the pane. Creation forms
-include a cancel button that discards the flow without affecting the workspace layout.
+Once the pane is open, the panel shows its settings.
+Most of them apply as soon as you change them. The ones that change what the pane shows apply when you click the
+button under them: **Apply monitor**, **Apply topic** or **Apply settings**. Changing the monitor or the
+settings of a chart removes its series.
 
-In **configuration mode**, the panel shows the live settings for an already-open pane.
-Most settings apply as soon as you change them. The ones that rebuild the pane, such as its monitor, its
-topic, or the chart type of a statistics chart, apply only when you click **Apply & Reset** or
-**Apply & Reset Chart**, so you can change several of them first. Rebuilding a chart removes its series.
+.. _pro_right_pane_config_common:
+
+Common Sections
+===============
+
+These sections are the same in every pane that has them:
+
+* **SCOPE** - the topic, the monitor and the data type that the pane shows now.
+* **MONITOR** and **TOPIC** - what to show instead. Type in the filter to find a topic.
+* **PANEL ACTIONS** - what to do with the pane. The |three_dots_menu| menu of its title bar has the same
+  actions:
+
+  * **Move to tab** moves the pane to another tab, or to a new one.
+  * **Replace panel** shows another view in its place.
+  * **Split right** (:kbd:`Ctrl+Shift+E`) and **Split down** (:kbd:`Ctrl+Shift+O`) open another view next to it.
 
 .. _right_pane_config_by_type:
 
@@ -78,15 +90,15 @@ See :ref:`pro_chart_view` for the full statistics chart documentation.
 The configuration panel for a statistics chart covers:
 
 * Chart name editing.
-* Chart type and data kind (plus the time range for historical charts), applied together with
-  **Apply & Reset Chart**.
+* **PANE SETTINGS**: the chart type and the data kind (plus the time range for historical charts), applied
+  together with **Apply settings**.
 * Series list with per-series controls for label, color, visibility, max data points, and removal.
 * An inline add-series form with entity and statistic selection.
 * Time window, and X-axis and Y-axis locking with explicit minimum and maximum.
 * Display toggles for the legend and data points, plus the update period and maximum data points for
   real-time charts.
 * Pause/resume toggle.
-* Actions with replace-split submenus, show and hide, and screenshot options.
+* Actions with show and hide, and screenshot options.
 
 .. figure:: /rst/figures/screenshots/config_stats_pro.png
     :align: center
@@ -101,15 +113,14 @@ See :ref:`image_pane` for the full image pane documentation.
 
 The configuration panel for an image pane covers:
 
-* A read-only **TOPIC** section showing the current topic name and monitor.
-* A **CHANGE TOPIC** section listing only image-compatible topics, with an **Apply & Reset** button.
+* **MONITOR** and **TOPIC**, which lists only the topics with images, applied with **Apply topic**.
 * A **CUSTOM IMAGE TOPICS** section to map a non-standard topic as an image (see
   :ref:`image_pane_custom_topic`).
 * A **PLAYBACK** toggle to start or stop the frame stream.
 * A read-only **STATUS** indicator (Streaming, Waiting for frames, Paused, or Error).
 * A **LAST ERROR** section visible only when a decode error has occurred.
 * A **FRAME INFO** section showing resolution, encoding, and frame count once frames arrive.
-* Actions with split submenus and screenshot options.
+* Actions with screenshot options.
 
 .. figure:: /rst/figures/screenshots/config_image_pro.png
     :align: center
@@ -124,10 +135,11 @@ See :ref:`dockable_spy_pane` for the full spy pane documentation.
 
 The configuration panel for a spy pane covers:
 
-* Monitor and topic selection with **Apply & Reset** to switch the subscription.
+* **MONITOR** and **TOPIC**, applied with **Apply topic**.
+* **INSTANCES**, for a topic with a key: the :ref:`instances <pro_instance_view>` whose samples are shown.
+* **TRAFFIC**: the samples received, their rate and the time since the last one.
 * Playback toggle to start or stop the live data feed.
 * Actions to expand or collapse the sample tree, clear it, and copy the last sample as JSON.
-* PANEL ACTIONS with replace-split submenus.
 
 .. figure:: /rst/figures/screenshots/config_spy_pro.png
     :align: center
@@ -141,16 +153,16 @@ See :ref:`topic_charts` for the full topic chart documentation.
 The configuration panel for a topic chart covers:
 
 * The **PLOT MODE** dropdown for choosing Time Series, Event Chart, or XY Chart.
+* Monitor selection, applied with **Apply monitor**.
 * Chart name editing.
-* Monitor selection, applied with **Apply & Reset Chart**.
 * Series list with per-series controls for label, color, visibility, max data points, and removal.
-* An inline add-series form with topic and numeric field selection. Click **Add Series** to expand it.
-  Select a topic, wait for the first sample to arrive so fields are populated, then pick a field and
-  confirm with **Add Series** or double-click the field.
+* An inline add-series form with topic, :ref:`instance <pro_instance_view>` and numeric field selection. Click
+  **Add Series** to expand it. Select a topic, wait for the first sample to arrive so fields are populated, then
+  pick a field and confirm with **Add Series** or double-click the field.
 * Time window, and X-axis and Y-axis locking with explicit minimum and maximum.
 * Display toggles for the legend, data points, and the running (pause/resume) mode, plus the maximum
   data points.
-* Actions with replace-split submenus, show and hide, and screenshot options.
+* Actions with show and hide, and screenshot options.
 
 .. figure:: /rst/figures/screenshots/config_topic_pro.png
     :align: center
@@ -166,18 +178,18 @@ See :ref:`event_charts` for the full event chart documentation.
 The configuration panel for an event chart covers:
 
 * The **PLOT MODE** dropdown for choosing Time Series, Event Chart, or XY Chart.
+* Monitor selection, applied with **Apply monitor** (live mode only).
 * Chart name editing.
-* Monitor selection, applied with **Apply & Reset Chart** (live mode only).
 * Series list with per-series controls for label, visibility, max data points (live mode only),
   and removal.
-* An inline add-series form with topic and scalar field selection, or a custom series.
+* An inline add-series form with topic, instance and scalar field selection, or a custom series.
   Click **Add Series** to expand it. Select a topic, then pick a field and confirm with **Add Series**
   or double-click the field. In live mode, fields are populated after the first sample arrives. In offline
   mode, a series with more than 500 change events opens the **Select change events** dialog first.
 * Time window and X-axis locking with explicit minimum and maximum (live mode only).
 * Display toggles for the legend and the running (pause/resume) mode, and the maximum number of change
   events per series, up to 500 (live mode only).
-* Actions with replace-split submenus, show and hide and screenshot options.
+* Actions with show and hide, and screenshot options.
 
 .. figure:: /rst/figures/screenshots/config_event_pro.png
     :align: center
@@ -191,15 +203,16 @@ See :ref:`xy_charts` for the full XY charts documentation.
 The configuration panel for XY charts covers:
 
 * The **PLOT MODE** dropdown for choosing Time Series, Event Chart, or XY Chart.
+* Monitor selection, applied with **Apply monitor**.
 * Chart name editing.
-* Monitor selection, applied with **Apply & Reset Chart**.
 * Series list with per-series controls for label, color, visibility, max data points, and removal.
 * An inline add-series form for selecting an X topic and field and a Y topic and field independently.
-  Click **Add XY Series** to expand it. X and Y values may come from the same or different topics.
+  Click **Add XY Series** to expand it. X and Y values may come from the same or different topics
+  or instances.
 * X-axis and Y-axis locking with explicit minimum and maximum.
 * Display toggles for the legend, connecting lines, and the running (pause/resume) mode, plus the
   maximum data points.
-* Actions with replace-split submenus, show and hide, and screenshot options.
+* Actions with show and hide, and screenshot options.
 
 .. figure:: /rst/figures/screenshots/config_xy_pro.png
     :align: center
@@ -214,14 +227,12 @@ See :ref:`publisher_pane` for the full publisher pane documentation.
 
 The configuration panel for a publisher pane covers:
 
-* A read-only **CURRENT TOPIC** section showing the topic name, monitor, resolved type name, publisher
-  status, and number of samples sent.
-* A **CHANGE TOPIC** section with monitor and topic selection and an **Apply & Reset** button that
-  rebuilds the dynamic-type form for the new topic.
+* **MONITOR**, **DATA TYPE** and **TOPIC NAME**, applied with **Apply topic**. The form of the pane then shows the
+  fields of the new data type.
+* **STATUS**: whether the publisher is active, and the number of samples sent.
 * A **CONTINUOUS** section with a **Publish continuously** toggle and an **Interval** spin box in
   milliseconds (minimum 50 ms).
 * An **ACTIONS** section with **Publish once**, **Reset**, and **Randomize** buttons.
-* PANEL ACTIONS with replace-split submenus.
 
 .. figure:: /rst/figures/screenshots/config_publish_pro.png
     :align: center
@@ -236,10 +247,9 @@ See :ref:`dockable_idl_pane` for the full IDL pane documentation.
 
 The configuration panel for an IDL pane covers:
 
-* A read-only **TOPIC** section showing the current topic name, monitor, and resolved type name.
-* A **CHANGE TOPIC** section with monitor and topic selection and an **Apply & Reset** button.
+* **MONITOR** and **TOPIC**, applied with **Apply topic**.
 * A **DISPLAY** toggle for ROS 2 demangling.
-* Actions with replace-split submenus and copying option.
+* Actions to copy and select the IDL.
 
 .. figure:: /rst/figures/screenshots/config_idl_pro.png
     :align: center
@@ -253,6 +263,22 @@ Data Table
 Headed **DATA TABLE**: **TABLE NAME**, **DISPLAY**, **COLUMNS**, **ADD COLUMNS**, **FILTERS**,
 **ACTIONS** and **PANEL ACTIONS**. A Data Table has no creation form: it opens with this panel, where
 you add its topics and columns. See :ref:`pro_data_table_config`.
+
+.. _pro_right_pane_config_instances:
+
+Instance View
+-------------
+
+Headed **INSTANCE VIEW**: **MONITOR** and **TOPIC**, applied with **Apply & Reset Topic**, **INSTANCE LABEL**,
+**TABLE COLUMNS**, **ACTIONS** and **PANEL ACTIONS**. See :ref:`pro_instance_view_config`.
+
+.. _pro_right_pane_config_alerts:
+
+Alerts Dashboard
+----------------
+
+Headed **ALERTS DASHBOARD**: **COLUMNS**, **FILTERS**, **ALERTS** and **PANEL ACTIONS**. See
+:ref:`pro_alerts_dashboard_config`.
 
 .. _pro_right_pane_config_type_registration:
 
@@ -284,12 +310,11 @@ uses the panel to choose that topic (see :ref:`pro_architecture_view_opening`). 
 
 .. _domain-graph:
 
-Domain Graph
-============
+Domain View
+-----------
 
-When a Domain Graph tab is active, click the |gear| button to open the right-side panel.
-It shows a dedicated visibility control panel instead of the pane-type configuration described above.
-Toggling a checkbox takes effect immediately, with no apply step.
+The panel of a Domain View chooses the monitor (with **Apply monitor**) and which entities the graph shows.
+Checking or clearing an entity applies at once.
 
 See :ref:`pro_domain_view` for the full Domain View documentation.
 
@@ -308,6 +333,8 @@ The panel covers:
   aliases collapse automatically while the filter is active.
 * **Per-entity checkboxes** to show or hide individual entities by alias. Unchecked entities are
   removed from the graph but remain listed so they can be restored at any time.
+* **Choose instances**, under each topic with a key, to show its :ref:`instances <pro_instance_view>` in the
+  graph (see :ref:`pro_domain_view_instances`).
 
 .. note::
 

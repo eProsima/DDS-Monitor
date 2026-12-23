@@ -16,19 +16,15 @@ without navigating the entity hierarchy.
 Accessing the Topics Panel
 ==============================
 
-Open the Topics Panel from the vertical icon bar on the far left of the application window. The
-bar has eight panel icons, from top to bottom: the main entity explorer, the Topics Panel |topic_icon|,
-custom series, enable/disable statistics, recording configurations, alerts, status, and issues. Click
-the |topic_icon| icon to open the Topics Panel. It appears in the left sidebar between the main entity
-monitoring panel and the custom series panel. Clicking the same icon again while the Topics Panel is showing
-collapses the sidebar.
+Click the |topic_icon| icon, the second one of the :ref:`icon bar <pro_left_sidebar>` on the left edge of the
+window. Click it again to hide the sidebar.
 
 .. _topics_panel_layout:
 
 Panel Layout
 ============
 
-The panel has three areas, from top to bottom.
+The panel has four areas, from top to bottom.
 
 **Header bar**
 
@@ -47,6 +43,10 @@ discovered*.
 The main scrollable area lists every discovered topic as a row. Each row shows the topic name on the left
 and the IDL type name in a smaller, muted font on the right. Both horizontal and vertical scrollbars
 appear when the content overflows the panel width.
+
+**Instances**
+
+Selecting a topic lists its :ref:`instances <topics_panel_instances>` under the topic list.
 
 .. _topics_panel_expand:
 
@@ -90,6 +90,23 @@ which opens a new :ref:`Event Chart <event_charts>` with that field.
 
 Struct and array fields cannot be plotted as a whole; expand them to reach their scalar leaf fields.
 
+.. _topics_panel_instances:
+
+Instances of a Topic
+====================
+
+Select a topic that has a key to see its :ref:`instances <pro_instance_view>` in the **INSTANCES** section, with
+the members of the key, the hash and a dot that shows the state of each one.
+The members of a data type that are part of its key have a **@key** mark in the list of fields.
+
+* Type in the search box, or choose a state, to list only some instances.
+* Click |key| in the title of the section to open them in an :ref:`Instance View <pro_instance_view>`.
+* Right-click an instance to open it in another view or to copy its key.
+* Drag an instance onto a Time Series or an Event Chart, and choose the field to plot. The chart then shows
+  the samples of that instance only.
+
+Drag the line above the section to resize it, and click |cross| to close it.
+
 .. _topics_panel_context_actions:
 
 Topic Context Menu
@@ -98,22 +115,24 @@ Topic Context Menu
 Right-clicking any topic row opens a context menu with the following actions:
 
 * **Change alias** opens a dialog to assign a custom display name to the topic.
-* **View problems** opens the :ref:`bottom panel <bottom_panels>` with the **Problems** list filtered to
-  this topic.
-* **Show architecture view** opens the :ref:`Architecture View <pro_architecture_view>` of this topic.
-* **Data type IDL view** opens a :ref:`Topic Type (IDL) <dockable_idl_pane>` pane showing the full IDL definition for
-  the topic type.
-* **Set alert** opens the :ref:`Alerts Panel <pro_alerts_panel>` with the alert creation form
-  pre-filled for this topic.
-* **Open Data Table** opens a :ref:`Data Table <pro_data_table>` pane reading this topic.
-* **Spy topic data** opens a :ref:`Topic Spy <dockable_spy_pane>` pane subscribed to this topic. This action is
-  disabled for built-in Fast DDS topics that cannot be subscribed to.
-* **Publish topic data** opens a :ref:`Topic Publisher <publisher_pane>` pane attached to this topic. This
-  action is disabled for built-in and statistics Fast DDS topics.
-* **Chart topic data** opens a :ref:`Topic Chart <topic_charts>` with this topic pre-selected. This action
-  is disabled for built-in and statistics Fast DDS topics.
-* **Open image view** opens an :ref:`Image Display <image_pane>` pane reading image data from this topic. This
-  action is only shown for topics whose type is recognized as an image schema.
+* **View problems** opens the :ref:`Alerts Dashboard <pro_alerts_dashboard>` with the alerts of this topic.
+* **Show in Data Types** selects the data type of the topic in the
+  :ref:`Data Types Panel <pro_data_types_panel>`.
+* **Set alert** opens the :ref:`alert editor <pro_alert_configuration_panel>` for this topic.
+* **Open Architecture View** opens the :ref:`Architecture View <pro_architecture_view>` of this topic.
+* **Open Instance View** opens the :ref:`Instance View <pro_instance_view>` of this topic. It is disabled for a
+  topic without a key.
+* **Open Topic Chart** opens a :ref:`Topic Chart <topic_charts>` with this topic selected. It is disabled for
+  built-in and statistics Fast DDS topics.
+* **Open Topic Spy** opens a :ref:`Topic Spy <dockable_spy_pane>` that reads this topic. It is disabled for
+  built-in Fast DDS topics.
+* **Open Data Table** opens a :ref:`Data Table <pro_data_table>` that reads this topic.
+* **Open Image Display** opens an :ref:`Image Display <image_pane>` of this topic. It is only shown for topics whose
+  type is recognized as an image or has a custom image mapping.
+* **Open Topic Type (IDL)** opens a :ref:`Topic Type (IDL) <dockable_idl_pane>` pane with the full definition of the
+  data type.
+* **Open Topic Publisher** opens a :ref:`Topic Publisher <publisher_pane>` for this topic. It is disabled for
+  built-in and statistics Fast DDS topics.
 
 .. _topics_panel_domain_filter:
 

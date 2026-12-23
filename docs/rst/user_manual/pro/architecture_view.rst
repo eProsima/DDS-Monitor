@@ -34,14 +34,14 @@ Open an Architecture View in any of these ways:
 * In the Domain View, double-click a topic or an endpoint, or use |architecture| **Open topic
   architecture** (see :ref:`pro_domain_view_selection`).
 * Use **Add → Architecture View** in the menu bar (in a new tab), or click **+** at the end of the tab
-  strip and choose the **Architecture View** tile in the view selector.
+  strip and choose the **Architecture View** card.
 
 When an Architecture View of the topic is already open, its tab comes to the front instead.
 
-A view opened from the **Add** menu or the view selector has no topic yet. It shows a **New Architecture
+A view opened from the **Add** menu or a new tab has no topic yet. It shows a **New Architecture
 View** placeholder, and the **NEW ARCHITECTURE VIEW** panel opens on the right: choose the **MONITOR**
 and the **TOPIC**, then click **Open topic**. **Cancel** in the panel, or |cross| in the placeholder,
-discards the view and brings back the view selector.
+discards the view.
 Once a topic is chosen, the tab stays bound to it.
 
 .. _pro_architecture_view_toolbar:

@@ -29,9 +29,8 @@ There are several ways to open a new Event Chart pane:
 * Use **Add → Topic Chart** in the application menu bar and select **Event Chart** from the
   **PLOT MODE** dropdown in the configuration panel.
 
-* Click **+** at the end of the tab strip and choose the |topic_chart| **Topic Charts** tile in the view
-  picker; when the chart opens, select **Event Chart** from the **PLOT MODE** dropdown in the
-  configuration panel.
+* Click **+** at the end of the tab strip and choose the |topic_chart| **Topic Chart** card. When the chart opens,
+  select **Event Chart** from the **PLOT MODE** dropdown in the configuration panel.
 
 * Click the three-dots button in the header of any existing pane to open the split menu, then choose
   **Split right** or **Split down** and select **Topic Chart** to open a new chart alongside the current
@@ -39,8 +38,8 @@ There are several ways to open a new Event Chart pane:
   **PLOT MODE** dropdown.
 
 * Select **Event Chart** from the **PLOT MODE** dropdown of an existing Time Series or XY Chart.
-  Confirm **Replace pane with Event Chart** to replace the chart and its series, or click **Cancel** to
-  return to the existing chart.
+  When the chart has series, click **Switch** to remove them and change the chart, or **Keep** to leave it as it
+  was.
 
 * Right-click a field in the :ref:`topics_panel`, or a value in a :ref:`Topic Spy <dockable_spy_pane>` or
   in the sample details of a :ref:`Data Table <pro_data_table>`, and choose **Plot on Event Chart**. The
@@ -49,9 +48,9 @@ There are several ways to open a new Event Chart pane:
 * Right-click a custom series in the :ref:`Custom Series panel <custom_series_panel>` and choose
   **Plot on Event Chart**.
 
-In live mode, the creation form also asks for a **MONITOR** and a **TIME WINDOW** (two minutes by
-default; it cannot be zero). In offline mode the chart uses the active recording range, so these settings are
-hidden. Click **Create Event Chart** to open the pane, then add the fields to track.
+The chart opens empty: add the fields to track.
+In live mode, the **Time window** is two minutes by default, and you can change it under **AXES**. In offline mode
+the chart uses the active recording range.
 
 .. _event_charts_series:
 
@@ -61,7 +60,8 @@ Managing Series
 **Adding a series:**
 
 * Click **Add Series** in the **SERIES** section to expand the series creation form. Select a topic from
-  the filtered list and then pick a scalar leaf field. In live mode, fields only appear after the first DDS
+  the filtered list, one of its :ref:`instances <topic_charts_instances>` if it has a key, and then a scalar leaf
+  field. In live mode, fields only appear after the first DDS
   sample has arrived on that topic. In offline mode, fields are read from the recording, and the topic must
   have a type that the monitor can decode. Click **Add Series** to confirm, or double-click a field to add it
   immediately.
@@ -145,7 +145,7 @@ The chart header provides the following buttons from left to right:
 
 * |gear| **Panel Settings** opens the :ref:`right_pane_config` sidebar for this chart.
 
-* The three-dots button opens the split menu to open a new pane to the right or below the current one.
+* |three_dots_menu| **Panel Actions** moves the pane to another tab, replaces it or opens another view next to it.
 
 * |cross| **Close** closes the pane.
 
@@ -232,9 +232,10 @@ Opening the :ref:`right_pane_config` sidebar for an Event Chart (via the |gear| 
 following sections:
 
 * **PLOT MODE** - a dropdown with **Time Series**, **Event Chart**, and **XY Chart**. Selecting
-  another mode opens a replacement form; confirm **Replace pane with ...** to replace the chart
-  and its series, or **Cancel** to return to the existing chart.
-* **PANE SETTINGS** - monitor selection, applied with **Apply & Reset Chart** (live mode only).
+  another mode asks for confirmation when the chart has series: **Switch** changes the chart and removes them, and
+  **Keep** leaves it as it was.
+* **SCOPE** and **MONITOR** - the monitor of the chart. Choose another and click **Apply monitor** to change it
+  (live mode only).
 * **CHART NAME** - rename the chart title shown in the pane header.
 * **DISPLAY** - toggle for legend; in live mode, also the running toggle (pause/resume ingestion) and
   **Max points** for the event limit of all series.
@@ -243,7 +244,7 @@ following sections:
 * **AXES** - time window, lock X axis to a fixed range (**X min** / **X max**), and **Reset Zoom**
   (live mode only).
 * **ACTIONS** - show/hide all series, clear chart, save and copy screenshot.
-* **PANEL ACTIONS** - split and replace submenus.
+* **PANEL ACTIONS** - move, replace or split the pane.
 
 Event Charts have no Y-axis range, **Show points** toggle, or **Export to CSV** action.
 

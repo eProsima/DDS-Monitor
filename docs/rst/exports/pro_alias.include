@@ -263,3 +263,34 @@
     :width: 20
     :alt: collapse square
 
+.. |key| image:: /rst/figures/icons/pro/key.svg
+    :width: 20
+    :alt: key
+
+.. |delete| image:: /rst/figures/icons/pro/delete.svg
+    :width: 20
+    :alt: delete
+
+.. |types| image:: /rst/figures/icons/pro/types.svg
+    :width: 20
+    :alt: types
+
+.. |view_groups| image:: /rst/figures/icons/pro/view_groups.svg
+    :width: 20
+    :alt: view groups
+
+.. |new_view_group| image:: /rst/figures/icons/pro/new_view_group.svg
+    :width: 20
+    :alt: new view group
+
+.. |mute| image:: /rst/figures/icons/pro/mute.svg
+    :width: 20
+    :alt: mute
+
+.. |instances| image:: /rst/figures/icons/pro/instances.svg
+    :width: 20
+    :alt: instances
+
+.. |maximize| image:: /rst/figures/icons/pro/maximize.svg
+    :width: 20
+    :alt: maximize

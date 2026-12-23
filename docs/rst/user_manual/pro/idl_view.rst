@@ -24,7 +24,7 @@ Opening a Topic Type (IDL) Pane
 To open a new Topic Type (IDL) pane, do one of the following:
 
 * Right-click a topic in the :ref:`topics_panel`, the :ref:`pro_logical_panel`, or the :ref:`Domain View <pro_domain_view>` and
-  choose **Data type IDL view**.
+  choose **Open Topic Type (IDL)**.
 * Use **Add → Topic Type (IDL)** in the application menu bar.
 * Click the three-dots button in the header of any existing pane, choose **Split right** or
   **Split down**, and select **Topic Type (IDL)** to open a new Topic Type (IDL) pane alongside the current
@@ -35,13 +35,13 @@ To open a new Topic Type (IDL) pane, do one of the following:
 Pane Header Controls
 ====================
 
-* The header shows the type name of the topic followed by "(IDL)".
+* The header shows the name of the data type and its topic.
 * |copy| **Copy IDL** - copies the full IDL text to the clipboard.
 * |question| **Help** - opens a contextual help panel with usage tips and a link to this documentation page.
 * |expand_square| **Expand** / |collapse_square| **Collapse** - maximizes or minimizes the pane; click again to restore the previous
   layout.
 * |gear| **Panel Settings** - opens the :ref:`right_pane_config` sidebar for this pane.
-* |three_dots_menu| **Split** - opens the split menu, for opening a new pane to the right or below.
+* |three_dots_menu| **Panel Actions** - moves the pane to another tab, replaces it or opens another view next to it.
 * |cross| **Close** - closes the pane.
 
 .. _pro_idl_text_area:
@@ -84,14 +84,11 @@ open Topic Type (IDL) pane.
 Right-Side Configuration Panel |Pro|
 ====================================
 
-When the :ref:`right_pane_config` sidebar is open for a Topic Type (IDL) pane it shows five sections:
+When the :ref:`right_pane_config` sidebar is open for a Topic Type (IDL) pane it shows these sections:
 
-* **TOPIC** - shows the current topic name, monitor, and resolved type name as read-only
-  labels.
-* **CHANGE TOPIC** - select a different monitor and topic, then apply with **Apply & Reset**, which
-  fetches and displays the IDL for the new topic immediately.
+* **SCOPE** - the topic shown, its monitor and its data type.
+* **MONITOR** and **TOPIC** - choose another topic and click **Apply topic** to show its IDL.
 * **DISPLAY** - toggle to enable or disable :ref:`ros2_demangling` for the current pane.
   This setting applies to all Topic Type (IDL) panes at once.
 * **ACTIONS** - **Copy IDL to Clipboard** to copy the full IDL text, and **Select All** to select it.
-* **PANEL ACTIONS** - **Replace panel**, **Split right**, and **Split down** submenus, to replace the
-  current pane or open a new pane alongside it.
+* **PANEL ACTIONS** - move, replace or split the pane.

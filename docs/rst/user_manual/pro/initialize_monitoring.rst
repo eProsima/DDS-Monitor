@@ -166,35 +166,32 @@ and load the workspace.
 Left Sidebar
 ============
 
-The left sidebar contains eight panels:
+The left sidebar contains nine panels:
 
 - :ref:`Explorer Panel <pro_left_panel>` - shows all entities discovered by the monitor in collapsible,
   interactive lists.
 - :ref:`Topics Panel <topics_panel>` |Pro| - topic-centered view with filtering, field trees, and
   direct actions on any topic.
+- :ref:`Data Types Panel <pro_data_types_panel>` |Pro| - the data types of each domain, discovered or registered,
+  and their conflicts.
 - :ref:`Custom Series Panel <custom_series_panel>` |Pro| - define, edit, and manage user-defined data
   series computed from a JavaScript formula.
 - :ref:`Enable / Disable Statistics Panel <statistics_readers_panel>` |Pro| - control which statistics
   DataReaders are active, so only the statistics you need are collected.
 - :ref:`Recording Configurations Panel <pro_recording_configurations>` |Pro| - saved recording
   configurations, each one ready to start a recording.
-- :ref:`Alerts Panel <pro_alerts_panel>` - lists the alerts configured by the user and shows alert
-  details.
+- :ref:`Alerts Panel <pro_alerts_panel>` - the built-in alerts and the ones you create, and the editor
+  of each alert.
 - :ref:`Monitor Status Panel <pro_status_panel>` - shows entity counts, active domains, and the event
   log.
 - :ref:`Issues Panel <pro_issues_panel>` - lists error events reported by the application.
 
-Bottom Panels
-=============
+Status Bar
+==========
 
-Three more panels are at the bottom of the application window:
-
-- :ref:`Alert Messages Panel <pro_alert_messages_panel>` - lists the alerts triggered by the
-  application, grouped by alert rule name with timestamps.
-- :ref:`Problem Summary <pro_problem_summary>` - collapsible section at the bottom of the main panel
-  listing detected DDS entity problems such as samples lost or incompatible QoS.
-- :ref:`Entity Summary Bar <entity_summary_bar>` |Pro| - compact counter strip showing the live total
-  of Participants, DataWriters, DataReaders, and Topics across all active monitors.
+The :ref:`status bar <pro_status_bar>` at the bottom of the window shows what is being monitored, how many alerts are
+active of each severity, and the number of participants, DataWriters, DataReaders and topics.
+Click the alert counters to open the :ref:`Alerts Dashboard <pro_alerts_dashboard>`.
 
 .. _pro_main_window:
 
@@ -214,6 +211,8 @@ Use the :ref:`Add menu <pro_add_menu>` to open any of the following views in the
   the connections between DataWriters and DataReaders through their shared topics.
 - :ref:`Architecture View <pro_architecture_view>` |Pro| - which DataWriters and DataReaders publish and
   subscribe each topic.
+- :ref:`Instance View <pro_instance_view>` |Pro| - the instances of a topic with a key, and their state.
+- :ref:`Alerts Dashboard <pro_alerts_dashboard>` |Pro| - what the alerts raised, with its history.
 - :ref:`Image Display <image_pane>` |Pro| - renders live image data from a DDS topic directly
   inside the monitor.
 - :ref:`Topic Spy <dockable_spy_pane>` - shows each incoming DDS topic sample as an
@@ -223,20 +222,47 @@ Use the :ref:`Add menu <pro_add_menu>` to open any of the following views in the
 - :ref:`Data Table <pro_data_table>` |Pro| - the samples of topics as rows.
 - :ref:`Topic Publisher <publisher_pane>` |Pro| - compose and publish DDS samples on any discovered
   topic using a form generated from the topic's dynamic type.
+- :ref:`Topic Type (IDL) <dockable_idl_pane>` - the IDL of the data type of a topic.
+- :ref:`Type Registration <register_type>` |Pro| - register a data type from its IDL.
 
 .. _pro_workspace_tabs:
 
 Tabs
 ====
 
-Every view opens in a tab, and a window holds up to 15 tabs.
+Every view opens in a tab. A tab holds up to 6 panes, a :ref:`view group <pro_view_groups>` up to 15 tabs, and a
+window up to 60 tabs.
 
 * Click |plus| **New tab** at the end of the tab strip to open a new tab. The button disappears when 15 tabs
-  are open. A tab with no panes shows a view selector: click a view to open it in the tab.
+  are open. A new tab shows a card for each view: click one to open it in the tab.
 * Drag a tab sideways to move it. A blue bar shows where it will land.
 * Right-click a tab and choose **Rename tab** to give it a name of up to 50 characters, or **Close tab** to
   close it.
 * Click the |cross| button of a tab (on the current tab, or on any tab under the mouse), click the tab with
   the middle mouse button, or press **Ctrl+W** to close the current tab.
   Closing the last tab leaves a new, empty tab.
+* Press **Ctrl+Shift+T** to open the last tab or group you closed again, up to the last five.
 * Press **Ctrl+Tab** and **Ctrl+Shift+Tab** to go to the next and previous tab.
+* Right-click a tab and choose **Export tab...** to save it to a file, which **File → Import Views...** opens in
+  another session.
+
+.. _pro_view_groups:
+
+View Groups |Pro|
+=================
+
+A *view group* gathers related tabs, such as the ones of one robot or one subsystem. The tab strip shows the tabs of
+one group at a time.
+
+.. figure:: /rst/figures/screenshots/view_groups_pro.png
+    :align: center
+
+* Click |new_view_group| **New view group** at the right end of the tab strip and give the group a name. You can also
+  right-click a tab and choose **Move to group → New group...**.
+* With two or more groups, a row above the tabs shows them. Click a group to see its tabs.
+* Right-click a tab and choose **Move to group** to move it to another group.
+* Right-click a group to rename it, open a tab in it, move it left or right, **Ungroup** it (its tabs stay open),
+  export it to a file or close it with its tabs.
+* Press **Ctrl+Alt+PgUp** and **Ctrl+Alt+PgDn** to go to the previous and next group.
+
+:ref:`Workspaces <workspace>` keep the groups.

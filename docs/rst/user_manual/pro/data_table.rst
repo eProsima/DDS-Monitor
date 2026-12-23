@@ -49,7 +49,7 @@ Open a Data Table in any of these ways:
   **Open Data Table**. The table opens already listing that topic.
 * Use **Add → Data Table** in the application menu bar. An empty table opens, in a new tab when the
   current one already has panes, together with its :ref:`Panel Configuration <pro_data_table_config>`.
-* Click **+** at the end of the tab strip and choose **Data Table** in the view selector of the new tab.
+* Click **+** at the end of the tab strip and choose the **Data Table** card.
 * Click the |three_dots_menu| button in the title bar of any pane, then choose
   **Replace panel**, **Split right** or **Split down**, and **Data Table**.
 
@@ -93,6 +93,8 @@ in the Panel Configuration. The **ADD COLUMNS** section opens, with three parts.
     * Select a member and click **Add Column** to add it. If the topic is not in the table yet, it is
       added with the column. Nested members are listed with their path, such as ``position.x``. A
       struct can be a column too: its cell shows how many members it has.
+    * For a topic with a key, choose one of its :ref:`instances <pro_instance_view>` under **INSTANCE** to list only
+      its samples. **All samples** lists those of every instance.
     * Click **Add Topic** to add the selected topic with its first five members as columns. Struct
       and collection members are skipped when picking those five.
 
@@ -117,6 +119,8 @@ You can also add a column by dropping it onto the table:
   or from the :ref:`sample details <pro_data_table_details>` of a Data Table. Its topic joins the table if
   it is not in it yet, whatever its domain.
 * A custom series, dragged from the :ref:`custom_series_panel`.
+* An instance, dragged from an :ref:`Instance View <pro_instance_view>` or from the
+  :ref:`Topics Panel <topics_panel_instances>`. The table lists the samples of that instance.
 
 The table is highlighted when it accepts the drop. It refuses a column it already has.
 
@@ -210,7 +214,7 @@ Arranging Columns
 * To give every shown column the same width, filling the table, click |move_horizontal| **Space columns
   evenly** in the title bar, or **Space Columns Evenly** in **ACTIONS**. The title bar button is hidden
   while the pane is too narrow for it.
-* To remove a column, click |cross| next to it in the **COLUMNS** list, or right-click its title in the
+* To remove a column, click |delete| next to it in the **COLUMNS** list, or right-click its title in the
   table and choose **Remove column**. The filters made on the column are removed with it, and so is its
   topic when it was that topic's last column. A table keeps at least one column.
 
@@ -242,18 +246,17 @@ Title Bar Controls
 The title bar shows the table's name (**Data Table** unless you rename it in **TABLE NAME**) and these
 buttons, from left to right:
 
-* |move_horizontal| **Space columns evenly** gives every shown column the same width. Hidden while the
-  pane is narrow; the same action is in **ACTIONS**.
 * |pause| **Freeze** / |play| **Resume** holds the rows still and lets you sort them (see
   :ref:`pro_data_table_live`). Live only.
 * |radio| **Follow newest** keeps the newest sample in view. The button is highlighted while it is on.
   Live only.
 * |eraser| **Clear history** removes every sample the table holds. Live only.
+* |move_horizontal| **Space columns evenly** gives every shown column the same width. Hidden while the
+  pane is narrow; the same action is in **ACTIONS**.
 * |question| **Help** opens a short description of the pane and tips.
 * |expand_square| **Expand** / |collapse_square| **Collapse** shows the pane alone in the tab, and back.
 * |gear| **Panel Settings** opens the :ref:`Panel Configuration <pro_data_table_config>` of this table.
-* |three_dots_menu| **Panel Actions** opens the **Replace panel**, **Split right** and **Split down**
-  menus, each listing the pane types.
+* |three_dots_menu| **Panel Actions** moves the table to another tab, replaces it or opens another view next to it.
 * |cross| **Close** closes the pane.
 
 Below the title bar are the search box, with its **Aa** button (see :ref:`pro_data_table_search`), and a

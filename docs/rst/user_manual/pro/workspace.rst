@@ -43,9 +43,8 @@ applying it and shows an error for malformed files. Unknown properties in the fi
 workspace files from newer versions open in older builds without failing. Values outside valid ranges
 are clamped or ignored instead of stopping the load.
 
-When loading, the following data is cleared before the workspace is applied: DDS entity lists, alert
-status information, status logs, issues, problems found, and alert messages. Monitors then start
-fresh and the rest of the workspace state is rebuilt on top of them.
+When loading, the following data is cleared before the workspace is applied: DDS entity lists, what the alerts raised,
+status logs and issues. Monitors then start fresh and the rest of the workspace state is rebuilt on top of them.
 
 .. note::
 
@@ -105,7 +104,7 @@ The workspace file stores the complete visual state of the application, grouped 
 * :ref:`ROS 2 Demangling <ros2_demangling>` state (reverted or applied).
 * Toolbar visibility and which buttons are shown in the shortcuts toolbar.
 * Left sidebar visibility.
-* Alerts polling time and scheduler configuration.
+* The scheduler configuration.
 * The active :ref:`statistics readers <statistics_readers_panel>`, so the same statistics are
   collected when the workspace is reloaded.
 * The :ref:`recording configurations <pro_recording_configurations>`.
@@ -115,18 +114,11 @@ The workspace file stores the complete visual state of the application, grouped 
 * The selected icon and the active sub-category within it (for example, the Log tab inside
   :ref:`Monitor Status <pro_status_panel>`).
 * Width ratio of the left sidebar.
-* All configured alert rules.
-
-**Bottom bar**
-
-* Whether the bottom bar is open, collapsed, or fully closed.
-* Its height ratio.
-* The selected sub-tab (Problems or Alerts).
-* The problem that is currently being filtered.
+* All the :ref:`alerts <pro_alerts_panel>` you created, and which built-in alerts are on.
 
 **Main panel**
 
-* All open monitor tabs, the selected tab, and the tab order.
+* All open tabs, the selected tab, the tab order and the :ref:`view groups <pro_view_groups>`.
 * Each monitor is identified by its type and connection parameters: domain number for regular monitors,
   Discovery Server locator for DS monitors, and the XML profile file path for XML-configured monitors. All
   three monitor types are restored on load.
@@ -158,7 +150,7 @@ For each statistics chart pane:
 
 :ref:`Topic Spies <dockable_spy_pane>`
 
-* The subscribed topic and domain.
+* The subscribed topic and domain, and the instances chosen.
 * Whether the pane was paused or running.
 
 :ref:`Topic Charts <topic_charts>`
@@ -167,7 +159,7 @@ For each topic chart pane:
 
 * Plot mode (**Time Series**, **Event Chart**, or **XY Chart**), domain, time window (not used by
   XY Charts), and maximum data points.
-* For each series: topic name, field path, max data points, label, color, and visibility. For
+* For each series: topic name, instance, field path, max data points, label, color, and visibility. For
   :ref:`XY Charts <xy_charts>`, the X and Y topic and field of each series.
 * For :ref:`Event Charts <event_charts>`, each recorded lane's event-range selection. Live interval
   history is collected again when monitoring resumes.

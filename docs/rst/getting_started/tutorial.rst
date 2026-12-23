@@ -954,6 +954,7 @@ what the alerts raised. Click a row to see its details.
 
 The panel also lists the :ref:`built-in alerts <pro_alerts_builtin>`, which raise the problems that the applications
 report, such as incompatible QoS, with nothing to set up.
+See :ref:`pro_alerts_examples` for other alerts to try.
 
 Publish Topic Data
 ==================
@@ -1015,7 +1016,7 @@ Although there is no topic using ``MyShapeType`` in this tutorial, you could now
 topic from the :ref:`Topic Publisher <publisher_pane>` shown in the previous section, and the publisher
 form would be built automatically from the registered type.
 See :ref:`register_type` for the full workflow, including uploading IDL files with ``#include``
-directives.
+directives, and :ref:`pro_data_types` for when a type needs to be registered.
 
 Add a Second Monitor
 ====================

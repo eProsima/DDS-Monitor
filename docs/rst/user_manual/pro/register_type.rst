@@ -12,7 +12,8 @@ be used across the monitor even for topics whose type was never discovered on th
 example, *Safe DDS* topics). Once a type is registered, it can be paired with any topic name when
 :ref:`spying <dockable_spy_pane>`, :ref:`publishing <publisher_pane>`, or :ref:`charting
 <topic_charts>`, on the domains it is registered for.
-The :ref:`Data Types Panel <pro_data_types_panel>` lists the types of each domain.
+The :ref:`Data Types Panel <pro_data_types_panel>` lists the types of each domain, and :ref:`pro_data_types` explains
+when you need to register one.
 
 Where the :ref:`Topic Type (IDL) <dockable_idl_pane>` pane only *displays* the IDL of an
 already-discovered topic, the Type Registration pane *supplies* a type definition to the monitor.
@@ -109,9 +110,15 @@ Registering a Directory of IDL Files
 ====================================
 
 Choose **IDL directory** under **IDL SOURCE** and click **Choose directory**.
-The pane lists every ``.idl`` file in the directory and in the directories inside it. Select a file to read or edit
-it; the edits stay in the monitor and do not change the file on disk. Click **Load all IDLs** to register every
-structure that the files declare. **Reload** reads the directory again.
+The pane lists every ``.idl`` file in the directory and in the directories inside it. The files can include each other.
+Select a file to read or edit it; the edits stay in the monitor and do not change the file on disk.
+
+.. thumbnail:: /rst/figures/screenshots/idl_directory_pro.png
+    :align: center
+
+Choose the domains under **REGISTER FOR** and click **Load all IDLs** to register every structure that the files
+declare. **RESULTS** then lists each type and whether it was registered.
+**Reload** reads the directory again, and **Change** chooses another one.
 
 .. _pro_type_conflicts:
 
@@ -120,15 +127,26 @@ Data Type Conflicts
 
 A *data type conflict* happens when a domain sees a type with a definition other than the one it uses, for example
 because two applications were built with different versions of the same IDL.
+The monitor uses one of the definitions, and it can read the topics that use the other only if *Fast DDS* finds both
+compatible. Otherwise their panes, charts and alerts receive no samples until you choose a definition.
 The :ref:`built-in alert <pro_alerts_builtin>` **Data type conflict** warns about it, and the
 :ref:`Data Types Panel <pro_data_types_panel>` marks the type.
 
-Choose **Data type conflicts** under **IDL SOURCE** to list them. Select a conflict to compare the definition in use
-with the other one, and then do one of the following:
+Choose **Data type conflicts** under **IDL SOURCE** to list them. Select a conflict to compare the definitions: the
+lines marked with a minus sign are only in the one in use, and the lines marked with a plus sign are only in the other.
 
-* Use the other definition, on the domains that you choose. The panes that read or write the type start again with it.
-* Click **Edit** to change it before registering it.
-* Click **Keep current** to keep the definition in use. The conflict is no longer listed.
+.. thumbnail:: /rst/figures/screenshots/type_conflicts_pro.png
+    :align: center
+
+Then do one of the following:
+
+* Click **Use discovered** (**Use recorded** in a recording) to register the other definition for the domains in
+  **REGISTER FOR**. The monitor asks you to confirm it and lists the panes and alerts that start again with the new
+  definition.
+* Click **Edit** to open the other definition in the **Single IDL** editor and change it before registering it.
+* Click **Keep current** to keep the definition in use.
+
+After **Use discovered** or **Keep current**, the conflict is no longer listed and its alert is resolved.
 
 .. _register_type_offline:
 

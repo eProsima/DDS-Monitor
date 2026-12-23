@@ -10,6 +10,7 @@ Data Types Panel |Pro|
 The *Data Types Panel* is a left sidebar panel that lists every data type the monitor knows, for each domain
 that is monitored. Use it to read the definition of a type, to see which topics use it, and to register or
 remove a definition.
+See :ref:`pro_data_types` for how the monitor learns the types.
 
 .. figure:: /rst/figures/screenshots/data_types_panel_pro.png
     :align: center

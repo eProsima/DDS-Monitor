@@ -72,9 +72,7 @@ See :ref:`pro_recording_configurations` for the panel and :ref:`pro_recording` f
 
     /rst/user_manual/pro/explorer_panel
     /rst/user_manual/pro/topics_panel
-    /rst/user_manual/pro/data_types_panel
     /rst/user_manual/pro/custom_series_panel
     /rst/user_manual/pro/statistics_readers_panel
-    /rst/user_manual/pro/alerts_panel
     /rst/user_manual/pro/status_panel
     /rst/user_manual/pro/issues_panel

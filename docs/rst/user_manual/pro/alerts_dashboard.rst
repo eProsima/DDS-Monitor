@@ -14,6 +14,7 @@ The *Alerts Dashboard* lists what the :ref:`alerts <pro_alerts_panel>` raised, w
 entity.
 It also shows the problems of the DDS network, such as incompatible QoS, missed deadlines and lost samples,
 because the :ref:`built-in alerts <pro_alerts_builtin>` raise each problem that the applications report.
+See :ref:`pro_alerts_lifecycle` for the states of a row.
 
 .. thumbnail:: /rst/figures/screenshots/alerts_dashboard_pro.png
     :align: center

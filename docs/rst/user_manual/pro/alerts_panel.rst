@@ -13,6 +13,7 @@ The Alerts Panel, in the left sidebar, lists the alerts and is where you create,
 off.
 Each alert fires once for each entity it watches, and everything the alerts raise is listed in the
 :ref:`Alerts Dashboard <pro_alerts_dashboard>` and counted in the :ref:`status bar <pro_status_bar>`.
+See :ref:`pro_alerts_examples` for alerts to start from.
 
 .. figure:: /rst/figures/screenshots/alert_panel_pro.png
     :align: center
@@ -207,7 +208,8 @@ NOTIFICATIONS
 NAME
 ----
 
-The name of the alert in the list, in the dashboard and in the notifications.
+The name of the alert in the list, in the dashboard and in the notifications. The editor writes one from the settings
+until you type your own.
 
 .. _pro_alerts_offline:
 

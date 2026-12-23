@@ -54,7 +54,7 @@
    /rst/user_manual/pro/workspace
    /rst/user_manual/pro/left_sidebar
    /rst/user_manual/pro/bottom_panels
-   /rst/user_manual/pro/alerts_dashboard
+   /rst/user_manual/pro/alerts
    /rst/user_manual/pro/statistics_charts
    /rst/user_manual/pro/domain_view
    /rst/user_manual/pro/architecture_view
@@ -64,8 +64,7 @@
    /rst/user_manual/pro/topic_charts
    /rst/user_manual/pro/data_table
    /rst/user_manual/pro/publisher_pane
-   /rst/user_manual/pro/idl_view
-   /rst/user_manual/pro/register_type
+   /rst/user_manual/pro/data_types
    /rst/user_manual/pro/right_pane_config
    /rst/user_manual/pro/ai_assistants
 

@@ -1,0 +1,67 @@
+.. _release_notes:
+
+.. TODO uncomment when there are forthcoming notes
+.. .. include:: forthcoming_version.rst
+
+###################
+Version 7.1.0 |Pro|
+###################
+
+This release includes the following **features**:
+
+* Add alerts: rules, Alerts pane and alerts on charts, data tables and recordings
+* Manage data types per domain in the new Data Types panel
+* Register all the types of a directory of IDL files
+* Detect inconsistent topics and data type conflicts
+* Support topic instances: new Instance View, and instances in charts, Data Tables, Topic Spy and Domain View
+* Workspace tabs and panes rework: every view is a pane, and tabs can be organized in view groups
+* Export views to a file and import them into another workspace
+* Add extra keyboard shortcuts
+* Add help and knowledge for monitor XML profiles
+
+This release includes the following **bugfixes**:
+
+* Several general bugfixes, issues and adjustments
+* Tell count statistics that are 0 from those that were not collected
+* Show hosts, users and topics as alive again when their applications come back
+* Show each writer of an MCAP recording under its own participant
+* Fix resize and hand cursors hidden by mouse areas
+* Draw live chart samples at the time their writer sent them
+* Fix empty Domain View of Discovery Server monitors
+* Fix "database is locked" error when opening a SQLite recording
+* Fix opening a recording together with a workspace saved with only part of it
+* Keep the name, update period and series colors of statistics charts when loading a workspace
+* Keep the variables of a custom series when editing it
+* Fix publisher form not showing the union case picked by Randomize All
+* Fix MCP Server connection and network share paths on Windows
+
+This release includes the following **internal changes**:
+
+* Update cleanup in CI
+* Add release-testing and retarget-fastdds skills to Claude
+* Switch back to Fast DDS Pro main in CI
+* Reuse components and unify look
+* Update knowledge base links for Fast DDS Pro 3.8.0.1
+
+This release includes the following **dependencies update**:
+
+.. list-table::
+    :header-rows: 1
+    :widths: 32 38 15 15
+
+    *   -
+        - Repository
+        - Old Version
+        - New Version
+    *   - Fast CDR
+        - `eProsima/Fast-CDR <https://github.com/eProsima/Fast-CDR>`_
+        - `v2.4.0 <https://github.com/eProsima/Fast-CDR/releases/tag/v2.4.0>`__
+        - `v2.5.0 <https://github.com/eProsima/Fast-CDR/releases/tag/v2.5.0>`__
+    *   - Fast DDS |Pro|
+        - `eProsima/Fast-DDS-Pro <https://github.com/eProsima/Fast-DDS-Pro>`_
+        - `v3.7.0.1 <https://github.com/eProsima/Fast-DDS-Pro/releases/tag/v3.7.0.1>`__
+        - `v3.8.0.1 <https://github.com/eProsima/Fast-DDS-Pro/releases/tag/v3.8.0.1>`__
+    *   - Fast DDS Statistics Backend |Pro|
+        - `eProsima/Fast-DDS-Statistics-Backend-Pro <https://github.com/eProsima/Fast-DDS-Statistics-Backend-Pro>`_
+        - `v4.2.0 <https://github.com/eProsima/Fast-DDS-Statistics-Backend-Pro/releases/tag/v4.2.0>`__
+        - `v4.3.0 <https://github.com/eProsima/Fast-DDS-Statistics-Backend-Pro/releases/tag/v4.3.0>`__

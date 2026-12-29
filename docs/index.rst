@@ -133,6 +133,6 @@
    :maxdepth: 1
    :hidden:
 
-   /rst/notes/v7.0.0-pro
+   /rst/notes/v7.1.0-pro
    /rst/notes/v4.2.0
    /rst/notes/previous_versions

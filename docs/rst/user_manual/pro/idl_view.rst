@@ -91,4 +91,4 @@ When the :ref:`right_pane_config` sidebar is open for a Topic Type (IDL) pane it
 * **DISPLAY** - toggle to enable or disable :ref:`ros2_demangling` for the current pane.
   This setting applies to all Topic Type (IDL) panes at once.
 * **ACTIONS** - **Copy IDL to Clipboard** to copy the full IDL text, and **Select All** to select it.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **PANEL ACTIONS** - move, split or replace the pane.

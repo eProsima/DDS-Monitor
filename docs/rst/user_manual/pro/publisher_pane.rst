@@ -243,8 +243,8 @@ The status of the publisher (active or waiting) and the number of samples sent o
 
 **PANEL ACTIONS**
 
-* **Move to tab**, **Replace panel**, **Split right**, and **Split down** move the pane, replace it, or open
-  another view next to it.
+* **Move to tab**, **Split right**, **Split down**, and **Replace panel** move the pane, open another view next to
+  it, or replace it.
 
 .. _publisher_pane_persistence:
 

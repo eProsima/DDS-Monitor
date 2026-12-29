@@ -166,6 +166,6 @@ following sections:
   inline series creation form (**PLOT POINT**, **X AXIS**, **Y AXIS**).
 * **AXES** - lock Y axis or X axis to a fixed range; **Reset Zoom**.
 * **ACTIONS** - show/hide all series, clear chart, save and copy screenshot.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 See :ref:`right_pane_config` for the full configuration panel reference.

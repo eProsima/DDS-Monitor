@@ -51,14 +51,25 @@ A new Topic Chart opens empty, as a Time Series, with its configuration panel ne
 Choose the kind of chart and add its series there.
 When several monitors are running, choose first the one the chart reads under **MONITOR** and click **Open chart**.
 
-.. figure:: /rst/figures/screenshots/config_new_topic_chart_pro.png
-    :align: center
-    :width: 330px
-
 * **PLOT MODE** - the kind of chart: **Time Series** (the default), **Event Chart**, or **XY Chart**.
 * **MONITOR** - the monitor whose topics the chart reads, applied with **Apply monitor**. It is already selected
   when only one monitor is running. Hidden in offline mode.
 * **SERIES** - click **Add Series** to choose a topic and a field.
+
+.. _topic_charts_field_prompt:
+
+Charting a Topic or an Instance from Its Menu
+---------------------------------------------
+
+You can also start from the data. **Open Topic Chart**, in the menu of a topic, and **Chart this instance**, in the menu
+of an :ref:`instance <pro_instance_view>`, open a chart and ask which field to plot. Both menus open from:
+
+* The :ref:`Topics Panel <topics_panel_context_actions>`.
+* The :ref:`Domain View <pro_domain_view_menus>`, for its topics and the instances they show.
+* The :ref:`Data Types Panel <pro_data_types_details>`, for the topics that use a type.
+* The :ref:`Instance View <pro_instance_view_actions>`, for its instances.
+
+Click a field in the list to plot it, or press :kbd:`Esc` to leave the chart empty.
 
 .. _topic_charts_instances:
 
@@ -71,7 +82,7 @@ each robot. A series can take the samples of all the instances or of one of them
 * When you add the series, choose the instance under the topic. **All samples** takes every one.
 * Drag an instance from the :ref:`Topics Panel <topics_panel_instances>` or from an
   :ref:`Instance View <pro_instance_view>` onto a Time Series or an Event Chart, and choose the field.
-* Right-click an instance and choose **Chart this instance**.
+* Right-click an instance and choose **Chart this instance**, and then the field.
 
 The legend shows the key of the instance after the name of the field, such as ``Square / x [color=BLUE]``.
 

@@ -38,7 +38,7 @@ This release includes the following **bugfixes**:
 This release includes the following **internal changes**:
 
 * Update cleanup in CI
-* Add release-testing and retarget-fastdds skills to Claude
+* Add ``release-testing`` and ``retarget-fastdds`` skills to Claude
 * Switch back to Fast DDS Pro main in CI
 * Reuse components and unify look
 * Update knowledge base links for Fast DDS Pro 3.8.0.1

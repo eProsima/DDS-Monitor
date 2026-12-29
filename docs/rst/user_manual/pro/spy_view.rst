@@ -63,7 +63,7 @@ When the :ref:`right_pane_config` sidebar is open for a Topic Spy it shows these
 * **PLAYBACK** - toggle to start or stop the live subscription without leaving the sidebar.
 * **ACTIONS** - **Expand All** and **Collapse All** to unfold or fold the entire sample tree at once,
   **Clear** to discard all received samples, and **Copy JSON to Clipboard** to copy the last sample.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 You can have several Topic Spy panes open at once, each subscribing to a different or the same topic.
 

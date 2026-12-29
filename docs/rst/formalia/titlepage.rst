@@ -53,8 +53,9 @@ It extends the open-source version with premium features such as:
   plotting the result on a topic chart.
 * :ref:`On-Demand Statistics Readers <statistics_readers_panel>` |Pro| for controlling which statistics
   DataReaders are active, so only the statistics you ask for are collected.
-* :ref:`Alerts <pro_alerts_panel>` |Pro| on statistics, topic fields, custom series, discovery and data types, with
-  a severity and built-in alerts, and an :ref:`Alerts Dashboard <pro_alerts_dashboard>` with what they raised.
+* :ref:`Alerts <pro_alerts>` on statistics, topic fields, custom series, discovery and data types, with
+  a severity and built-in alerts, and an :ref:`Alerts Dashboard <pro_alerts_dashboard>` |Pro| with what they
+  raised.
 * :ref:`Instance View <pro_instance_view>` |Pro|: list the instances of a topic with a key, such as each robot of a
   fleet, and spy, chart, table or watch one of them on its own.
 * :ref:`Data Types Panel <pro_data_types_panel>` |Pro|: the data types of each domain, with the ones that applications

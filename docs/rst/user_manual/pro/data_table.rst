@@ -51,7 +51,7 @@ Open a Data Table in any of these ways:
   current one already has panes, together with its :ref:`Panel Configuration <pro_data_table_config>`.
 * Click **+** at the end of the tab strip and choose the **Data Table** card.
 * Click the |three_dots_menu| button in the title bar of any pane, then choose
-  **Replace panel**, **Split right** or **Split down**, and **Data Table**.
+  **Split right**, **Split down** or **Replace panel**, and **Data Table**.
 
 A table opened with **Open Data Table** has the columns **Timestamp** and **Topic**, and the first five
 members of the topic as columns once the monitor knows the topic's type.
@@ -506,16 +506,14 @@ visualized** record the samples of the topics shown in Data Table panes, among o
 
 .. _pro_data_table_config:
 
-Panel Configuration
-===================
+Right-Side Configuration Panel
+==============================
 
 Click |gear| **Panel Settings** in the title bar to open the :ref:`right_pane_config` sidebar for the
 table.
 Changes made here apply to the table at once.
-The sidebar is headed **DATA TABLE**, with a |question| **Help** button, and has these sections:
-
-.. figure:: /rst/figures/screenshots/data_table_config_pro.png
-    :align: center
+The sidebar is headed **DATA TABLE**, with a |question| **Help** button, and has the sections below.
+See :ref:`Configuration by Pane Type <pro_right_pane_config_data_table>` for a screenshot of the panel.
 
 **TABLE NAME**
     The name shown in the title bar. The name applies when you press *Enter* or leave the field. An
@@ -549,7 +547,8 @@ The sidebar is headed **DATA TABLE**, with a |question| **Help** button, and has
     * **Export to CSV** (see :ref:`pro_data_table_csv`).
 
 **PANEL ACTIONS**
-    **Replace panel**, **Split right** and **Split down**, each listing the pane types.
+    **Move to tab**, which lists the tabs, and **Split right**, **Split down** and **Replace panel**, each listing the
+    pane types.
 
 .. _pro_data_table_workspace:
 

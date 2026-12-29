@@ -244,7 +244,7 @@ following sections:
 * **AXES** - time window, lock X axis to a fixed range (**X min** / **X max**), and **Reset Zoom**
   (live mode only).
 * **ACTIONS** - show/hide all series, clear chart, save and copy screenshot.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 Event Charts have no Y-axis range, **Show points** toggle, or **Export to CSV** action.
 

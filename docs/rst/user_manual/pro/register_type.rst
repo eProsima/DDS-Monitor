@@ -163,5 +163,5 @@ Right-Side Configuration Panel
 
 Opening the :ref:`right_pane_config` sidebar for a Type Registration pane (via the |gear| button) shows a
 *TYPE REGISTRATION* panel. All editing happens inside the pane itself, so the sidebar only has the
-shared **PANEL ACTIONS** (move, replace and split). See :ref:`right_pane_config` for the full
+shared **PANEL ACTIONS** (move, split and replace). See :ref:`right_pane_config` for the full
 configuration panel reference.

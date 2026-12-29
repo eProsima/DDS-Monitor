@@ -79,7 +79,7 @@ The main content area of each monitor tab is a grid where each cell holds one pa
 A single monitor tab supports up to **six panes** open at the same time.
 
 To add a pane next to an existing one, click the three-dots button in any pane header, choose
-**Replace panel**, **Split right** or **Split down**, and select the view type to open.
+**Split right**, **Split down** or **Replace panel**, and select the view type to open.
 To resize, drag the divider between any two adjacent panes.
 The layout adjusts automatically whenever a pane is added or closed.
 
@@ -233,8 +233,8 @@ Tabs
 Every view opens in a tab. A tab holds up to 6 panes, a :ref:`view group <pro_view_groups>` up to 15 tabs, and a
 window up to 60 tabs.
 
-* Click |plus| **New tab** at the end of the tab strip to open a new tab. The button disappears when 15 tabs
-  are open. A new tab shows a card for each view: click one to open it in the tab.
+* Click |plus| **New tab** at the end of the tab strip to open a new tab. The button disappears when the
+  view group has 15 tabs. A new tab shows a card for each view: click one to open it in the tab.
 * Drag a tab sideways to move it. A blue bar shows where it will land.
 * Right-click a tab and choose **Rename tab** to give it a name of up to 50 characters, or **Close tab** to
   close it.

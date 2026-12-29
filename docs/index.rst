@@ -54,7 +54,7 @@
    /rst/user_manual/pro/workspace
    /rst/user_manual/pro/left_sidebar
    /rst/user_manual/pro/bottom_panels
-   /rst/user_manual/pro/alerts
+   /rst/user_manual/pro/alerts_dashboard
    /rst/user_manual/pro/statistics_charts
    /rst/user_manual/pro/domain_view
    /rst/user_manual/pro/architecture_view

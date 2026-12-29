@@ -102,8 +102,8 @@ available offline: :ref:`Domain Views <pro_domain_view>`, :ref:`Architecture Vie
 :ref:`Instance Views <pro_instance_view>`, the :ref:`Alerts Dashboard <pro_alerts_dashboard>`, :ref:`Topic Charts <topic_charts>`, :ref:`Topic Spies <dockable_spy_pane>`,
 :ref:`Topic Type Views (IDL) <dockable_idl_pane>`, :ref:`Image Displays <image_pane>`, :ref:`Data Tables <pro_data_table>`, :ref:`Type Registration <register_type>`, :ref:`Custom Series <custom_series_panel>` and :ref:`Workspace <workspace>` save and load.
 
-:ref:`Alerts <pro_alerts_panel>` on topic data, topic samples and custom series work on a recording too: they check
-all of the range loaded, so you see at once when each one would have been raised.
+:ref:`Alerts <pro_alerts_panel>` on topic data, topic samples, custom series and data type conflicts work on a
+recording too: they check all of the range loaded, so you see at once when each one would have been raised.
 The Alerts panel shows the alerts that need a live system dimmed.
 
 The following are **not** available while inspecting a recording. Their controls are either hidden or

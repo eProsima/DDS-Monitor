@@ -283,6 +283,6 @@ following sections:
 * **FRAME INFO** - visible once frames arrive; shows resolution, encoding, and frame count.
 * **ACTIONS** - **Save Screenshot** saves the current frame as a PNG; **Copy Screenshot** copies it
   to the clipboard.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 See :ref:`right_pane_config` for the full configuration panel reference.

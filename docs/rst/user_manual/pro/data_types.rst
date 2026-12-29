@@ -17,7 +17,6 @@ This section explains what to do when they do not, or when they do not agree.
 .. toctree::
     :hidden:
 
-    /rst/user_manual/pro/data_types_panel
     /rst/user_manual/pro/idl_view
     /rst/user_manual/pro/register_type
 

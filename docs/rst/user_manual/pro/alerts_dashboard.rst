@@ -10,8 +10,11 @@
 Alerts Dashboard |Pro|
 ######################
 
-The *Alerts Dashboard* lists what the :ref:`alerts <pro_alerts_panel>` raised, with one row for each alert and
-entity.
+An alert watches the system for you and tells you when something is wrong: a value past a limit, a topic that goes
+quiet, a high latency, a participant that leaves, or a problem that an application reports.
+You create the alerts in the :ref:`Alerts Panel <pro_alerts_panel>` of the left sidebar.
+
+The *Alerts Dashboard* lists what they raised, with one row for each alert and entity.
 It also shows the problems of the DDS network, such as incompatible QoS, missed deadlines and lost samples,
 because the :ref:`built-in alerts <pro_alerts_builtin>` raise each problem that the applications report.
 See :ref:`pro_alerts_lifecycle` for the states of a row.
@@ -31,6 +34,49 @@ Do one of the following:
 * Right-click an entity and choose **View problems** to see its alerts only.
 * Click **Show in Alerts Dashboard** in the :ref:`Alerts Panel <pro_alerts_panel>` to see what one alert
   raised.
+
+.. _pro_alerts_where:
+
+Where to Find the Alerts
+========================
+
+.. list-table::
+    :header-rows: 1
+    :widths: 45 55
+
+    *   - To
+        - Use
+    *   - Create an alert, change it or turn it off
+        - The :ref:`Alerts Panel <pro_alerts_panel>`, in the left sidebar.
+    *   - See what the alerts raised, and act on it
+        - The Alerts Dashboard.
+    *   - Know at a glance if something is wrong
+        - The counters of the :ref:`status bar <pro_status_bar>`, one for each severity. Click one to open the
+          dashboard.
+    *   - See the problems of one entity
+        - Right-click the entity and choose **View problems**.
+    *   - See the alerts next to the data
+        - Time Series and statistics charts draw the threshold of the alerts on their series, and mark when each
+          alert was raised. :ref:`Data Tables <pro_data_table>` color the cell that raises an alert and show the
+          icon of its severity.
+
+.. _pro_alerts_lifecycle:
+
+How an Alert Works
+==================
+
+An alert is raised once for each entity it watches, such as each DataWriter of a topic, or for each
+:ref:`instance <pro_instance_view>` if you choose so. Each one is a row of the Alerts Dashboard, which counts how many
+times it happened instead of adding a row every time.
+
+A row goes through these states:
+
+* **Firing**: the condition is met.
+* **Acknowledged**: you marked it as seen. It keeps counting and no longer notifies.
+* **Resolved**: the condition is over, or you resolved it. If the alert fires again soon after (5 minutes unless you
+  change it), the same row opens again.
+
+A muted alert keeps counting, but it does not run its script or show desktop notifications.
 
 .. _pro_alerts_dashboard_table:
 
@@ -53,14 +99,17 @@ To find a row:
   several.
 * Choose the state (**Active**, **Acknowledged**, **Resolved** or **All states**) and the kind of alert (**All
   alerts**, **Built-in alerts** or **My alerts**).
+  While a :ref:`recording is open <offline_mode>`, the state can also be **At cursor**, which shows only the alerts
+  that are firing at the playback position.
 * Type in the search box. It takes words and ``key:value`` filters, such as ``sev:warning``, ``sev:>=error``,
   ``state:firing``, ``topic:rt/odom``, ``host:robot-01``, ``alert:"Deadline missed"``, ``kind:reader`` or
   ``count:>100``.
 
 The filters applied are listed under the search box. Click the cross of a filter to remove it.
 
-The title bar also has a button that shows the occurrences per minute over the last 30 minutes, and
-|file_up|, which exports the table to a CSV or JSON file.
+The title bar also has a button that shows the occurrences per minute over the last 30 minutes.
+To export the table to a CSV or JSON file, use **ACTIONS → Export to CSV or JSON** in the
+:ref:`configuration panel <pro_alerts_dashboard_config>`.
 
 .. _pro_alerts_dashboard_details:
 
@@ -99,4 +148,5 @@ The |gear| button opens the :ref:`right_pane_config` sidebar, which shows:
 * **FILTERS** - show only the alerts of some entities. Choose a kind of entity, check the entities and add the
   filter. A participant's filter also takes its endpoints.
 * **ALERTS** - choose which alerts the dashboard lists.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **ACTIONS** - **Export to CSV or JSON** writes the table to a file.
+* **PANEL ACTIONS** - move, split or replace the pane.

@@ -54,16 +54,18 @@ In addition to the features of *DDS Monitor Basic*, it includes the following Pr
 * :ref:`On-Demand Statistics Readers <statistics_readers_panel>` |Pro| for controlling which
   statistics DataReaders are active, so only the statistics you ask for are collected.
 
-* :ref:`Alerts <pro_alerts>` |Pro| on statistics, topic fields, custom series, discovery and data types, with
-  a severity and built-in alerts, and an :ref:`Alerts Dashboard <pro_alerts_dashboard>` with what they raised.
+* :ref:`Alerts <pro_alerts>` on statistics, topic fields, custom series, discovery and data types, with
+  a severity and built-in alerts, and an :ref:`Alerts Dashboard <pro_alerts_dashboard>` |Pro| with what they
+  raised.
 
 * :ref:`Instance View <pro_instance_view>` |Pro|: list the instances of a topic with a key, such as each robot of a
   fleet, and spy, chart, table or watch one of them on its own.
 
-* :ref:`Data Types <pro_data_types>` |Pro|: a :ref:`panel <pro_data_types_panel>` with the types of each domain and the
-  ones that applications define in different ways, and :ref:`Type Registration <register_type>` to add a type from its
-  IDL. A registered type can be used for spying, publishing and charting on topics whose type was never discovered on
-  the network.
+* :ref:`Data Types Panel <pro_data_types_panel>` |Pro|: the data types of each domain, with the ones that applications
+  define in different ways.
+
+* :ref:`Type Registration <register_type>` |Pro| to add a data type from its IDL. A registered type can be
+  used for spying, publishing and charting on topics whose type was never discovered on the network.
 
 * :ref:`View Groups <pro_view_groups>` |Pro| to gather related tabs, and to export them to other sessions.
 

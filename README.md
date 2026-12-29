@@ -82,7 +82,7 @@ The following table summarizes the differences between *DDS Monitor* and *DDS Mo
 | Statistics charts | ✅ Full (dockable panes) | ✅ Full (fixed layout) |
 | Spy topics | ✅ Multiple dockable panes | ✅ Single fixed tab view |
 | IDL view | ✅ Multiple dockable panes | ✅ Single fixed tab view |
-| Alert configuration | ✅ Alerts panel in the left sidebar | ✅ Configuration dialog |
+| Alert configuration | ✅ Alerts panel and dashboard, on statistics, topic data and custom series | ✅ Configuration dialog |
 | DDS Domain monitoring | ✅ Multiple domains simultaneously | ⚠️ Single domain only |
 | Discovery Server monitoring | ✅ Multiple servers simultaneously | ⚠️ Single server only |
 | XML profile monitoring | ✅ Multiple profiles simultaneously | ⚠️ Single profile only |
@@ -99,6 +99,8 @@ The following table summarizes the differences between *DDS Monitor* and *DDS Mo
 | Topic Publisher (publish topic data) | ✅ | ❌ |
 | Type Registration from IDL | ✅ | ❌ |
 | Data Tables | ✅ | ❌ |
+| Instance View (topics with a key) | ✅ | ❌ |
+| Data Types panel and type conflicts | ✅ | ❌ |
 | Architecture View | ✅ | ❌ |
 | Recording to MCAP / SQLite | ✅ | ❌ |
 | AI assistants (MCP server) | ✅ | ❌ |
@@ -106,7 +108,7 @@ The following table summarizes the differences between *DDS Monitor* and *DDS Mo
 | Topics panel | ✅ | ❌ |
 | Workspace save & restore | ✅ | ❌ |
 | Help pop-ups & tooltips | ✅ | ❌ |
-| Richer user experience | ✅ Entity summary bar, tab reordering, inline pane configuration, unified menu bar, domain removal... | ❌ |
+| Richer user experience | ✅ Status bar, view groups, tab reordering, inline pane configuration, unified menu bar, domain removal... | ❌ |
 
 ## Commercial Support and Licenses
 

@@ -159,6 +159,6 @@ shows the following sections:
 * **AXES** - time window, lock Y axis or X axis to a fixed
   range; **Reset Zoom**.
 * **ACTIONS** - show/hide all series, clear chart, save and copy screenshot, and export to CSV.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 See :ref:`right_pane_config` for the full configuration panel reference.

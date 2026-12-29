@@ -122,8 +122,8 @@ Right-clicking any topic row opens a context menu with the following actions:
 * **Open Architecture View** opens the :ref:`Architecture View <pro_architecture_view>` of this topic.
 * **Open Instance View** opens the :ref:`Instance View <pro_instance_view>` of this topic. It is disabled for a
   topic without a key.
-* **Open Topic Chart** opens a :ref:`Topic Chart <topic_charts>` with this topic selected. It is disabled for
-  built-in and statistics Fast DDS topics.
+* **Open Topic Chart** opens a :ref:`Topic Chart <topic_charts>` and asks which field of the topic to plot. It is
+  disabled for built-in and statistics Fast DDS topics.
 * **Open Topic Spy** opens a :ref:`Topic Spy <dockable_spy_pane>` that reads this topic. It is disabled for
   built-in Fast DDS topics.
 * **Open Data Table** opens a :ref:`Data Table <pro_data_table>` that reads this topic.

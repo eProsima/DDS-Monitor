@@ -952,6 +952,12 @@ As the squares move, the alert fires for each color, and it is resolved a few se
 Click the warnings counter in the status bar to open the :ref:`Alerts Dashboard <pro_alerts_dashboard>`, which lists
 what the alerts raised. Click a row to see its details.
 
+.. figure:: /rst/figures/screenshots/alert_tutorial_pro.png
+    :align: center
+
+In the figure, the alert fires for both squares: the dashboard has a row for each color, and the details of the red one
+are open. The **Info** tab of the panel shows the last value of ``x`` of each square.
+
 The panel also lists the :ref:`built-in alerts <pro_alerts_builtin>`, which raise the problems that the applications
 report, such as incompatible QoS, with nothing to set up.
 See :ref:`pro_alerts_examples` for other alerts to try.

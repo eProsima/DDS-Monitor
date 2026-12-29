@@ -22,8 +22,9 @@ Open it with the |types| icon of the icon bar, or right-click a topic and choose
 Types List
 ==========
 
-The list groups the types by domain. With several monitors, a selector next to the filter shows the types of
-one domain only. Type in the filter to find a type by its name.
+The list shows the types by name, each with its domain in brackets. A type that several domains know has a row for
+each one. With several monitors, a selector under the filter shows the types of one domain only.
+Type in the filter to find a type by its name.
 
 Each type is in one of these states:
 
@@ -46,14 +47,15 @@ Click |plus| **Register a type** in the title of the panel to open an empty
 Type Details
 ============
 
-Select a type to see its details under the list:
+Select a type to see its details in the **TYPE DEFINITION** section, under the list:
 
 * **Register another definition** (**Register a definition** for a type known only by its name) opens a
   :ref:`Type Registration <register_type>` pane with its IDL.
 * **Unregister** removes the definition from the domain of the row, or from all the domains.
 * **DEFINITION**: where the definition comes from and, for a registered one, the domains it is registered for.
 * **TOPICS**: the topics that use the type. The buttons of a topic open it in a
-  :ref:`Topic Spy <dockable_spy_pane>` and open its :ref:`context menu <topics_panel_context_actions>`.
+  :ref:`Topic Spy <dockable_spy_pane>` and open its :ref:`context menu <topics_panel_context_actions>`,
+  where **Open Topic Chart** asks which field to plot.
 * **IDL**: the definition, with |copy| to copy it.
 
 In :ref:`offline mode <offline_mode>`, the panel lists the types of the recording.

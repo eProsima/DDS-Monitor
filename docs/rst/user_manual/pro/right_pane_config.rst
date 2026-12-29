@@ -49,7 +49,11 @@ A pane that does not show anything yet has a panel headed **NEW**, such as **NEW
 monitor, the topic and the rest of what it needs, and click the button at the end, such as **Open topic** or
 **Open chart**. **Cancel** closes the pane. When only one domain is monitored, it is already chosen.
 A :ref:`Topic Chart <topic_charts>` and a :ref:`Data Table <pro_data_table>` open empty, without this step: add
-their series and columns in the panel.
+their series and columns in the panel. The figure shows the panel of a new Topic Chart.
+
+.. figure:: /rst/figures/screenshots/config_new_topic_chart_pro.png
+    :align: center
+    :width: 330px
 
 Once the pane is open, the panel shows its settings.
 Most of them apply as soon as you change them. The ones that change what the pane shows apply when you click the
@@ -69,8 +73,8 @@ These sections are the same in every pane that has them:
   actions:
 
   * **Move to tab** moves the pane to another tab, or to a new one.
-  * **Replace panel** shows another view in its place.
   * **Split right** (:kbd:`Ctrl+Shift+E`) and **Split down** (:kbd:`Ctrl+Shift+O`) open another view next to it.
+  * **Replace panel** shows another view in its place.
 
 .. _right_pane_config_by_type:
 

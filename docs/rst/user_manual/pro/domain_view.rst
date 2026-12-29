@@ -107,6 +107,8 @@ Use it to see which writer feeds each robot, sensor or color.
 Open the configuration panel with |gear| and click **Choose instances** under the topic. Then select the
 instances, or **All instances**.
 Click an instance in the graph to highlight its line.
+Right-click it, in the graph or in the configuration panel, to open its menu: spy it, chart it, list its samples in a
+Data Table, open its Instance View, its Architecture View or its IDL, or copy its key or its hash.
 
 .. _pro_domain_view_selection:
 
@@ -175,7 +177,7 @@ Right-clicking an entity opens a context menu with the following actions:
 - **View Problems** - opens the :ref:`Alerts Dashboard <pro_alerts_dashboard>` with the alerts of this entity.
 
 Right-clicking a topic opens the same menu as in the Topics Panel, described in
-:ref:`topics_panel_context_actions`.
+:ref:`topics_panel_context_actions`. **Open Topic Chart** asks which field to plot.
 
 .. _pro_domain_view_metatraffic:
 

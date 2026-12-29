@@ -50,7 +50,8 @@ To find an instance, type in the search box. **Search in** limits the search to 
 The selector on the right lists only the instances in one state.
 Click a column title to sort by it.
 
-The button at the right of the header writes the instances shown to a file.
+To write the instances shown to a file, use **ACTIONS → Export to CSV** in the
+:ref:`configuration panel <pro_instance_view_configuration_panel>`.
 
 .. _pro_instance_view_actions:
 
@@ -65,7 +66,7 @@ The buttons under **ACTIONS** are also in the menu that opens when you right-cli
 * **Show architecture view** opens the DataWriter of the instance in the
   :ref:`Architecture View <pro_architecture_view>`.
 * **Spy this instance** opens a :ref:`Topic Spy <dockable_spy_pane>` that shows the samples of this instance only.
-* **Chart this instance** opens a :ref:`Topic Chart <topic_charts>` to plot its fields.
+* **Chart this instance** opens a :ref:`Topic Chart <topic_charts>` and asks which field of the instance to plot.
 * **Data type IDL view** opens the :ref:`IDL <dockable_idl_pane>` of the data type of the topic.
 * **Copy key** and **Copy hash** copy them to the clipboard.
 
@@ -73,20 +74,22 @@ You can also drag an instance onto a Time Series or an Event Chart of the same d
 plot.
 
 .. _pro_instance_view_config:
+.. _pro_instance_view_configuration_panel:
 
 Right-Side Configuration Panel
 ==============================
 
 The |gear| button opens the :ref:`right_pane_config` sidebar, which shows:
 
-.. figure:: /rst/figures/screenshots/config_instances_pro.png
-    :align: center
-
 * **MONITOR** and **TOPIC** - choose another topic and click **Apply & Reset Topic** to list its instances.
 * **INSTANCE LABEL** - how an instance is named: with its **Full key**, with its **Hash only**, or with **One key
   field**.
 * **TABLE COLUMNS** - show, hide and reorder the columns. **Samples** and **Last update** are hidden by default.
-* **PANEL ACTIONS** - move, replace or split the pane.
+* **ACTIONS** - **Show All Columns**, **Hide All Columns**, and **Export to CSV** to write the instances shown to a
+  file.
+* **PANEL ACTIONS** - move, split or replace the pane.
+
+See :ref:`Configuration by Pane Type <pro_right_pane_config_instances>` for a screenshot of the panel.
 
 .. _pro_instances_elsewhere:
 

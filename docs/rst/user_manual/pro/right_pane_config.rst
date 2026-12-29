@@ -260,33 +260,91 @@ The configuration panel for an IDL pane covers:
 Data Table
 ----------
 
-Headed **DATA TABLE**: **TABLE NAME**, **DISPLAY**, **COLUMNS**, **ADD COLUMNS**, **FILTERS**,
-**ACTIONS** and **PANEL ACTIONS**. A Data Table has no creation form: it opens with this panel, where
-you add its topics and columns. See :ref:`pro_data_table_config`.
+See :ref:`pro_data_table` for the full Data Table documentation, and :ref:`pro_data_table_config` for each section
+of this panel.
+
+A Data Table has no creation form: it opens with this panel, where you add its topics and columns.
+The configuration panel for a Data Table covers:
+
+* **TABLE NAME**: the name shown in the title bar of the pane.
+* **DISPLAY**: a toggle to show the timestamps in local time instead of UTC, and the maximum number and size of the
+  samples that a live table keeps.
+* **COLUMNS**: the columns of the table. Drag a column by its handle to move it, click |eye| to hide it or show it
+  again, and click |delete| to remove it.
+* **ADD COLUMNS**, opened with **Add Columns**: the members of a topic, the fields of the sample itself, such as its
+  writer, and the custom series. For a topic with a key, choose one of its :ref:`instances <pro_instance_view>` to
+  list only its samples.
+* **FILTERS**: conditions on the value of a column, to list only the samples that meet them.
+* Actions to show, hide and space the columns, clear the table, and export its rows to a CSV file.
+
+In the figure, the table lists the topic *RobotStatus*. It has the **Timestamp** and **Topic** columns and five members
+of the topic, and **ADD COLUMNS** is open to add more.
+
+.. figure:: /rst/figures/screenshots/data_table_config_pro.png
+    :align: center
+    :width: 330px
 
 .. _pro_right_pane_config_instances:
 
 Instance View
 -------------
 
-Headed **INSTANCE VIEW**: **MONITOR** and **TOPIC**, applied with **Apply & Reset Topic**, **INSTANCE LABEL**,
-**TABLE COLUMNS**, **ACTIONS** and **PANEL ACTIONS**. See :ref:`pro_instance_view_config`.
+See :ref:`pro_instance_view` for the full Instance View documentation.
+
+The configuration panel for an Instance View covers:
+
+* **MONITOR** and **TOPIC**, applied with **Apply & Reset Topic**. Choose a topic with a key: the others have no
+  instances.
+* **INSTANCE LABEL**: how an instance is named, with its **Full key**, with its **Hash only** or with **One key field**.
+* **TABLE COLUMNS**: the columns of the table. Drag a column by its handle to move it, and click |eye| to hide it.
+* Actions to show or hide all the columns, and to export the table to a CSV file.
+
+In the figure, the view lists the instances of the topic *Square*, whose key is ``color``. The **Samples** and
+**Last update** columns are hidden, as they are by default.
+
+.. figure:: /rst/figures/screenshots/config_instances_pro.png
+    :align: center
+    :width: 330px
 
 .. _pro_right_pane_config_alerts:
 
 Alerts Dashboard
 ----------------
 
-Headed **ALERTS DASHBOARD**: **COLUMNS**, **FILTERS**, **ALERTS** and **PANEL ACTIONS**. See
-:ref:`pro_alerts_dashboard_config`.
+See :ref:`pro_alerts_dashboard` for the full Alerts Dashboard documentation.
+
+The configuration panel for an Alerts Dashboard covers:
+
+* **COLUMNS**: the columns of the table. Drag a column by its handle to move it, and click |delete| to remove it. To
+  add one that is not shown, choose it in the list and click **Add column**.
+* **FILTERS**: show only the alerts of some entities. Choose the kind of entity, such as **Participants** or
+  **Topics**, check the entities and click **Add filter**.
+* **ALERTS**: the alerts that the dashboard lists, with yours under **My alerts** and the
+  :ref:`built-in ones <pro_alerts_builtin>` under **Built-in alerts**. Clear an alert to leave out what it raised. The
+  alert itself stays on.
+* An action to export the table to a CSV or JSON file.
+
+In the figure, the **Host** column is the only one not shown, no filter is added, and all the built-in alerts are
+listed.
+
+.. figure:: /rst/figures/screenshots/config_alerts_pro.png
+    :align: center
+    :width: 330px
 
 .. _pro_right_pane_config_type_registration:
 
 Type Registration
 -----------------
 
-Headed **TYPE REGISTRATION**, the panel only has **PANEL ACTIONS**: the IDL source, the type name, and
-the registration are all handled inside the pane. See :ref:`register_type`.
+See :ref:`register_type` for the full Type Registration documentation.
+
+The IDL source, the type name and the domains are all set inside the pane, so the configuration panel only has
+**PANEL ACTIONS**: move the pane to another tab, open another view next to it, or show another view in its place (see
+:ref:`pro_right_pane_config_common`).
+
+.. figure:: /rst/figures/screenshots/config_register_type_pro.png
+    :align: center
+    :width: 330px
 
 .. _pro_right_pane_config_architecture:
 

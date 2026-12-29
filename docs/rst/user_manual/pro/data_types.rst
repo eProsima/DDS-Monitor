@@ -3,9 +3,9 @@
 
 .. _pro_data_types:
 
-################
-Data Types |Pro|
-################
+##########
+Data Types
+##########
 
 To show the samples of a topic, the monitor needs the definition of its data type: the fields it has and their types.
 Most of the time there is nothing to do, because the applications announce it.

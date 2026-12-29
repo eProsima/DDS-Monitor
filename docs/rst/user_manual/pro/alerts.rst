@@ -3,9 +3,9 @@
 
 .. _pro_alerts:
 
-############
-Alerts |Pro|
-############
+######
+Alerts
+######
 
 An alert watches the system for you and tells you when something is wrong: a value past a limit, a topic that goes
 quiet, a high latency, a participant that leaves, or a problem that an application reports.

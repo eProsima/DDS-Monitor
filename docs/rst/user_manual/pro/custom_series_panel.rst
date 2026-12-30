@@ -97,12 +97,12 @@ The formula returns the value of the series:
 * A **boolean** is shown by Event Charts as ``true`` or ``false``, and plotted as 1 or 0 by Time Series
   and XY Charts.
 
-For example, with ``state`` bound to ``RobotStatus.state.name`` and ``battery`` to
+For example, with ``mode`` bound to ``RobotStatus.mode`` and ``battery`` to
 ``RobotStatus.battery_level``, this formula gives a text status to follow on an Event Chart:
 
 .. code-block:: javascript
 
-    if (state === "FAULT") return "FAULT";
+    if (mode === "MANUAL") return "MANUAL";
     return battery < 70 ? "LOW BATTERY" : "OK";
 
 The series fails, and stops computing new values until you save a fix, when its formula throws an

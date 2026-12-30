@@ -3,9 +3,9 @@
 
 .. _pro_recording:
 
-###############
-Recording |Pro|
-###############
+#####################
+Recording Panel |Pro|
+#####################
 
 *DDS Monitor Pro* can record the DDS data it monitors to files.
 It writes the same MCAP and SQLite files as
@@ -20,8 +20,9 @@ There are two ways to record:
 
 * **File → Start Recording...** records what is on screen, after a few choices in a dialog.
   See :ref:`pro_start_recording`.
-* The **Recording Configurations** panel keeps saved setups with every recording option, and starts
-  any of them with one click. The configurations are saved with the :ref:`workspace <workspace>`.
+* The **Recording Configurations** panel, in the left sidebar, keeps saved setups with every recording
+  option, and starts any of them with one click. The configurations are saved with the
+  :ref:`workspace <workspace>`.
   See :ref:`pro_recording_configurations`.
 
 One recording runs at a time, and only live monitors can be recorded: while the window shows a
@@ -178,14 +179,15 @@ Quitting the monitor or loading a workspace stops the recording, so the monitor 
   :ref:`offline_mode_workspaces`).
 
 .. _pro_recording_configurations:
+.. _pro_left_sidebar_recordings:
 
 Recording Configurations
 ========================
 
 A recording configuration keeps every recording option under a name, so a recording made more than
 once (each test run, every night) is started with one click.
-Configurations also offer what the dialog does not: chosen topics or whole domains, a single file
-for all domains, file size limits, the timestamp format and the safety margin.
+Configurations also offer what the :ref:`Start Recording <pro_start_recording>` dialog does not: chosen topics or
+whole domains, a single file for all domains, file size limits, the timestamp format and the safety margin.
 
 Open the panel with the |record| icon (tooltip *Recording Configurations*) in the left icon bar.
 The icon is hidden in :ref:`offline mode <offline_mode>`.

@@ -230,9 +230,8 @@ The same menu opens from the :ref:`Domain View <pro_domain_view>`.
   the Explorer and that section if they are hidden.
 - **Change alias** - opens the **Add new alias** dialog to give the entity a display name.
   Domains have no alias: a domain is always shown by its number.
-- **View Problems** - opens the :ref:`bottom panel <bottom_panels>` with the **Problems** list filtered
-  to this entity.
-  For a host, user, process or participant, it lists the problems of the entities it contains.
+- **View Problems** - opens the :ref:`Alerts Dashboard <pro_alerts_dashboard>` with the alerts of this entity.
+  For a host, user, process or participant, it lists the alerts of the entities it contains.
 
 Topics have their own menu, described in :ref:`topics_panel_context_actions`.
 

@@ -49,9 +49,9 @@ Open a Data Table in any of these ways:
   **Open Data Table**. The table opens already listing that topic.
 * Use **Add → Data Table** in the application menu bar. An empty table opens, in a new tab when the
   current one already has panes, together with its :ref:`Panel Configuration <pro_data_table_config>`.
-* Click **+** at the end of the tab strip and choose **Data Table** in the view selector of the new tab.
+* Click **+** at the end of the tab strip and choose the **Data Table** card.
 * Click the |three_dots_menu| button in the title bar of any pane, then choose
-  **Replace panel**, **Split right** or **Split down**, and **Data Table**.
+  **Split right**, **Split down** or **Replace panel**, and **Data Table**.
 
 A table opened with **Open Data Table** has the columns **Timestamp** and **Topic**, and the first five
 members of the topic as columns once the monitor knows the topic's type.
@@ -93,6 +93,8 @@ in the Panel Configuration. The **ADD COLUMNS** section opens, with three parts.
     * Select a member and click **Add Column** to add it. If the topic is not in the table yet, it is
       added with the column. Nested members are listed with their path, such as ``position.x``. A
       struct can be a column too: its cell shows how many members it has.
+    * For a topic with a key, choose one of its :ref:`instances <pro_instance_view>` under **INSTANCE** to list only
+      its samples. **All samples** lists those of every instance.
     * Click **Add Topic** to add the selected topic with its first five members as columns. Struct
       and collection members are skipped when picking those five.
 
@@ -117,6 +119,8 @@ You can also add a column by dropping it onto the table:
   or from the :ref:`sample details <pro_data_table_details>` of a Data Table. Its topic joins the table if
   it is not in it yet, whatever its domain.
 * A custom series, dragged from the :ref:`custom_series_panel`.
+* An instance, dragged from an :ref:`Instance View <pro_instance_view>` or from the
+  :ref:`Topics Panel <topics_panel_instances>`. The table lists the samples of that instance.
 
 The table is highlighted when it accepts the drop. It refuses a column it already has.
 
@@ -210,7 +214,7 @@ Arranging Columns
 * To give every shown column the same width, filling the table, click |move_horizontal| **Space columns
   evenly** in the title bar, or **Space Columns Evenly** in **ACTIONS**. The title bar button is hidden
   while the pane is too narrow for it.
-* To remove a column, click |cross| next to it in the **COLUMNS** list, or right-click its title in the
+* To remove a column, click |delete| next to it in the **COLUMNS** list, or right-click its title in the
   table and choose **Remove column**. The filters made on the column are removed with it, and so is its
   topic when it was that topic's last column. A table keeps at least one column.
 
@@ -242,18 +246,17 @@ Title Bar Controls
 The title bar shows the table's name (**Data Table** unless you rename it in **TABLE NAME**) and these
 buttons, from left to right:
 
-* |move_horizontal| **Space columns evenly** gives every shown column the same width. Hidden while the
-  pane is narrow; the same action is in **ACTIONS**.
 * |pause| **Freeze** / |play| **Resume** holds the rows still and lets you sort them (see
   :ref:`pro_data_table_live`). Live only.
 * |radio| **Follow newest** keeps the newest sample in view. The button is highlighted while it is on.
   Live only.
 * |eraser| **Clear history** removes every sample the table holds. Live only.
+* |move_horizontal| **Space columns evenly** gives every shown column the same width. Hidden while the
+  pane is narrow; the same action is in **ACTIONS**.
 * |question| **Help** opens a short description of the pane and tips.
 * |expand_square| **Expand** / |collapse_square| **Collapse** shows the pane alone in the tab, and back.
 * |gear| **Panel Settings** opens the :ref:`Panel Configuration <pro_data_table_config>` of this table.
-* |three_dots_menu| **Panel Actions** opens the **Replace panel**, **Split right** and **Split down**
-  menus, each listing the pane types.
+* |three_dots_menu| **Panel Actions** moves the table to another tab, opens another view next to it or replaces it.
 * |cross| **Close** closes the pane.
 
 Below the title bar are the search box, with its **Aa** button (see :ref:`pro_data_table_search`), and a
@@ -503,50 +506,36 @@ visualized** record the samples of the topics shown in Data Table panes, among o
 
 .. _pro_data_table_config:
 
-Panel Configuration
-===================
+Right-Side Configuration Panel
+==============================
 
 Click |gear| **Panel Settings** in the title bar to open the :ref:`right_pane_config` sidebar for the
 table.
 Changes made here apply to the table at once.
-The sidebar is headed **DATA TABLE**, with a |question| **Help** button, and has these sections:
+The sidebar is headed **DATA TABLE**, with a |question| **Help** button, and has the sections below.
+See :ref:`Configuration by Pane Type <pro_right_pane_config_data_table>` for a screenshot of the panel.
 
-.. figure:: /rst/figures/screenshots/data_table_config_pro.png
-    :align: center
+* **TABLE NAME** - the name shown in the title bar. The name applies when you press *Enter* or leave the field. An
+  empty name restores **Data Table**.
+* **DISPLAY** - how the table shows its samples:
 
-**TABLE NAME**
-    The name shown in the title bar. The name applies when you press *Enter* or leave the field. An
-    empty name restores **Data Table**.
+  * **Use local time**: show timestamps, and read timestamp filters, in the computer's time zone instead
+    of UTC.
+  * **Max samples** and **Max size (MB)**: the history limits of a live table (see
+    :ref:`pro_data_table_live`). Press *Enter* or leave the field to apply them. Not shown for a
+    recording.
 
-**DISPLAY**
-    * **Use local time**: show timestamps, and read timestamp filters, in the computer's time zone instead
-      of UTC.
-    * **Max samples** and **Max size (MB)**: the history limits of a live table (see
-      :ref:`pro_data_table_live`). Press *Enter* or leave the field to apply them. Not shown for a
-      recording.
-
-**COLUMNS**
-    The table's columns, in order, each with a drag handle, an |eye| visibility button and a |cross|
-    remove button (see :ref:`pro_data_table_arranging`). **Add Columns** opens the **ADD COLUMNS** section
-    and **Hide Add Columns** closes it.
-
-**ADD COLUMNS**
-    **Topic Columns**, **System Columns** and **Custom Series**, each with its **Add Column** button, and
-    **Add Topic** (see :ref:`pro_data_table_columns`). The form stays as you left it when you go to
-    another pane and come back.
-
-**FILTERS**
-    The column, operator and value of a new filter, **Add filter**, and the list of filters (see
-    :ref:`pro_data_table_filters`).
-
-**ACTIONS**
-    * **Show All Columns** and **Hide All Columns**.
-    * **Space Columns Evenly**.
-    * **Clear Table**: the same as **Clear history** in the title bar. Live only.
-    * **Export to CSV** (see :ref:`pro_data_table_csv`).
-
-**PANEL ACTIONS**
-    **Replace panel**, **Split right** and **Split down**, each listing the pane types.
+* **COLUMNS** - the table's columns, in order, each with a drag handle, an |eye| visibility button and a |cross|
+  remove button (see :ref:`pro_data_table_arranging`). **Add Columns** opens the **ADD COLUMNS** section
+  and **Hide Add Columns** closes it.
+* **ADD COLUMNS** - **Topic Columns**, **System Columns** and **Custom Series**, each with its **Add Column** button,
+  and **Add Topic** (see :ref:`pro_data_table_columns`). The form stays as you left it when you go to
+  another pane and come back.
+* **FILTERS** - the column, operator and value of a new filter, **Add filter**, and the list of filters (see
+  :ref:`pro_data_table_filters`).
+* **ACTIONS** - **Show All Columns**, **Hide All Columns**, **Space Columns Evenly**, **Clear Table** (the same as
+  **Clear history** in the title bar, live only) and **Export to CSV** (see :ref:`pro_data_table_csv`).
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 .. _pro_data_table_workspace:
 

@@ -50,11 +50,8 @@ creates and enables the reader it needs, even if you had disabled it, because th
 not work otherwise. Such a reader is removed again once its last chart or alert is gone, **unless** you
 have enabled it manually here.
 
-A statistics chart creates the reader for the statistic it plots. Alerts use these readers:
-
-* A **No Data** alert watches *subscription throughput*, so it enables the ``SUBSCRIPTION_THROUGHPUT``
-  reader.
-* A **New Data** alert watches the data count, so it enables the ``DATA_COUNT`` reader.
+A statistics chart creates the reader for the statistic it plots. An alert creates the
+reader for the statistic it watches. Alerts on other sources, such as the fields of a topic, need no reader here.
 
 A reader that is currently active only because a chart or alert needs it is marked with an info
 icon. Its tooltip explains why it is active (for example, *Active because a chart is currently using

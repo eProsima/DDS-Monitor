@@ -41,7 +41,7 @@ Pane Header Controls
 * |expand_square| **Expand** / |collapse_square| **Collapse** - maximizes or minimizes the pane; click again to restore the previous
   layout.
 * |gear| **Panel Settings** - opens the :ref:`right_pane_config` sidebar for this pane.
-* |three_dots_menu| **Panel Actions** - moves the pane to another tab, replaces it or opens another view next to it.
+* |three_dots_menu| **Panel Actions** - moves the pane to another tab, opens another view next to it or replaces it.
 * |cross| **Close** - closes the pane.
 
 .. _pro_idl_text_area:

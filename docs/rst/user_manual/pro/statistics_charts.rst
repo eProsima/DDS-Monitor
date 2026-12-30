@@ -97,7 +97,7 @@ The Chartbox toolbar has these actions, from left to right:
 
 * |gear| **Panel Settings** - opens the :ref:`statistics_chart_config` sidebar for this chart.
 
-* |three_dots_menu| **Panel Actions** moves the pane to another tab, replaces it or opens another view next to it.
+* |three_dots_menu| **Panel Actions** moves the pane to another tab, opens another view next to it or replaces it.
 
 * |cross| **Close** - removes the chart from the workspace.
 

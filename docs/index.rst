@@ -50,7 +50,6 @@
    /rst/user_manual/pro/initialize_monitoring
    /rst/user_manual/pro/application_menu
    /rst/user_manual/pro/offline_mode
-   /rst/user_manual/pro/recording
    /rst/user_manual/pro/workspace
    /rst/user_manual/pro/left_sidebar
    /rst/user_manual/pro/bottom_panels

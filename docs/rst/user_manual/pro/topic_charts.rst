@@ -68,6 +68,8 @@ of an :ref:`instance <pro_instance_view>`, open a chart and ask which field to p
 * The :ref:`Domain View <pro_domain_view_menus>`, for its topics and the instances they show.
 * The :ref:`Data Types Panel <pro_data_types_details>`, for the topics that use a type.
 * The :ref:`Instance View <pro_instance_view_actions>`, for its instances.
+* The :ref:`Explorer <pro_logical_panel>`, for the topics of its Logical panel.
+* The :ref:`Architecture View <pro_architecture_view>`, by right-clicking its title.
 
 Click a field in the list to plot it, or press :kbd:`Esc` to leave the chart empty.
 

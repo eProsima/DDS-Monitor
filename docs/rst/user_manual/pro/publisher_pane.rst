@@ -202,7 +202,7 @@ Pane Header Controls
 * |expand_square| **Expand** / |collapse_square| **Collapse** - maximizes or minimizes the pane; click again to restore the
   previous layout.
 * |gear| **Panel Settings** - opens the :ref:`right_pane_config` sidebar for this pane.
-* |three_dots_menu| **Panel Actions** - moves the pane to another tab, replaces it or opens another view next to it.
+* |three_dots_menu| **Panel Actions** - moves the pane to another tab, opens another view next to it or replaces it.
 * |cross| **Close** - stops the publisher and removes the pane.
 
 .. _publisher_pane_config:
@@ -212,39 +212,26 @@ Right-Side Configuration Panel
 
 Opening the :ref:`right_pane_config` sidebar for a Topic Publisher shows the following sections:
 
-**SCOPE**
-
-The topic the publisher writes to, its monitor and its data type.
-
-**MONITOR**, **DATA TYPE** and **TOPIC NAME**
-
-* Choose another monitor, a data type and the topic name to publish on (choosing a data type fills
-  in the name of its topic).
-* **Apply topic** stops the current publisher, switches to the new topic, and rebuilds the form from
+* **SCOPE** - the topic the publisher writes to, its monitor and its data type.
+* **MONITOR**, **DATA TYPE** and **TOPIC NAME** - choose another monitor, a data type and the topic name to publish on
+  (choosing a data type fills in the name of its topic).
+  **Apply topic** stops the current publisher, switches to the new topic, and rebuilds the form from
   the new type. It discards the form values entered for the previous topic, stops continuous publishing
   and keeps the interval.
+* **STATUS** - the status of the publisher (active or waiting) and the number of samples sent on the topic.
+* **CONTINUOUS** - the periodic publishing loop:
 
-**STATUS**
+  * A **Publish continuously** toggle starts or stops it. It is the same toggle shown inside the pane.
+  * An **Interval** spin box sets how often a sample is sent while continuous mode is active. The value is
+    in milliseconds, with a minimum of 50 ms.
 
-The status of the publisher (active or waiting) and the number of samples sent on the topic.
+* **ACTIONS** - what to do with the form:
 
-**CONTINUOUS**
+  * **Publish once** sends a single sample with the current form values without enabling continuous mode.
+  * **Reset** restores every field to its schema default.
+  * **Randomize** fills every leaf field in the form with a random value of the correct type.
 
-* A **Publish continuously** toggle starts or stops the periodic publishing loop. It is the same toggle
-  shown inside the pane.
-* An **Interval** spin box sets how often a sample is sent while continuous mode is active. The value is
-  in milliseconds, with a minimum of 50 ms.
-
-**ACTIONS**
-
-* **Publish once** sends a single sample with the current form values without enabling continuous mode.
-* **Reset** restores every field to its schema default.
-* **Randomize** fills every leaf field in the form with a random value of the correct type.
-
-**PANEL ACTIONS**
-
-* **Move to tab**, **Split right**, **Split down**, and **Replace panel** move the pane, open another view next to
-  it, or replace it.
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 .. _publisher_pane_persistence:
 

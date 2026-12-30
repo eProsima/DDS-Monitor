@@ -33,6 +33,8 @@ Do one of the following:
   :ref:`instances <topics_panel_instances>`.
 * Use **Add → Instance View** in the application menu bar, or the **Instance View** card of a new tab. Then choose
   the monitor and the topic in the configuration panel and click **Open topic**.
+* Click the |three_dots_menu| button in the title bar of any pane, then choose
+  **Split right**, **Split down** or **Replace panel**, and **Instance View**.
 
 .. _pro_instance_view_table:
 

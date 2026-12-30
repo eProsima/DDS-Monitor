@@ -30,6 +30,8 @@ Opening the Alerts Dashboard
 Do one of the following:
 
 * Use **Add → Alerts Dashboard** in the application menu bar, or the **Alerts Dashboard** card of a new tab.
+* Click the |three_dots_menu| button in the title bar of any pane, then choose
+  **Split right**, **Split down** or **Replace panel**, and **Alerts Dashboard**.
 * Click a severity counter in the :ref:`status bar <pro_status_bar>` to see the alerts of that severity.
 * Right-click an entity and choose **View problems** to see its alerts only.
 * Click **Show in Alerts Dashboard** in the :ref:`Alerts Panel <pro_alerts_panel>` to see what one alert

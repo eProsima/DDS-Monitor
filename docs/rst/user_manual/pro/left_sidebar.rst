@@ -26,8 +26,8 @@ Hide the sidebar with the last button of the icon bar, |panel_left_close| **Hide
   user-defined data series computed from a JavaScript formula.
 - |enable_statistics| :ref:`Enable / Disable Statistics Panel <statistics_readers_panel>` |Pro| - control which
   statistics DataReaders are active, so only the statistics you need are collected.
-- |record| :ref:`Recording Configurations Panel <pro_recording_configurations>` |Pro|
-  (*Recording Configurations*) - saved recording configurations, each one ready to start a recording.
+- |record| :ref:`Recording <pro_recording>` |Pro| (*Recording Configurations*) - record the system to files, with saved
+  recording configurations, each one ready to start a recording.
 - |alert| :ref:`Alerts Panel <pro_alerts_panel>` (*Alerts*) - create alerts, turn them on or off, and see
   which ones are firing.
 - |status| :ref:`Monitor Status Panel <pro_status_panel>` (*Monitor Status*) - live entity counts, active
@@ -56,7 +56,7 @@ Two icons can show a dot:
     /rst/user_manual/pro/data_types_panel
     /rst/user_manual/pro/custom_series_panel
     /rst/user_manual/pro/statistics_readers_panel
-    /rst/user_manual/pro/recordings_panel
+    /rst/user_manual/pro/recording
     /rst/user_manual/pro/alerts_panel
     /rst/user_manual/pro/status_panel
     /rst/user_manual/pro/issues_panel

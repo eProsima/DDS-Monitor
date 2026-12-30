@@ -35,6 +35,8 @@ Open an Architecture View in any of these ways:
   architecture** (see :ref:`pro_domain_view_selection`).
 * Use **Add → Architecture View** in the menu bar (in a new tab), or click **+** at the end of the tab
   strip and choose the **Architecture View** card.
+* Click the |three_dots_menu| button in the title bar of any pane, then choose
+  **Split right**, **Split down** or **Replace panel**, and **Architecture View**.
 
 When an Architecture View of the topic is already open, its tab comes to the front instead.
 

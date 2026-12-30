@@ -31,6 +31,8 @@ Open a Domain View in any of these ways:
 
 * Use **Add → Domain View** in the menu bar. The view opens in a new tab.
 * Click **+** at the end of the tab strip and choose the **Domain View** card.
+* Click the |three_dots_menu| button in the title bar of any pane, then choose
+  **Split right**, **Split down** or **Replace panel**, and **Domain View**.
 
 With one monitor running, the view opens on its domain. With several, choose the one to show under **MONITOR** in the
 configuration panel and click **Open**. With none, the **Initialize Monitor** dialog opens first (see

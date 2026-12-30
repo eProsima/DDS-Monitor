@@ -227,13 +227,6 @@ Each pane can be docked or split anywhere in the layout.
 .. _pro_display_historic_data_button:
 .. _pro_display_dynamic_data_button:
 
-**Topic Chart** |Pro|
-    Opens a new :ref:`Time Series Chart <time_series>` pane that plots raw numeric values from any
-    user-defined DDS topic against time, updated live as samples arrive.
-    Series from different topics can be overlaid on the same chart.
-    Event Chart and XY (scatter) modes are available in the chart configuration.
-    See :ref:`topic_charts` for details.
-
 **Statistics Chart**
     Opens a new statistics *Chartbox* for plotting pre-computed DDS metrics such as latency,
     throughput, and packet counts.
@@ -241,9 +234,12 @@ Each pane can be docked or split anywhere in the layout.
     (live updates as samples arrive).
     See :ref:`historic_series` for historical configuration and :ref:`dynamic_series` for real-time.
 
-**Data Table** |Pro|
-    The samples of one or more topics as rows, with the fields you choose as columns.
-    See :ref:`pro_data_table`.
+**Topic Chart** |Pro|
+    Opens a new :ref:`Time Series Chart <time_series>` pane that plots raw numeric values from any
+    user-defined DDS topic against time, updated live as samples arrive.
+    Series from different topics can be overlaid on the same chart.
+    Event Chart and XY (scatter) modes are available in the chart configuration.
+    See :ref:`topic_charts` for details.
 
 **Topic Spy**
     Opens a new :ref:`Topic Spy <dockable_spy_pane>` that subscribes to a selected DDS topic
@@ -251,11 +247,9 @@ Each pane can be docked or split anywhere in the layout.
     Use it to check message content and inspect raw field values as they are published.
     See :ref:`Dockable Pane Workspace <dockable_panes>` for details.
 
-**Topic Type (IDL)**
-    Opens a pane showing the full IDL type definition of a selected DDS topic, including the complete
-    struct hierarchy, field names, and type annotations.
-    The IDL text can be copied to the clipboard.
-    ROS 2 types are shown demangled by default (toggle with **View → Revert ROS 2 Demangling**).
+**Data Table** |Pro|
+    The samples of one or more topics as rows, with the fields you choose as columns.
+    See :ref:`pro_data_table`.
 
 **Image Display** |Pro|
     Opens a new :ref:`Image Display <image_pane>` that renders live image data streamed over a
@@ -264,18 +258,24 @@ Each pane can be docked or split anywhere in the layout.
     read image data from an arbitrary topic (see :ref:`image_pane_custom_topic`).
     See :ref:`image_pane` for details.
 
-**Topic Publisher** |Pro|
-    Opens a new :ref:`Topic Publisher <publisher_pane>` for composing and publishing DDS samples on any
-    discovered topic.
-    The form is generated from the topic's dynamic type and supports one-shot and
-    continuous publishing.
-    See :ref:`publisher_pane` for details.
+**Topic Type (IDL)**
+    Opens a pane showing the full IDL type definition of a selected DDS topic, including the complete
+    struct hierarchy, field names, and type annotations.
+    The IDL text can be copied to the clipboard.
+    ROS 2 types are shown demangled by default (toggle with **View → Revert ROS 2 Demangling**).
 
 **Type Registration** |Pro|
     Opens a new :ref:`Type Registration <register_type>` view for registering a user-supplied data type
     from its IDL definition, so it can be used for spying, publishing, and charting on topics whose
     type was never discovered on the network.
     See :ref:`register_type` for details.
+
+**Topic Publisher** |Pro|
+    Opens a new :ref:`Topic Publisher <publisher_pane>` for composing and publishing DDS samples on any
+    discovered topic.
+    The form is generated from the topic's dynamic type and supports one-shot and
+    continuous publishing.
+    See :ref:`publisher_pane` for details.
 
 **Alert**
     Opens the alert editor in the :ref:`pro_alerts_panel` of the left sidebar, to create an alert on a statistic,

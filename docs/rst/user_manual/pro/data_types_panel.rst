@@ -40,7 +40,8 @@ A mark next to a type warns that the domain has seen :ref:`conflicting definitio
 Right-click a type to copy its name, to register a definition, to publish on a new topic of that type, or to
 remove it from its domain or from all the domains.
 Click |plus| **Register a type** in the title of the panel to open an empty
-:ref:`Type Registration <register_type>` pane.
+:ref:`Type Registration <register_type>` pane. While the panel has no types, the empty list shows a
+**Register a type** button that does the same.
 
 .. _pro_data_types_details:
 

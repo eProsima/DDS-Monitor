@@ -178,8 +178,8 @@ The left sidebar contains nine panels:
   series computed from a JavaScript formula.
 - :ref:`Enable / Disable Statistics Panel <statistics_readers_panel>` |Pro| - control which statistics
   DataReaders are active, so only the statistics you need are collected.
-- :ref:`Recording Configurations Panel <pro_recording_configurations>` |Pro| - saved recording
-  configurations, each one ready to start a recording.
+- :ref:`Recording <pro_recording>` |Pro| - record the system to files, with saved recording configurations, each
+  one ready to start a recording.
 - :ref:`Alerts Panel <pro_alerts_panel>` - the built-in alerts and the ones you create, and the editor
   of each alert.
 - :ref:`Monitor Status Panel <pro_status_panel>` - shows entity counts, active domains, and the event
@@ -203,27 +203,28 @@ The central panel hosts multiple tabs with different views.
 .. figure:: /rst/figures/screenshots/main_panel_pro.png
     :align: center
 
-Use the :ref:`Add menu <pro_add_menu>` to open any of the following views in the workspace.
+A new tab shows a card for each view: click one to open it. You can also open any of them from the
+:ref:`Add menu <pro_add_menu>`:
 
-- :ref:`Statistics Charts <pro_chart_view>` - plots pre-computed DDS metrics (latency, throughput,
-  packet counts) over a configurable time range, historical or real-time.
 - :ref:`Domain View <pro_domain_graph>` - interactive graph showing all DDS entities in a domain and
   the connections between DataWriters and DataReaders through their shared topics.
 - :ref:`Architecture View <pro_architecture_view>` |Pro| - which DataWriters and DataReaders publish and
   subscribe each topic.
 - :ref:`Instance View <pro_instance_view>` |Pro| - the instances of a topic with a key, and their state.
 - :ref:`Alerts Dashboard <pro_alerts_dashboard>` |Pro| - what the alerts raised, with its history.
-- :ref:`Image Display <image_pane>` |Pro| - renders live image data from a DDS topic directly
-  inside the monitor.
-- :ref:`Topic Spy <dockable_spy_pane>` - shows each incoming DDS topic sample as an
-  expandable field tree in real time.
+- :ref:`Statistics Charts <pro_chart_view>` - plots pre-computed DDS metrics (latency, throughput,
+  packet counts) over a configurable time range, historical or real-time.
 - :ref:`Topic Chart <time_series>` |Pro| - plots raw numeric values from any DDS topic against
   time or another topic field, updated live; supports multiple series, Event Charts and XY scatter mode.
+- :ref:`Topic Spy <dockable_spy_pane>` - shows each incoming DDS topic sample as an
+  expandable field tree in real time.
 - :ref:`Data Table <pro_data_table>` |Pro| - the samples of topics as rows.
-- :ref:`Topic Publisher <publisher_pane>` |Pro| - compose and publish DDS samples on any discovered
-  topic using a form generated from the topic's dynamic type.
+- :ref:`Image Display <image_pane>` |Pro| - renders live image data from a DDS topic directly
+  inside the monitor.
 - :ref:`Topic Type (IDL) <dockable_idl_pane>` - the IDL of the data type of a topic.
 - :ref:`Type Registration <register_type>` |Pro| - register a data type from its IDL.
+- :ref:`Topic Publisher <publisher_pane>` |Pro| - compose and publish DDS samples on any discovered
+  topic using a form generated from the topic's dynamic type.
 
 .. _pro_workspace_tabs:
 

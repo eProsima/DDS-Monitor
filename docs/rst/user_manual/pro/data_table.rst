@@ -256,7 +256,7 @@ buttons, from left to right:
 * |question| **Help** opens a short description of the pane and tips.
 * |expand_square| **Expand** / |collapse_square| **Collapse** shows the pane alone in the tab, and back.
 * |gear| **Panel Settings** opens the :ref:`Panel Configuration <pro_data_table_config>` of this table.
-* |three_dots_menu| **Panel Actions** moves the table to another tab, replaces it or opens another view next to it.
+* |three_dots_menu| **Panel Actions** moves the table to another tab, opens another view next to it or replaces it.
 * |cross| **Close** closes the pane.
 
 Below the title bar are the search box, with its **Aa** button (see :ref:`pro_data_table_search`), and a
@@ -515,40 +515,27 @@ Changes made here apply to the table at once.
 The sidebar is headed **DATA TABLE**, with a |question| **Help** button, and has the sections below.
 See :ref:`Configuration by Pane Type <pro_right_pane_config_data_table>` for a screenshot of the panel.
 
-**TABLE NAME**
-    The name shown in the title bar. The name applies when you press *Enter* or leave the field. An
-    empty name restores **Data Table**.
+* **TABLE NAME** - the name shown in the title bar. The name applies when you press *Enter* or leave the field. An
+  empty name restores **Data Table**.
+* **DISPLAY** - how the table shows its samples:
 
-**DISPLAY**
-    * **Use local time**: show timestamps, and read timestamp filters, in the computer's time zone instead
-      of UTC.
-    * **Max samples** and **Max size (MB)**: the history limits of a live table (see
-      :ref:`pro_data_table_live`). Press *Enter* or leave the field to apply them. Not shown for a
-      recording.
+  * **Use local time**: show timestamps, and read timestamp filters, in the computer's time zone instead
+    of UTC.
+  * **Max samples** and **Max size (MB)**: the history limits of a live table (see
+    :ref:`pro_data_table_live`). Press *Enter* or leave the field to apply them. Not shown for a
+    recording.
 
-**COLUMNS**
-    The table's columns, in order, each with a drag handle, an |eye| visibility button and a |cross|
-    remove button (see :ref:`pro_data_table_arranging`). **Add Columns** opens the **ADD COLUMNS** section
-    and **Hide Add Columns** closes it.
-
-**ADD COLUMNS**
-    **Topic Columns**, **System Columns** and **Custom Series**, each with its **Add Column** button, and
-    **Add Topic** (see :ref:`pro_data_table_columns`). The form stays as you left it when you go to
-    another pane and come back.
-
-**FILTERS**
-    The column, operator and value of a new filter, **Add filter**, and the list of filters (see
-    :ref:`pro_data_table_filters`).
-
-**ACTIONS**
-    * **Show All Columns** and **Hide All Columns**.
-    * **Space Columns Evenly**.
-    * **Clear Table**: the same as **Clear history** in the title bar. Live only.
-    * **Export to CSV** (see :ref:`pro_data_table_csv`).
-
-**PANEL ACTIONS**
-    **Move to tab**, which lists the tabs, and **Split right**, **Split down** and **Replace panel**, each listing the
-    pane types.
+* **COLUMNS** - the table's columns, in order, each with a drag handle, an |eye| visibility button and a |cross|
+  remove button (see :ref:`pro_data_table_arranging`). **Add Columns** opens the **ADD COLUMNS** section
+  and **Hide Add Columns** closes it.
+* **ADD COLUMNS** - **Topic Columns**, **System Columns** and **Custom Series**, each with its **Add Column** button,
+  and **Add Topic** (see :ref:`pro_data_table_columns`). The form stays as you left it when you go to
+  another pane and come back.
+* **FILTERS** - the column, operator and value of a new filter, **Add filter**, and the list of filters (see
+  :ref:`pro_data_table_filters`).
+* **ACTIONS** - **Show All Columns**, **Hide All Columns**, **Space Columns Evenly**, **Clear Table** (the same as
+  **Clear history** in the title bar, live only) and **Export to CSV** (see :ref:`pro_data_table_csv`).
+* **PANEL ACTIONS** - move, split or replace the pane.
 
 .. _pro_data_table_workspace:
 

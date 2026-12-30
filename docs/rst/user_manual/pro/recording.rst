@@ -3,9 +3,9 @@
 
 .. _pro_recording:
 
-###############
-Recording |Pro|
-###############
+#####################
+Recording Panel |Pro|
+#####################
 
 *DDS Monitor Pro* can record the DDS data it monitors to files.
 It writes the same MCAP and SQLite files as

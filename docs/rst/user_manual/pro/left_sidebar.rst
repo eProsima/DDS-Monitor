@@ -26,8 +26,8 @@ Hide the sidebar with the last button of the icon bar, |panel_left_close| **Hide
   user-defined data series computed from a JavaScript formula.
 - |enable_statistics| :ref:`Enable / Disable Statistics Panel <statistics_readers_panel>` |Pro| - control which
   statistics DataReaders are active, so only the statistics you need are collected.
-- |record| :ref:`Recording <pro_recording>` |Pro| (*Recording Configurations*) - record the system to files, with saved
-  recording configurations, each one ready to start a recording.
+- |record| :ref:`Recording Panel <pro_recording>` |Pro| (*Recording Configurations*) - record the system to files, with
+  saved recording configurations, each one ready to start a recording.
 - |alert| :ref:`Alerts Panel <pro_alerts_panel>` (*Alerts*) - create alerts, turn them on or off, and see
   which ones are firing.
 - |status| :ref:`Monitor Status Panel <pro_status_panel>` (*Monitor Status*) - live entity counts, active

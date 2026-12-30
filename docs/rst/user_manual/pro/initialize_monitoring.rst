@@ -178,8 +178,8 @@ The left sidebar contains nine panels:
   series computed from a JavaScript formula.
 - :ref:`Enable / Disable Statistics Panel <statistics_readers_panel>` |Pro| - control which statistics
   DataReaders are active, so only the statistics you need are collected.
-- :ref:`Recording <pro_recording>` |Pro| - record the system to files, with saved recording configurations, each
-  one ready to start a recording.
+- :ref:`Recording Panel <pro_recording>` |Pro| - record the system to files, with saved recording configurations,
+  each one ready to start a recording.
 - :ref:`Alerts Panel <pro_alerts_panel>` - the built-in alerts and the ones you create, and the editor
   of each alert.
 - :ref:`Monitor Status Panel <pro_status_panel>` - shows entity counts, active domains, and the event
